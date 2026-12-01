@@ -1,212 +1,19 @@
 {
- "reference": "LLM proposals (not yet human-verified)",
- "n_docs": 289,
+ "reference": "verified (human + second model)",
+ "n_docs": 138,
  "splits": {
-  "dev": 150,
-  "test": 139
+  "test": 138
  },
  "weighted_sample": true,
- "type_dev_v1": {
-  "accuracy": 0.787,
-  "macro_f1": 0.762,
-  "per_class": {
-   "AGM_EGM": {
-    "precision": 1.0,
-    "recall": 0.846,
-    "f1": 0.917,
-    "support": 13.0
-   },
-   "BOARD_MEETING": {
-    "precision": 1.0,
-    "recall": 0.909,
-    "f1": 0.952,
-    "support": 11.0
-   },
-   "BOOK_CLOSURE": {
-    "precision": 1.0,
-    "recall": 0.917,
-    "f1": 0.957,
-    "support": 12.0
-   },
-   "BUYBACK": {
-    "precision": 1.0,
-    "recall": 0.9,
-    "f1": 0.947,
-    "support": 10.0
-   },
-   "CORP_BRIEFING": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 11.0
-   },
-   "CREDIT_RATING": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 7.0
-   },
-   "DISCLOSURE_INTEREST": {
-    "precision": 0.818,
-    "recall": 0.529,
-    "f1": 0.643,
-    "support": 17.0
-   },
-   "DIVIDEND": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 11.0
-   },
-   "EXEC_CHANGE": {
-    "precision": 0.2,
-    "recall": 0.5,
-    "f1": 0.286,
-    "support": 4.0
-   },
-   "FINANCIAL_RESULT": {
-    "precision": 0.3,
-    "recall": 1.0,
-    "f1": 0.462,
-    "support": 3.0
-   },
-   "MATERIAL_INFO": {
-    "precision": 0.636,
-    "recall": 0.636,
-    "f1": 0.636,
-    "support": 11.0
-   },
-   "MERGER_ACQUISITION": {
-    "precision": 0.667,
-    "recall": 0.462,
-    "f1": 0.545,
-    "support": 13.0
-   },
-   "OTHER": {
-    "precision": 0.222,
-    "recall": 1.0,
-    "f1": 0.364,
-    "support": 2.0
-   },
-   "RIGHTS_ISSUE": {
-    "precision": 0.889,
-    "recall": 1.0,
-    "f1": 0.941,
-    "support": 8.0
-   },
-   "TRANSMISSION_REPORT": {
-    "precision": 1.0,
-    "recall": 0.647,
-    "f1": 0.786,
-    "support": 17.0
-   }
-  }
- },
- "type_dev_v2": {
-  "accuracy": 0.927,
-  "macro_f1": 0.896,
-  "per_class": {
-   "AGM_EGM": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 13.0
-   },
-   "BOARD_MEETING": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 11.0
-   },
-   "BOOK_CLOSURE": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 12.0
-   },
-   "BUYBACK": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 10.0
-   },
-   "CORP_BRIEFING": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 11.0
-   },
-   "CREDIT_RATING": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 7.0
-   },
-   "DISCLOSURE_INTEREST": {
-    "precision": 0.895,
-    "recall": 1.0,
-    "f1": 0.944,
-    "support": 17.0
-   },
-   "DIVIDEND": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 11.0
-   },
-   "EXEC_CHANGE": {
-    "precision": 1.0,
-    "recall": 0.5,
-    "f1": 0.667,
-    "support": 4.0
-   },
-   "FINANCIAL_RESULT": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 3.0
-   },
-   "MATERIAL_INFO": {
-    "precision": 0.7,
-    "recall": 0.636,
-    "f1": 0.667,
-    "support": 11.0
-   },
-   "MERGER_ACQUISITION": {
-    "precision": 0.889,
-    "recall": 0.615,
-    "f1": 0.727,
-    "support": 13.0
-   },
-   "OTHER": {
-    "precision": 0.333,
-    "recall": 1.0,
-    "f1": 0.5,
-    "support": 2.0
-   },
-   "RIGHTS_ISSUE": {
-    "precision": 0.889,
-    "recall": 1.0,
-    "f1": 0.941,
-    "support": 8.0
-   },
-   "TRANSMISSION_REPORT": {
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
-    "support": 17.0
-   }
-  }
- },
  "type_test_v1": {
-  "accuracy": 0.827,
-  "macro_f1": 0.819,
+  "accuracy": 0.818,
+  "macro_f1": 0.812,
   "per_class": {
    "AGM_EGM": {
-    "precision": 0.845,
+    "precision": 0.826,
     "recall": 1.0,
-    "f1": 0.916,
-    "support": 17.0
+    "f1": 0.905,
+    "support": 14.9
    },
    "BOARD_MEETING": {
     "precision": 1.0,
@@ -215,10 +22,10 @@
     "support": 19.0
    },
    "BOOK_CLOSURE": {
-    "precision": 0.944,
+    "precision": 0.764,
     "recall": 1.0,
-    "f1": 0.971,
-    "support": 19.0
+    "f1": 0.866,
+    "support": 15.4
    },
    "BUYBACK": {
     "precision": 1.0,
@@ -239,16 +46,16 @@
     "support": 11.0
    },
    "DISCLOSURE_INTEREST": {
-    "precision": 0.841,
-    "recall": 0.375,
-    "f1": 0.519,
-    "support": 30.0
+    "precision": 0.925,
+    "recall": 0.398,
+    "f1": 0.556,
+    "support": 31.1
    },
    "DIVIDEND": {
     "precision": 0.938,
-    "recall": 0.895,
-    "f1": 0.916,
-    "support": 19.0
+    "recall": 0.716,
+    "f1": 0.812,
+    "support": 23.8
    },
    "EXEC_CHANGE": {
     "precision": 0.299,
@@ -264,21 +71,21 @@
    },
    "MATERIAL_INFO": {
     "precision": 0.698,
-    "recall": 0.857,
-    "f1": 0.769,
-    "support": 13.1
+    "recall": 0.833,
+    "f1": 0.759,
+    "support": 13.5
    },
    "MERGER_ACQUISITION": {
-    "precision": 0.828,
-    "recall": 0.533,
-    "f1": 0.649,
-    "support": 16.9
+    "precision": 1.0,
+    "recall": 0.58,
+    "f1": 0.734,
+    "support": 18.8
    },
    "OTHER": {
-    "precision": 0.6,
-    "recall": 0.5,
-    "f1": 0.545,
-    "support": 9.0
+    "precision": 0.45,
+    "recall": 0.75,
+    "f1": 0.562,
+    "support": 4.5
    },
    "RIGHTS_ISSUE": {
     "precision": 1.0,
@@ -295,14 +102,14 @@
   }
  },
  "type_test_v2": {
-  "accuracy": 0.931,
-  "macro_f1": 0.912,
+  "accuracy": 0.923,
+  "macro_f1": 0.905,
   "per_class": {
    "AGM_EGM": {
-    "precision": 0.895,
+    "precision": 0.881,
     "recall": 1.0,
-    "f1": 0.944,
-    "support": 17.0
+    "f1": 0.937,
+    "support": 14.9
    },
    "BOARD_MEETING": {
     "precision": 1.0,
@@ -311,10 +118,10 @@
     "support": 19.0
    },
    "BOOK_CLOSURE": {
-    "precision": 0.944,
+    "precision": 0.764,
     "recall": 1.0,
-    "f1": 0.971,
-    "support": 19.0
+    "f1": 0.866,
+    "support": 15.4
    },
    "BUYBACK": {
     "precision": 1.0,
@@ -335,16 +142,16 @@
     "support": 11.0
    },
    "DISCLOSURE_INTEREST": {
-    "precision": 0.934,
+    "precision": 0.969,
     "recall": 1.0,
-    "f1": 0.966,
-    "support": 30.0
+    "f1": 0.984,
+    "support": 31.1
    },
    "DIVIDEND": {
     "precision": 0.938,
-    "recall": 0.895,
-    "f1": 0.916,
-    "support": 19.0
+    "recall": 0.716,
+    "f1": 0.812,
+    "support": 23.8
    },
    "EXEC_CHANGE": {
     "precision": 1.0,
@@ -360,21 +167,21 @@
    },
    "MATERIAL_INFO": {
     "precision": 0.698,
-    "recall": 0.857,
-    "f1": 0.769,
-    "support": 13.1
+    "recall": 0.833,
+    "f1": 0.759,
+    "support": 13.5
    },
    "MERGER_ACQUISITION": {
-    "precision": 0.828,
-    "recall": 0.533,
-    "f1": 0.649,
-    "support": 16.9
+    "precision": 1.0,
+    "recall": 0.58,
+    "f1": 0.734,
+    "support": 18.8
    },
    "OTHER": {
-    "precision": 0.6,
-    "recall": 0.5,
-    "f1": 0.545,
-    "support": 9.0
+    "precision": 0.45,
+    "recall": 0.75,
+    "f1": 0.562,
+    "support": 4.5
    },
    "RIGHTS_ISSUE": {
     "precision": 1.0,
@@ -390,61 +197,155 @@
    }
   }
  },
- "agreement_dev": {
-  "title_eq_llm": 0.927
- },
  "agreement_test": {
-  "title_eq_llm": 0.892
+  "title_eq_llm": 0.891,
+  "llm_eq_human": 0.949,
+  "title_eq_human": 0.891,
+  "all_three_agree": 0.87,
+  "title_and_llm_agree_but_human_differs": 3
  },
- "agreement_all": {
-  "title_eq_llm": 0.91
+ "llm_type_test": {
+  "accuracy": 0.955,
+  "macro_f1": 0.944,
+  "per_class": {
+   "AGM_EGM": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 14.9
+   },
+   "BOARD_MEETING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 19.0
+   },
+   "BOOK_CLOSURE": {
+    "precision": 0.75,
+    "recall": 0.927,
+    "f1": 0.829,
+    "support": 15.4
+   },
+   "BUYBACK": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 17.0
+   },
+   "CORP_BRIEFING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 19.0
+   },
+   "CREDIT_RATING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 11.0
+   },
+   "DISCLOSURE_INTEREST": {
+    "precision": 1.0,
+    "recall": 0.964,
+    "f1": 0.982,
+    "support": 31.1
+   },
+   "DIVIDEND": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889,
+    "support": 23.8
+   },
+   "EXEC_CHANGE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 9.0
+   },
+   "FINANCIAL_RESULT": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 8.0
+   },
+   "MATERIAL_INFO": {
+    "precision": 0.857,
+    "recall": 0.833,
+    "f1": 0.845,
+    "support": 13.5
+   },
+   "MERGER_ACQUISITION": {
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.947,
+    "support": 18.8
+   },
+   "OTHER": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.667,
+    "support": 4.5
+   },
+   "RIGHTS_ISSUE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 14.0
+   },
+   "TRANSMISSION_REPORT": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 29.0
+   }
+  }
  },
- "details_dev": {
+ "llm_details_test": {
   "EXEC_CHANGE": {
-   "n_docs": 4,
+   "n_docs": 9,
    "fields": {
     "person": {
      "precision": 1.0,
-     "recall": 0.833,
-     "f1": 0.909,
-     "tp": 5,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 21,
      "fp": 0,
-     "fn": 1
+     "fn": 0
     },
     "person+role+action": {
-     "precision": 0.4,
-     "recall": 0.333,
-     "f1": 0.364,
-     "tp": 2,
-     "fp": 3,
-     "fn": 4
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 21,
+     "fp": 0,
+     "fn": 0
     }
    }
   },
   "DIVIDEND": {
-   "n_docs": 11,
+   "n_docs": 21,
    "fields": {
     "kind": {
      "precision": 1.0,
      "recall": 1.0,
      "f1": 1.0,
-     "tp": 11,
+     "tp": 19,
      "fp": 0,
      "fn": 0
     },
     "amount": {
-     "precision": 0.9,
-     "recall": 0.9,
-     "f1": 0.9,
-     "tp": 9,
-     "fp": 1,
-     "fn": 1
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 18,
+     "fp": 0,
+     "fn": 0
     },
     "unit": {
      "precision": 1.0,
      "recall": 1.0,
      "f1": 1.0,
-     "tp": 10,
+     "tp": 18,
      "fp": 0,
      "fn": 0
     },
@@ -452,48 +353,664 @@
      "precision": 1.0,
      "recall": 1.0,
      "f1": 1.0,
-     "tp": 11,
+     "tp": 18,
      "fp": 0,
      "fn": 0
     },
     "fiscal_year": {
      "precision": 1.0,
-     "recall": 0.875,
-     "f1": 0.933,
-     "tp": 7,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 14,
      "fp": 0,
-     "fn": 1
+     "fn": 0
     }
    }
   },
   "MERGER_ACQUISITION": {
-   "n_docs": 13,
+   "n_docs": 17,
    "fields": {
     "counterparty": {
-     "precision": 0.2,
-     "recall": 0.167,
-     "f1": 0.182,
-     "tp": 2,
-     "fp": 8,
-     "fn": 10
+     "precision": 1.0,
+     "recall": 0.941,
+     "f1": 0.97,
+     "tp": 16,
+     "fp": 0,
+     "fn": 1
     },
     "kind": {
-     "precision": 0.923,
-     "recall": 0.923,
-     "f1": 0.923,
-     "tp": 12,
-     "fp": 1,
+     "precision": 1.0,
+     "recall": 0.941,
+     "f1": 0.97,
+     "tp": 16,
+     "fp": 0,
      "fn": 1
     },
     "stake_pct": {
-     "precision": 0.75,
-     "recall": 0.3,
-     "f1": 0.429,
-     "tp": 3,
-     "fp": 1,
-     "fn": 7
+     "precision": 1.0,
+     "recall": 0.909,
+     "f1": 0.952,
+     "tp": 10,
+     "fp": 0,
+     "fn": 1
     }
    }
+  }
+ },
+ "llm_type_test_human": {
+  "accuracy": 0.937,
+  "macro_f1": 0.749,
+  "per_class": {
+   "BOOK_CLOSURE": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 1.1
+   },
+   "CORP_BRIEFING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 2.4
+   },
+   "CREDIT_RATING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 11.0
+   },
+   "DISCLOSURE_INTEREST": {
+    "precision": 1.0,
+    "recall": 0.964,
+    "f1": 0.982,
+    "support": 31.1
+   },
+   "DIVIDEND": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 19.0
+   },
+   "EXEC_CHANGE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 8.0
+   },
+   "FINANCIAL_RESULT": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 8.0
+   },
+   "MATERIAL_INFO": {
+    "precision": 0.857,
+    "recall": 0.833,
+    "f1": 0.845,
+    "support": 13.5
+   },
+   "MERGER_ACQUISITION": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 1.9
+   },
+   "OTHER": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.667,
+    "support": 4.5
+   }
+  }
+ },
+ "llm_details_test_human": {
+  "EXEC_CHANGE": {
+   "n_docs": 8,
+   "fields": {
+    "person": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 20,
+     "fp": 0,
+     "fn": 0
+    },
+    "person+role+action": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 20,
+     "fp": 0,
+     "fn": 0
+    }
+   }
+  },
+  "DIVIDEND": {
+   "n_docs": 19,
+   "fields": {
+    "kind": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 19,
+     "fp": 0,
+     "fn": 0
+    },
+    "amount": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 18,
+     "fp": 0,
+     "fn": 0
+    },
+    "unit": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 18,
+     "fp": 0,
+     "fn": 0
+    },
+    "period": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 18,
+     "fp": 0,
+     "fn": 0
+    },
+    "fiscal_year": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 14,
+     "fp": 0,
+     "fn": 0
+    }
+   }
+  },
+  "MERGER_ACQUISITION": {
+   "n_docs": 1,
+   "fields": {
+    "counterparty": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 1
+    },
+    "kind": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 1
+    },
+    "stake_pct": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 1
+    }
+   }
+  }
+ },
+ "n_test_human": 67,
+ "llm_type_test_second_model": {
+  "accuracy": 0.968,
+  "macro_f1": 0.886,
+  "per_class": {
+   "AGM_EGM": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 14.9
+   },
+   "BOARD_MEETING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 19.0
+   },
+   "BOOK_CLOSURE": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.857,
+    "support": 14.2
+   },
+   "BUYBACK": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 17.0
+   },
+   "CORP_BRIEFING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 16.6
+   },
+   "DIVIDEND": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 4.8
+   },
+   "EXEC_CHANGE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 1.0
+   },
+   "MERGER_ACQUISITION": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 16.9
+   },
+   "RIGHTS_ISSUE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 14.0
+   },
+   "TRANSMISSION_REPORT": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 29.0
+   }
+  }
+ },
+ "llm_details_test_second_model": {
+  "EXEC_CHANGE": {
+   "n_docs": 1,
+   "fields": {
+    "person": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    },
+    "person+role+action": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 1,
+     "fp": 0,
+     "fn": 0
+    }
+   }
+  },
+  "DIVIDEND": {
+   "n_docs": 2,
+   "fields": {
+    "kind": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "amount": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "unit": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "period": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "fiscal_year": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    }
+   }
+  },
+  "MERGER_ACQUISITION": {
+   "n_docs": 16,
+   "fields": {
+    "counterparty": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 16,
+     "fp": 0,
+     "fn": 0
+    },
+    "kind": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 16,
+     "fp": 0,
+     "fn": 0
+    },
+    "stake_pct": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 10,
+     "fp": 0,
+     "fn": 0
+    }
+   }
+  }
+ },
+ "n_test_second_model": 71,
+ "llm_errors_test": [
+  {
+   "doc_id": "242988",
+   "gold_type": "MATERIAL_INFO",
+   "llm_type": "OTHER"
+  },
+  {
+   "doc_id": "130651",
+   "gold_type": "BOOK_CLOSURE",
+   "llm_type": "OTHER"
+  },
+  {
+   "doc_id": "155307",
+   "gold_type": "DIVIDEND",
+   "llm_type": "BOOK_CLOSURE"
+  },
+  {
+   "doc_id": "169175",
+   "gold_type": "DIVIDEND",
+   "llm_type": "BOOK_CLOSURE"
+  },
+  {
+   "doc_id": "241299",
+   "gold_type": "DISCLOSURE_INTEREST",
+   "llm_type": "OTHER"
+  },
+  {
+   "doc_id": "117651",
+   "gold_type": "MERGER_ACQUISITION",
+   "llm_type": "MATERIAL_INFO"
+  },
+  {
+   "doc_id": "251217",
+   "gold_type": "MATERIAL_INFO",
+   "llm_type": "OTHER"
+  }
+ ],
+ "agreement_all": {
+  "title_eq_llm": 0.891,
+  "llm_eq_human": 0.949,
+  "title_eq_human": 0.891,
+  "all_three_agree": 0.87,
+  "title_and_llm_agree_but_human_differs": 3
+ },
+ "llm_type_all": {
+  "accuracy": 0.955,
+  "macro_f1": 0.944,
+  "per_class": {
+   "AGM_EGM": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 14.9
+   },
+   "BOARD_MEETING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 19.0
+   },
+   "BOOK_CLOSURE": {
+    "precision": 0.75,
+    "recall": 0.927,
+    "f1": 0.829,
+    "support": 15.4
+   },
+   "BUYBACK": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 17.0
+   },
+   "CORP_BRIEFING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 19.0
+   },
+   "CREDIT_RATING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 11.0
+   },
+   "DISCLOSURE_INTEREST": {
+    "precision": 1.0,
+    "recall": 0.964,
+    "f1": 0.982,
+    "support": 31.1
+   },
+   "DIVIDEND": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889,
+    "support": 23.8
+   },
+   "EXEC_CHANGE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 9.0
+   },
+   "FINANCIAL_RESULT": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 8.0
+   },
+   "MATERIAL_INFO": {
+    "precision": 0.857,
+    "recall": 0.833,
+    "f1": 0.845,
+    "support": 13.5
+   },
+   "MERGER_ACQUISITION": {
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.947,
+    "support": 18.8
+   },
+   "OTHER": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.667,
+    "support": 4.5
+   },
+   "RIGHTS_ISSUE": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 14.0
+   },
+   "TRANSMISSION_REPORT": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 29.0
+   }
+  }
+ },
+ "llm_details_all": {
+  "EXEC_CHANGE": {
+   "n_docs": 9,
+   "fields": {
+    "person": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 21,
+     "fp": 0,
+     "fn": 0
+    },
+    "person+role+action": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 21,
+     "fp": 0,
+     "fn": 0
+    }
+   }
+  },
+  "DIVIDEND": {
+   "n_docs": 21,
+   "fields": {
+    "kind": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 19,
+     "fp": 0,
+     "fn": 0
+    },
+    "amount": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 18,
+     "fp": 0,
+     "fn": 0
+    },
+    "unit": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 18,
+     "fp": 0,
+     "fn": 0
+    },
+    "period": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 18,
+     "fp": 0,
+     "fn": 0
+    },
+    "fiscal_year": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "tp": 14,
+     "fp": 0,
+     "fn": 0
+    }
+   }
+  },
+  "MERGER_ACQUISITION": {
+   "n_docs": 17,
+   "fields": {
+    "counterparty": {
+     "precision": 1.0,
+     "recall": 0.941,
+     "f1": 0.97,
+     "tp": 16,
+     "fp": 0,
+     "fn": 1
+    },
+    "kind": {
+     "precision": 1.0,
+     "recall": 0.941,
+     "f1": 0.97,
+     "tp": 16,
+     "fp": 0,
+     "fn": 1
+    },
+    "stake_pct": {
+     "precision": 1.0,
+     "recall": 0.909,
+     "f1": 0.952,
+     "tp": 10,
+     "fp": 0,
+     "fn": 1
+    }
+   }
+  }
+ },
+ "llm_errors_all": [
+  {
+   "doc_id": "242988",
+   "gold_type": "MATERIAL_INFO",
+   "llm_type": "OTHER"
+  },
+  {
+   "doc_id": "130651",
+   "gold_type": "BOOK_CLOSURE",
+   "llm_type": "OTHER"
+  },
+  {
+   "doc_id": "155307",
+   "gold_type": "DIVIDEND",
+   "llm_type": "BOOK_CLOSURE"
+  },
+  {
+   "doc_id": "169175",
+   "gold_type": "DIVIDEND",
+   "llm_type": "BOOK_CLOSURE"
+  },
+  {
+   "doc_id": "241299",
+   "gold_type": "DISCLOSURE_INTEREST",
+   "llm_type": "OTHER"
+  },
+  {
+   "doc_id": "117651",
+   "gold_type": "MERGER_ACQUISITION",
+   "llm_type": "MATERIAL_INFO"
+  },
+  {
+   "doc_id": "251217",
+   "gold_type": "MATERIAL_INFO",
+   "llm_type": "OTHER"
+  }
+ ],
+ "details_dev": {
+  "EXEC_CHANGE": {
+   "n_docs": 0,
+   "fields": {}
+  },
+  "DIVIDEND": {
+   "n_docs": 0,
+   "fields": {}
+  },
+  "MERGER_ACQUISITION": {
+   "n_docs": 0,
+   "fields": {}
   }
  },
  "details_test": {
@@ -519,14 +1036,14 @@
    }
   },
   "DIVIDEND": {
-   "n_docs": 19,
+   "n_docs": 21,
    "fields": {
     "kind": {
-     "precision": 1.0,
+     "precision": 0.905,
      "recall": 1.0,
-     "f1": 1.0,
+     "f1": 0.95,
      "tp": 19,
-     "fp": 0,
+     "fp": 2,
      "fn": 0
     },
     "amount": {
@@ -554,41 +1071,41 @@
      "fn": 1
     },
     "fiscal_year": {
-     "precision": 0.8,
+     "precision": 0.706,
      "recall": 0.857,
-     "f1": 0.828,
+     "f1": 0.774,
      "tp": 12,
-     "fp": 3,
+     "fp": 5,
      "fn": 2
     }
    }
   },
   "MERGER_ACQUISITION": {
-   "n_docs": 16,
+   "n_docs": 17,
    "fields": {
     "counterparty": {
-     "precision": 0.357,
-     "recall": 0.312,
-     "f1": 0.333,
+     "precision": 0.333,
+     "recall": 0.294,
+     "f1": 0.312,
      "tp": 5,
-     "fp": 9,
-     "fn": 11
+     "fp": 10,
+     "fn": 12
     },
     "kind": {
      "precision": 1.0,
-     "recall": 0.938,
-     "f1": 0.968,
-     "tp": 15,
+     "recall": 0.941,
+     "f1": 0.97,
+     "tp": 16,
      "fp": 0,
      "fn": 1
     },
     "stake_pct": {
      "precision": 0.714,
-     "recall": 0.5,
-     "f1": 0.588,
+     "recall": 0.455,
+     "f1": 0.556,
      "tp": 5,
      "fp": 2,
-     "fn": 5
+     "fn": 6
     }
    }
   }
@@ -641,6 +1158,11 @@
   },
   {
    "gold_type": "DIVIDEND",
+   "tagger_v2": "BOOK_CLOSURE",
+   "n": 2
+  },
+  {
+   "gold_type": "DIVIDEND",
    "tagger_v2": "OTHER",
    "n": 2
   },
@@ -651,7 +1173,12 @@
   },
   {
    "gold_type": "MATERIAL_INFO",
-   "tagger_v2": "MERGER_ACQUISITION",
+   "tagger_v2": "TRANSMISSION_REPORT",
+   "n": 1
+  },
+  {
+   "gold_type": "MATERIAL_INFO",
+   "tagger_v2": "OTHER",
    "n": 1
   },
   {
@@ -671,22 +1198,7 @@
   },
   {
    "gold_type": "OTHER",
-   "tagger_v2": "BOOK_CLOSURE",
-   "n": 1
-  },
-  {
-   "gold_type": "OTHER",
-   "tagger_v2": "DISCLOSURE_INTEREST",
-   "n": 1
-  },
-  {
-   "gold_type": "OTHER",
    "tagger_v2": "DIVIDEND",
-   "n": 1
-  },
-  {
-   "gold_type": "OTHER",
-   "tagger_v2": "TRANSMISSION_REPORT",
    "n": 1
   }
  ]

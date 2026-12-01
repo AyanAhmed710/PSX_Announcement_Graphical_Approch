@@ -21,11 +21,29 @@ Status as of 2026-11-17, updated 2026-12-01. Numbers below come from
 > versus 0.939 / 0.920 weighted on the 139. That gap is the sampling noise of keeping
 > 8 docs per class. Entity-type numbers are unchanged, because all entity docs were kept.
 
-> **Important:** the reference labels used here are **LLM proposals that a human has
-> not yet verified**. Every score in this report is provisional. Once the team fills
-> in `data/gold/review_sample.csv` and the corrections are saved as
-> `data/gold/gold_labels.jsonl`, rerunning `eval_gold` replaces all the numbers.
-> The pipeline does not change.
+> **Final ground truth (2026-12-01): human + second model.** 138 of the 139 test docs were
+> verified against the PDFs: 67 by the team and 71 by an independent second LLM given the same
+> classes, rules and document text. 285088 is still unchecked. Each row keeps a `reviewer` tag
+> (`data/gold/review_sample.csv`).
+>
+> ## Extraction F1 (LLM vs ground truth, test split, 138 docs)
+>
+> **Event type:** accuracy **0.955**, macro-F1 **0.944**. Title tagger v2 on the same docs:
+> 0.923 / 0.905.
+>
+> **Entities:**
+>
+> | Type | Docs | Field | F1 |
+> |---|---|---|---|
+> | Exec change | 9 (21 people) | person; person + role + action | 1.00; 1.00 |
+> | Dividend | 19 | kind, amount, unit, period, fiscal year | 1.00 for all |
+> | Merger | 17 | counterparty / kind / stake % | 0.97 / 0.97 / 0.95 |
+>
+> **By verifier (event-type accuracy):** team 0.937 (67 docs), second model 0.968 (71 docs).
+>
+> Sources: `eval_results.json` → `llm_type_test`, `llm_details_test`, `llm_type_test_human`,
+> `llm_type_test_second_model`. Charts: `EDA/extraction_and_routing.ipynb` §8.
+> The tables further down still show the earlier provisional figures (against LLM labels).
 
 ---
 

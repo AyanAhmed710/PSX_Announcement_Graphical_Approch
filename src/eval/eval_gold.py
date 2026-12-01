@@ -40,7 +40,7 @@ def _load_jsonl(path: Path) -> pd.DataFrame:
 def load_reference() -> tuple[pd.DataFrame, str]:
     human = GOLD / "gold_labels.jsonl"
     src = human if human.exists() else GOLD / "llm_labels.jsonl"
-    return _load_jsonl(src), ("human-verified" if src == human else "LLM proposals (not yet human-verified)")
+    return _load_jsonl(src), ("verified (human + second model)" if src == human else "LLM proposals (not yet verified)")
 
 
 # ---------------------------------------------------------------- type metrics
@@ -274,7 +274,7 @@ def main() -> None:
     test_ref = ref[ref["doc_id"].isin(df.loc[df["split"] == "test", "doc_id"])]
     dev_ref = ref[ref["doc_id"].isin(df.loc[df["split"] == "dev", "doc_id"])]
     llm = _load_jsonl(GOLD / "llm_labels.jsonl")
-    has_human = ref_kind == "human-verified"
+    has_human = ref_kind.startswith("verified")
     df = df.merge(llm[["doc_id", "event_type"]].rename(columns={"event_type": "llm_type"}), on="doc_id")
     for split in ["dev", "test", "all"]:
         d = df if split == "all" else df[df["split"] == split]
@@ -284,6 +284,14 @@ def main() -> None:
         if has_human:  # LLM extraction F1 is only meaningful against human gold
             results[f"llm_type_{split}"] = type_metrics(d["gold_type"], d["llm_type"], W(d))
             results[f"llm_details_{split}"] = llm_detail_metrics(ref[ref["doc_id"].isin(d["doc_id"])], llm)
+            # scores per verifier: a person vs a second model checking the LLM's labels
+            if split == "test" and "reviewer" in ref:
+                rv = dict(zip(ref["doc_id"], ref["reviewer"].fillna("")))
+                for who in sorted({v for v in rv.values() if v}):
+                    dw = d[d["doc_id"].map(rv) == who]
+                    results[f"llm_type_test_{who}"] = type_metrics(dw["gold_type"], dw["llm_type"], W(dw))
+                    results[f"llm_details_test_{who}"] = llm_detail_metrics(ref[ref["doc_id"].isin(dw["doc_id"])], llm)
+                    results[f"n_test_{who}"] = len(dw)
             results[f"llm_errors_{split}"] = (
                 d[d["gold_type"] != d["llm_type"]][["doc_id", "gold_type", "llm_type"]].to_dict("records"))
 

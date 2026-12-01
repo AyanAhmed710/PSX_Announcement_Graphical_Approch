@@ -188,7 +188,11 @@ rules; **test is never looked at while tuning — all reported scores come from 
 | Title recall: exec change / dividend / merger | 0.89 / 0.89 / **0.60** |
 | OCR word recall (median) | 0.972 |
 
-Full detail: `GOLD_SET_REPORT.md`.
+**Final extraction F1** (ground truth = human + second model, 138 test docs):
+- Event type: accuracy 0.955, macro-F1 0.944.
+- Entities: exec change 1.00, dividend 1.00, merger 0.95–0.97.
+
+Full detail: `GOLD_SET_REPORT.md` and `EDA/extraction_and_routing.ipynb` §8.
 
 ### 5c. Scale-up routing (agreed)
 

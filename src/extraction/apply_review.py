@@ -64,6 +64,8 @@ def main() -> None:
             corrected_details += 1
         rec = {"doc_id": r.doc_id, "event_type": etype, "details": details,
                "reviewer_notes": "" if _blank(r.reviewer_notes) else str(r.reviewer_notes)}
+        if "reviewer" in df.columns and not _blank(r.reviewer):
+            rec["reviewer"] = str(r.reviewer)  # human vs second_model, reported separately
         if "sample_weight" in df.columns:
             rec["sample_weight"] = float(r.sample_weight)
         out.append(rec)

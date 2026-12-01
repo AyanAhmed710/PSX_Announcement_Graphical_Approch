@@ -33,7 +33,7 @@ Code: `src/scraping/psx_client.py` (token handling, 1 req/s rate limit, retry),
 
 | File | Contents |
 |---|---|
-| `data/announcements.csv` | 125,115 announcements, 2018→today, 667 active companies |
+| `data/announcements.csv` | 125,115 announcements, 2018→today, 667 active companies (*removed 2026-12-01: out of scope; regenerate from `data/raw/`*) |
 | `data/companies_1.csv` | 1060 listed instruments with name/sector/flags |
 | `data/kse100_symbols.json` | current 100 KSE-100 constituents |
 | `data/announcements_kse100.csv` | 30,941 announcements for the KSE-100 |
@@ -45,10 +45,11 @@ would be ~13 GB — PDFs are downloaded **selectively** instead (see gold sample
 
 ## EDA ✅ (`EDA/` notebooks, executed with charts)
 
-- `EDA/01_announcements_full_eda.ipynb` — full dataset
-- `EDA/02_announcements_kse100_eda.ipynb` — KSE-100 subset
+- *Original 16 Nov notebooks (full dataset + KSE-100, tagger v1) replaced on 2026-12-01 by*
+  `EDA/kse100_eda.ipynb` — KSE-100 working set with tagger v2 and the 11 forecast classes.
 
-Key findings that shaped the design:
+Key findings that shaped the design (16 Nov, tagger v1; the 2026-12-01 re-run figures
+are in `EDA/kse100_eda.ipynb` §12 and TEAM_BRIEFING.md §3):
 
 1. **Severe class imbalance**: FINANCIAL_RESULT ≈30%, …, MERGER 0.3%, BUYBACK
    0.1%. KSE-100 alone has only 63 mergers / 25 buybacks → rare types must be
@@ -63,6 +64,27 @@ Key findings that shaped the design:
    frequency baseline will be strong; honest comparison required.
 6. Data quality: ~1.4k exact duplicates, ~100 junk titles (both cleaned in
    processed files), 11% of announcements are image-only (no PDF).
+
+### Cleanup + EDA re-run (2026-12-01)
+
+- Removed (out of scope or superseded):
+  - full 667-company `data/announcements.csv` and `data/processed/events.csv`;
+  - the old EDA notebooks and `src/analysis/`;
+  - `data/gold/examples/` and `data/kse100_index_table.csv`;
+  - the 400-row `gold_review.xlsx` and `review_sheet.py`, replaced by `review_sample.csv`.
+- `tag_events` now writes only `events_kse100.csv`.
+- New `EDA/kse100_eda.ipynb` on the working set. It adds:
+  - the transition matrix;
+  - naive forecasting baselines on a strict time split (best: accuracy 0.339, macro-F1 0.286);
+  - the OCR routing pool (5,142 PDFs).
+
+### Gold test split reduced to the review sample (2026-12-01)
+
+- Gold set is now 289 docs: dev 150 + test 139.
+- The 111 test docs outside the human-review sample were removed (rows, OCR, PDFs, LLM labels).
+- `sample_weight` is stored in `gold_sample.csv`; the weights sum to 250, so test metrics
+  still estimate the original split.
+- `review_sample.py` no longer samples.
 
 ## Phase 1 — Information Extraction (in progress)
 
@@ -84,7 +106,6 @@ explicitly and requires per-type reporting):
 
 ### Tagged event streams (`src/extraction/tag_events.py`)
 
-- `data/processed/events.csv` — 123,641 rows (cleaned, tagged)
 - `data/processed/events_kse100.csv` — 30,325 rows
 
 ### Gold annotation sample (`src/extraction/make_gold_sample.py`)
@@ -105,7 +126,7 @@ For extraction F1 we need ground truth. Protocol (model-assisted annotation):
 ### Gold set built (2026-11-17) — see [GOLD_SET_REPORT.md](GOLD_SET_REPORT.md)
 
 - 400/400 PDFs text-extracted (OCR for 336 scanned/mixed docs; median OCR word recall 97.2%).
-- 400/400 LLM label proposals (type + template details); review sheet `data/gold/gold_review.xlsx`.
+- 400/400 LLM label proposals (type + template details); review sample `data/gold/review_sample.csv` (139 test docs: all 43 entity docs + 8 per other class, weighted).
 - Title tagger v2 (rules from dev errors only): test macro-F1 0.884 (v1 0.788).
 - Decision: LLM extracts all entity details; regex field rules dropped (kept as an appendix baseline).
 - Next: human review → `python -m src.extraction.apply_review` → `python -m src.eval.eval_gold`.
@@ -123,7 +144,7 @@ For extraction F1 we need ground truth. Protocol (model-assisted annotation):
 
 ## Next steps
 
-1. **Human review** of `data/gold/gold_review.xlsx` (team) → `apply_review` → `eval_gold`.
+1. **Human review** of `data/gold/review_sample.csv` (team) → `apply_review` → `eval_gold`.
 2. Scale-up: OCR + LLM on ~3.8k entity-titled docs + ~1.3k "Material Information"
    docs (page 1 → type → read to page 5 if entity); title v2 labels elsewhere.
 3. Entity resolution (names ↔ symbols; person dedup).

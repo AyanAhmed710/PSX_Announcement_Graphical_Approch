@@ -65,7 +65,7 @@ Agreed (supersedes the original draft):
   - bare "Material Information" titles (~1.3k): OCR page 1 → LLM type → if an
     entity type, read to page 5 and extract.
 
-Remaining: human review of `data/gold/gold_review.xlsx`, then the final
+Remaining: human review of `data/gold/review_sample.csv`, then the final
 evaluation, then the scale-up run.
 
 ## Phase 2 — Temporal Knowledge Graph

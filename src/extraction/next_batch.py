@@ -4,7 +4,7 @@ No title and no tagger label are shown, so the label is an independent
 judgement from the document content. Order is a fixed shuffle.
 
 Usage:
-    python -m src.extraction.next_batch [N]
+    python -m src.extraction.next_batch [N] [--base data/mi_check --sample mi_sample.csv]
 """
 
 from __future__ import annotations
@@ -24,16 +24,22 @@ GOLD = ROOT / "data" / "gold"
 
 
 def main() -> None:
-    n = int(sys.argv[1]) if len(sys.argv) > 1 else 20
-    sample = pd.read_csv(GOLD / "gold_sample.csv", dtype={"doc_id": str})
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("n", nargs="?", type=int, default=20)
+    ap.add_argument("--base", default=str(GOLD))
+    ap.add_argument("--sample", default="gold_sample.csv")
+    a = ap.parse_args()
+    n, base = a.n, (Path(a.base) if Path(a.base).is_absolute() else ROOT / a.base)
+    sample = pd.read_csv(base / a.sample, dtype={"doc_id": str}, encoding="utf-8-sig")
     sample = sample.sample(frac=1, random_state=11)
-    labels_f = GOLD / "llm_labels.jsonl"
+    labels_f = base / "llm_labels.jsonl"
     done = set()
     if labels_f.exists():
         done = {json.loads(l)["doc_id"] for l in labels_f.read_text(encoding="utf-8").splitlines() if l.strip()}
     shown = 0
     for r in sample.itertuples():
-        f = GOLD / "ocr" / f"{r.doc_id}.json"
+        f = base / "ocr" / f"{r.doc_id}.json"
         if r.doc_id in done or not f.exists():
             continue
         rec = json.loads(f.read_text(encoding="utf-8"))

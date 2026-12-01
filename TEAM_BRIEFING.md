@@ -6,8 +6,9 @@ gold set (OCR → LLM labels → human check). Detail lives in `APPROACH.md`
 
 **One-line summary:** we scraped every PSX announcement since 2018, narrowed the
 work to the 100 KSE-100 companies, used EDA to fix a 15-type event schema (9
-classes for forecasting), and built a 400-document gold set (OCR'd, LLM-labelled).
-**The remaining step is human verification of those 400 labels.**
+classes for forecasting), and built a gold set (OCR'd, LLM-labelled): originally 400
+docs, now 289 (dev 150 + a 139-doc test split). **The remaining step is human
+verification of the 139 test labels.**
 
 ---
 
@@ -47,24 +48,36 @@ Cleaning removed ~1.4k exact duplicates (portal reposts) and ~100 junk "View PDF
 
 ---
 
-## 3. EDA — what we found (EDA/01 full, EDA/02 KSE-100 notebooks)
+## 3. EDA — what we found (`EDA/kse100_eda.ipynb`)
 
-1. **Severe class imbalance.** FINANCIAL_RESULT ≈ 30% of announcements; mergers
-   0.3%, buybacks 0.1%. In KSE-100 there are only 63 mergers, 25 buybacks,
-   18 credit ratings.
-2. **Titles are very informative.** A keyword tagger on the title alone assigns a
-   type to ~88% of announcements → a strong, almost free baseline.
-3. **Dense event streams.** Median gap between a company's consecutive
-   announcements is 5–6 days; ~4 events per company per month → enough history
-   for sequence/graph forecasting.
-4. **Event mix is stable 2019–2026.** 2018 titles are formatted differently
-   (OTHER spikes) → train from 2019 or normalise 2018 titles.
-5. **Strong quarterly seasonality.** Results and board meetings cluster in
-   Feb / Apr / Aug / Oct → the frequency baseline will be hard to beat; we report
-   the comparison honestly either way.
-6. **Data quality.** Duplicates and junk rows (cleaned); 11% of announcements
-   have no PDF.
-7. **PDFs (gold sample).** 73% are image scans (need OCR); 67% are 1–2 pages,
+Re-run on 2026-12-01 on the cleaned KSE-100 set with tagger v2 and the 11
+forecast classes. Section numbers (§) refer to the notebook.
+
+1. **Size.** 30,325 announcements, 100 companies, 2018-01-01 → 2026-11-16.
+   88.1% have a PDF; 0 duplicates after cleaning (§0).
+2. **Uneven activity.** A company has 16 to 931 announcements (median 264), and
+   this is only weakly tied to index weight (r = 0.37) (§2).
+3. **Class balance.** The big classes are BOARD_MEETING 16.2%, DISCLOSURE_INTEREST
+   14.2%, FINANCIAL_RESULT 12.3%, TRANSMISSION_REPORT 10.7% and OTHER 10.6%.
+   RARE_EVENT is 2.8%, of which mergers are 130 and credit ratings 18 (§3–4).
+4. **Stable mix from 2019.** 2018 is anomalous: 32.9% OTHER vs about 8% later,
+   so train from 2019 or handle 2018 separately. CORP_BRIEFING rises steadily;
+   RARE_EVENT spikes in 2023 because of buy-back daily reports (§5, §11).
+5. **Seasonality.** Results, transmissions, AGMs and briefings cluster in
+   reporting months (25–33% of each class falls in its peak month), so calendar
+   features make a strong baseline (§6).
+6. **Dense streams.** The median gap between a company's announcements is 5 days;
+   14.8% fall on the same day; only 0.8% of gaps exceed 90 days (§7).
+7. **Strong next-event structure.**
+   - BOARD_MEETING → FINANCIAL_RESULT 42%
+   - FINANCIAL_RESULT → TRANSMISSION_REPORT 41%
+   - DISCLOSURE_INTEREST → DISCLOSURE_INTEREST 54% (§8)
+8. **Baselines to beat.** On a strict time split (train ≤ 2024, test 2025+), the
+   best naive rule (company × transition majority) gets accuracy 0.339 and
+   macro-F1 0.286 (§9).
+9. **OCR routing pool.** 5,142 PDFs: 2,074 exec change + 1,626 dividend + 130
+   merger + 1,312 bare "Material Information" (§10).
+10. **PDFs (gold sample).** 73% are image scans (need OCR); 67% are 1–2 pages,
    but some run to 200+ pages (annual reports) → we cap pages read.
 
 ---
@@ -122,7 +135,8 @@ never guessed.
 
 **Sample:** 400 KSE-100 documents, stratified — up to 30 per event type, rare
 types take all they have (seed fixed, reproducible).
-**Split:** dev 150 / test 250 (stratified). Dev is used to inspect errors and fix
+**Split:** dev 150 / test 250 (stratified); on 2026-12-01 test was reduced to the
+139-doc review sample (all 43 entity docs + 8 per other class, weighted back to 250). Dev is used to inspect errors and fix
 rules; **test is never looked at while tuning — all reported scores come from test.**
 
 **Two levels of labels:**
@@ -143,9 +157,9 @@ rules; **test is never looked at while tuning — all reported scores come from 
    (G1–G8, `data/gold/labeling_guidelines.md`) settle ambiguous cases, e.g. an AGM
    notice that also approves a dividend is AGM_EGM; a director's share dealing is
    DISCLOSURE_INTEREST, not EXEC_CHANGE.
-4. **Human verification (us).** Every row checked against the actual PDF in
-   `data/gold/gold_review.xlsx`: event type for all 400, type + details for entity
-   docs. Corrections go into yellow columns. The corrected sheet = the gold set.
+4. **Human verification (us).** A class-balanced sample of 139 test docs
+   (`data/gold/review_sample.csv`): event type for all, type + details for the 43
+   entity docs. Corrections go into yellow columns. The corrected sheet = the gold set.
    We also report how often the LLM was right (LLM-vs-human agreement).
 5. **Score** against the human-verified gold (`apply_review` → `eval_gold`).
 
@@ -168,10 +182,9 @@ rules; **test is never looked at while tuning — all reported scores come from 
 
 ### 5b. Gold-set results so far (provisional — reference = LLM labels until review)
 
-| Result (test split, 250 docs) | Value |
+| Result (test split: 139 docs, weighted to represent the original 250) | Value |
 |---|---|
-| Title tagger v2 (rules from dev errors only): accuracy / macro-F1 | **0.896 / 0.884** (v1: 0.796 / 0.788) |
-| Forecast classes (11) macro-F1 | 0.875 |
+| Title tagger v2 (rules from dev errors only): accuracy / macro-F1 | **0.939 / 0.920** (v1: 0.835 / 0.827) |
 | Title recall: exec change / dividend / merger | 0.89 / 0.89 / **0.60** |
 | OCR word recall (median) | 0.972 |
 
@@ -220,9 +233,9 @@ Full detail: `GOLD_SET_REPORT.md`.
 | Graph build, models, baselines, metrics | After that |
 
 **What the team needs to do next:**
-1. Split the 400 rows of `data/gold/gold_review.xlsx`. Start with the 83 flagged rows (LLM ≠ title) and the 64 medium-confidence labels.
-2. Open each PDF (the `local_pdf` link). If the LLM is right, leave the yellow columns empty.
-3. If the type is wrong, write the correct one in `correct_event_type`.
+1. Split the 139 rows of `data/gold/review_sample.csv` (put your name in `reviewer`).
+2. Open each PDF (the `pdf_url` link). Set `type_correct` to Y or N.
+3. If N, write the correct type in `correct_event_type`.
 4. For exec-change / dividend / merger rows, check the details. If they're wrong, put corrected JSON in `correct_details`. **Add anything the LLM missed** (needed for recall). Remove wrong values.
 5. When done: `python -m src.extraction.apply_review`, then `python -m src.eval.eval_gold`.
 

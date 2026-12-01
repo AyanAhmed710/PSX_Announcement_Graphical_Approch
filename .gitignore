@@ -4,9 +4,14 @@ data/processed/
 # PDFs are public and large (~430 MB); fetch with
 #   python -m src.extraction.make_gold_sample --download-only
 data/gold/pdfs/
+# Material Information check PDFs; fetch with: python -m src.extraction.make_mi_sample
+data/mi_check/pdfs/
 data/gold/examples/
 __pycache__/
 *.pyc
 .venv/
 .ipynb_checkpoints/
 ~$*.xlsx
+
+# intermediate export of all PSX companies (regenerate: python -m src.scraping.export_csv)
+data/announcements.csv

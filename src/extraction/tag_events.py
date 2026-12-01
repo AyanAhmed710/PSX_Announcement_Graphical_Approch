@@ -1,10 +1,9 @@
-"""Tag all announcements with event types and forecast classes.
+"""Tag KSE-100 announcements with event types and forecast classes.
 
 Usage:
     python -m src.extraction.tag_events
 
 Outputs:
-    data/processed/events.csv          all companies
     data/processed/events_kse100.csv   KSE-100 subset
 """
 
@@ -38,7 +37,6 @@ def tag_file(src: Path, dst: Path) -> None:
 
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    tag_file(ROOT / "data" / "announcements.csv", OUT_DIR / "events.csv")
     tag_file(ROOT / "data" / "announcements_kse100.csv", OUT_DIR / "events_kse100.csv")
 
 

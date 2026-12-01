@@ -19,6 +19,9 @@ OUT = ROOT / "data" / "gold" / "llm_labels.jsonl"
 
 
 def main() -> None:
+    global OUT
+    if len(sys.argv) > 2 and sys.argv[1] == "--out":  # e.g. --out data/mi_check/llm_labels.jsonl
+        OUT = ROOT / sys.argv[2]
     done = set()
     if OUT.exists():
         done = {json.loads(l)["doc_id"] for l in OUT.read_text(encoding="utf-8").splitlines() if l.strip()}

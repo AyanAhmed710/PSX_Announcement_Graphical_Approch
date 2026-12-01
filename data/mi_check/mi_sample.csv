@@ -1,0 +1,61 @@
+﻿symbol,date,time,title,category,pdf_url,company_name,scraped_at,event_type,forecast_class,doc_id
+AGP,2018-03-13,10:24 AM,DISCLOSURE OF MATERIAL INFORMATION,,https://dps.psx.com.pk/download/document/111584.pdf,AGP Limited,2026-11-16T17:18:30.039915+00:00,MATERIAL_INFO,MATERIAL_INFO,111584
+MCB,2018-04-24,9:17 AM,Disclosure of Material Information,,https://dps.psx.com.pk/download/document/113424.pdf,MCB Bank Limited,2026-11-16T17:41:39.606750+00:00,MATERIAL_INFO,MATERIAL_INFO,113424
+MCB,2018-05-03,11:14 AM,Material Information,,https://dps.psx.com.pk/download/document/114235.pdf,MCB Bank Limited,2026-11-16T17:41:39.606750+00:00,MATERIAL_INFO,MATERIAL_INFO,114235
+FABL,2018-05-31,11:54 AM,Disclosure of Material Information,,https://dps.psx.com.pk/download/document/115017.pdf,Faysal Bank Limited,2026-11-16T17:28:53.599251+00:00,MATERIAL_INFO,MATERIAL_INFO,115017
+MTL,2018-11-13,12:28 PM,MATERIAL INFORMATION,,https://dps.psx.com.pk/download/document/122571.pdf,Millat Tractors Limited,2026-11-16T17:43:10.775884+00:00,MATERIAL_INFO,MATERIAL_INFO,122571
+SRVI,2019-05-16,1:06 PM,Material Information,,https://dps.psx.com.pk/download/document/130986.pdf,Service Industries Limited,2026-11-16T17:54:58.687386+00:00,MATERIAL_INFO,MATERIAL_INFO,130986
+HUBC,2019-09-13,12:15 PM,Material Information,,https://dps.psx.com.pk/download/document/134421.pdf,The Hub Power Company Limited,2026-11-16T17:35:33.140989+00:00,MATERIAL_INFO,MATERIAL_INFO,134421
+SRVI,2019-11-15,3:24 PM,Material Information,,https://dps.psx.com.pk/download/document/139385.pdf,Service Industries Limited,2026-11-16T17:54:58.687386+00:00,MATERIAL_INFO,MATERIAL_INFO,139385
+SEARL,2019-12-18,9:16 AM,Material Information,,https://dps.psx.com.pk/download/document/140545.pdf,The Searle Company Limited,2026-11-16T17:51:39.910267+00:00,MATERIAL_INFO,MATERIAL_INFO,140545
+LOTCHEM,2020-04-27,10:05 AM,Material Information,,https://dps.psx.com.pk/download/document/146563.pdf,Lotte Chemical Pakistan Limited,2026-11-16T17:40:49.179509+00:00,MATERIAL_INFO,MATERIAL_INFO,146563
+POWER,2020-07-01,9:45 AM,MATERIAL INFORMATION,,https://dps.psx.com.pk/download/document/149521.pdf,Power Cement Limited,2026-11-16T17:48:27.201713+00:00,MATERIAL_INFO,MATERIAL_INFO,149521
+MLCF,2020-10-27,12:52 PM,Material Information,,https://dps.psx.com.pk/download/document/155742.pdf,Maple Leaf Cement Factory Limited,2026-11-16T17:42:30.473689+00:00,MATERIAL_INFO,MATERIAL_INFO,155742
+FFC,2020-10-28,11:52 AM,Disclosure of Material Information,,https://dps.psx.com.pk/download/document/155913.pdf,Fauji Fertilizer Company Limited,2026-11-16T17:30:05.278157+00:00,MATERIAL_INFO,MATERIAL_INFO,155913
+AICL,2020-10-29,9:16 AM,Material Information,,https://dps.psx.com.pk/download/document/156102.pdf,Adamjee Insurance Company Limited,2026-11-16T17:18:59.938851+00:00,MATERIAL_INFO,MATERIAL_INFO,156102
+HUBC,2021-02-12,9:10 AM,Material Information,,https://dps.psx.com.pk/download/document/160978.pdf,The Hub Power Company Limited,2026-11-16T17:35:32.101742+00:00,MATERIAL_INFO,MATERIAL_INFO,160978
+SAZEW,2021-03-18,10:24 AM,Material Information,,https://dps.psx.com.pk/download/document/163463.pdf,Sazgar Engineering Works Limited,2026-11-16T17:51:13.846162+00:00,MATERIAL_INFO,MATERIAL_INFO,163463
+SEARL,2021-08-30,2:07 PM,Material Information,,https://dps.psx.com.pk/download/document/171093.pdf,The Searle Company Limited,2026-11-16T17:51:38.649535+00:00,MATERIAL_INFO,MATERIAL_INFO,171093
+NATF,2021-10-11,12:58 PM,Material Information,,https://dps.psx.com.pk/download/document/174074.pdf,National Foods Limited,2026-11-16T17:43:45.332028+00:00,MATERIAL_INFO,MATERIAL_INFO,174074
+KOHC,2021-12-31,4:17 PM,Material Information,,https://dps.psx.com.pk/download/document/179484.pdf,Kohat Cement Company Limited,2026-11-16T17:39:43.943980+00:00,MATERIAL_INFO,MATERIAL_INFO,179484
+CNERGY,2022-01-13,12:57 PM,Material Information,,https://dps.psx.com.pk/download/document/179968.pdf,Cnergyico PK  Limited,2026-11-16T17:24:43.502786+00:00,MATERIAL_INFO,MATERIAL_INFO,179968
+PGLC,2022-04-26,10:55 AM,Material Information,,https://dps.psx.com.pk/download/document/185901.pdf,Pak-Gulf Leasing Company Limited,2026-11-16T17:46:47.732750+00:00,MATERIAL_INFO,MATERIAL_INFO,185901
+EFERT,2022-07-28,10:26 AM,Material Information,,https://dps.psx.com.pk/download/document/190021.pdf,Engro Fertilizers Limited,2026-11-16T17:27:32.983438+00:00,MATERIAL_INFO,MATERIAL_INFO,190021
+OGDC,2022-08-31,12:14 PM,Material Information,,https://dps.psx.com.pk/download/document/191467.pdf,Oil & Gas Development Company Limited,2026-11-16T17:45:18.028317+00:00,MATERIAL_INFO,MATERIAL_INFO,191467
+FHAM,2022-09-08,10:27 AM,Material Information,,https://dps.psx.com.pk/download/document/191803.pdf,First Habib Modaraba,2026-11-16T17:30:27.165892+00:00,MATERIAL_INFO,MATERIAL_INFO,191803
+KAPCO,2022-09-09,9:59 AM,Disclosure of Material Information,,https://dps.psx.com.pk/download/document/191858.pdf,Kot Addu Power Company Limited,2026-11-16T17:39:12.345229+00:00,MATERIAL_INFO,MATERIAL_INFO,191858
+BWCL,2022-10-20,9:55 AM,Material Information,,https://dps.psx.com.pk/download/document/195240.pdf,Bestway Cement Limited,2026-11-16T17:23:42.410897+00:00,MATERIAL_INFO,MATERIAL_INFO,195240
+KAPCO,2022-10-24,3:16 PM,Material Information,,https://dps.psx.com.pk/download/document/195686.pdf,Kot Addu Power Company Limited,2026-11-16T17:39:12.345229+00:00,MATERIAL_INFO,MATERIAL_INFO,195686
+FFC,2023-01-18,9:37 AM,Material Information,,https://dps.psx.com.pk/download/document/200641.pdf,Fauji Fertilizer Company Limited,2026-11-16T17:30:03.934804+00:00,MATERIAL_INFO,MATERIAL_INFO,200641
+LCI,2023-01-18,11:35 AM,Material Information,,https://dps.psx.com.pk/download/document/200667.pdf,Lucky Core Industries Limited,2026-11-16T17:40:27.233386+00:00,MATERIAL_INFO,MATERIAL_INFO,200667
+LOTCHEM,2023-01-24,2:56 PM,Material Information,,https://dps.psx.com.pk/download/document/200954.pdf,Lotte Chemical Pakistan Limited,2026-11-16T17:40:48.481069+00:00,MATERIAL_INFO,MATERIAL_INFO,200954
+HUBC,2023-02-09,11:17 AM,Material Information,,https://dps.psx.com.pk/download/document/201688.pdf,The Hub Power Company Limited,2026-11-16T17:35:30.841860+00:00,MATERIAL_INFO,MATERIAL_INFO,201688
+SAZEW,2023-02-24,4:09 PM,MATERIAL INFORMATION,,https://dps.psx.com.pk/download/document/202772.pdf,Sazgar Engineering Works Limited,2026-11-16T17:51:13.112810+00:00,MATERIAL_INFO,MATERIAL_INFO,202772
+SAZEW,2023-03-06,11:21 AM,Material Information,,https://dps.psx.com.pk/download/document/203750.pdf,Sazgar Engineering Works Limited,2026-11-16T17:51:13.112810+00:00,MATERIAL_INFO,MATERIAL_INFO,203750
+POL,2023-05-24,9:46 AM,Material Information,,https://dps.psx.com.pk/download/document/208832.pdf,Pakistan Oilfields Limited,2026-11-16T17:48:16.639392+00:00,MATERIAL_INFO,MATERIAL_INFO,208832
+OGDC,2023-06-15,2:36 PM,Material Information,,https://dps.psx.com.pk/download/document/210555.pdf,Oil & Gas Development Company Limited,2026-11-16T17:45:18.028317+00:00,MATERIAL_INFO,MATERIAL_INFO,210555
+ATRL,2023-12-21,12:13 PM,Material Information,,https://dps.psx.com.pk/download/document/222858.pdf,Attock Refinery Limited,2026-11-16T17:21:14.259041+00:00,MATERIAL_INFO,MATERIAL_INFO,222858
+MARI,2024-01-11,9:38 AM,Material Information,,https://dps.psx.com.pk/download/document/223735.pdf,Mari Energies Limited,2026-11-16T17:41:29.506234+00:00,MATERIAL_INFO,MATERIAL_INFO,223735
+FHAM,2024-01-30,2:47 PM,Material Information,,https://dps.psx.com.pk/download/document/224479.pdf,First Habib Modaraba,2026-11-16T16:51:08.551025+00:00,MATERIAL_INFO,MATERIAL_INFO,224479
+NATF,2024-02-22,11:01 AM,Material Information,,https://dps.psx.com.pk/download/document/225787.pdf,National Foods Limited,2026-11-16T17:43:44.298545+00:00,MATERIAL_INFO,MATERIAL_INFO,225787
+CPHL,2024-05-15,11:29 AM,Material Information,,https://dps.psx.com.pk/download/document/231730.pdf,Citi Pharma Ltd.,2026-11-16T17:24:55.381164+00:00,MATERIAL_INFO,MATERIAL_INFO,231730
+MTL,2024-08-22,2:49 PM,Material Information,,https://dps.psx.com.pk/download/document/235620.pdf,Millat Tractors Limited,2026-11-16T17:43:06.111560+00:00,MATERIAL_INFO,MATERIAL_INFO,235620
+BAFL,2024-11-14,11:11 AM,Material Information,,https://dps.psx.com.pk/download/document/242779.pdf,Bank Alfalah Limited,2026-11-16T17:21:39.560869+00:00,MATERIAL_INFO,MATERIAL_INFO,242779
+THCCL,2024-11-21,1:48 PM,Material Information,,https://dps.psx.com.pk/download/document/243210.pdf,Thatta Cement Company Limited,2026-11-16T17:00:09.478467+00:00,MATERIAL_INFO,MATERIAL_INFO,243210
+CPHL,2024-12-16,12:18 PM,Material Information,,https://dps.psx.com.pk/download/document/244477.pdf,Citi Pharma Ltd.,2026-11-16T16:49:25.678201+00:00,MATERIAL_INFO,MATERIAL_INFO,244477
+FATIMA,2025-04-08,12:50 PM,Disclosure of Material Information,,https://dps.psx.com.pk/download/document/250731.pdf,Fatima Fertilizer Company Limited,2026-11-16T16:50:44.941230+00:00,MATERIAL_INFO,MATERIAL_INFO,250731
+PPL,2025-04-10,8:51 AM,Material Information,,https://dps.psx.com.pk/download/document/250862.pdf,Pakistan Petroleum Limited,2026-11-16T17:48:34.826650+00:00,MATERIAL_INFO,MATERIAL_INFO,250862
+SYS,2025-07-23,2:11 PM,Disclosure of Material Information,,https://dps.psx.com.pk/download/document/256832.pdf,Systems Limited,2026-11-16T16:59:52.975640+00:00,MATERIAL_INFO,MATERIAL_INFO,256832
+KEL,2025-08-01,3:37 PM,Material Information,,https://dps.psx.com.pk/download/document/257299.pdf,K-Electric Limited,2026-11-16T17:39:24.829581+00:00,MATERIAL_INFO,MATERIAL_INFO,257299
+KAPCO,2025-11-03,3:16 PM,Disclosure of Material Information,,https://dps.psx.com.pk/download/document/264941.pdf,Kot Addu Power Company Limited,2026-11-16T16:54:15.741860+00:00,MATERIAL_INFO,MATERIAL_INFO,264941
+PIOC,2025-11-14,9:52 AM,Material Information,,https://dps.psx.com.pk/download/document/265656.pdf,Pioneer Cement Limited,2026-11-16T16:57:14.201132+00:00,MATERIAL_INFO,MATERIAL_INFO,265656
+HALEON,2025-12-03,8:01 AM,Disclosure of Material Information,,https://dps.psx.com.pk/download/document/266698.pdf,Haleon Pakistan Limited,2026-11-16T16:52:33.742092+00:00,MATERIAL_INFO,MATERIAL_INFO,266698
+FATIMA,2025-12-24,8:50 AM,Disclosure of Material Information,,https://dps.psx.com.pk/download/document/267715.pdf,Fatima Fertilizer Company Limited,2026-11-16T16:50:44.941230+00:00,MATERIAL_INFO,MATERIAL_INFO,267715
+SAZEW,2026-01-20,3:01 PM,Material Information,,https://dps.psx.com.pk/download/document/268935.pdf,Sazgar Engineering Works Limited,2026-11-16T16:58:13.612657+00:00,MATERIAL_INFO,MATERIAL_INFO,268935
+FATIMA,2026-03-24,11:51 AM,Material Information,,https://dps.psx.com.pk/download/document/272876.pdf,Fatima Fertilizer Company Limited,2026-11-16T16:50:44.941230+00:00,MATERIAL_INFO,MATERIAL_INFO,272876
+YOUW,2026-05-05,11:36 AM,Material Information,,https://dps.psx.com.pk/download/document/276656.pdf,Yousaf Weaving Mills Limited,2026-11-16T17:01:06.293200+00:00,MATERIAL_INFO,MATERIAL_INFO,276656
+MTL,2026-05-07,12:05 PM,Material Information,,https://dps.psx.com.pk/download/document/276811.pdf,Millat Tractors Limited,2026-11-16T16:55:33.849077+00:00,MATERIAL_INFO,MATERIAL_INFO,276811
+MTL,2026-05-12,10:06 AM,Material Information,,https://dps.psx.com.pk/download/document/277041.pdf,Millat Tractors Limited,2026-11-16T16:55:33.849077+00:00,MATERIAL_INFO,MATERIAL_INFO,277041
+SNGP,2026-07-10,3:44 PM,DISCLOSURE OF MATERIAL INFORMATION,,https://dps.psx.com.pk/download/document/279802.pdf,Sui Northern Gas Pipelines Limited,2026-11-16T16:59:14.851231+00:00,MATERIAL_INFO,MATERIAL_INFO,279802
+FATIMA,2026-09-22,1:03 PM,Material Information,,https://dps.psx.com.pk/download/document/283183.pdf,Fatima Fertilizer Company Limited,2026-11-16T16:50:44.940229+00:00,MATERIAL_INFO,MATERIAL_INFO,283183
+AIRLINK,2026-11-04,2:00 PM,Material Information,,https://dps.psx.com.pk/download/document/288596.pdf,Air Link Communication Limited,2026-11-16T16:47:28.101422+00:00,MATERIAL_INFO,MATERIAL_INFO,288596

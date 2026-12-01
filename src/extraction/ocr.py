@@ -10,14 +10,17 @@ machine, so documents are processed by a pool of single-threaded workers.
 Usage:
     python -m src.extraction.ocr                 # gold sample
     python -m src.extraction.ocr --ids 277230 274976
+    python -m src.extraction.ocr --base data/mi_check --sample mi_sample.csv
+    python -m src.extraction.ocr --base data/mi_check --sample mi_sample.csv         --ids 123 456 --as-type MERGER_ACQUISITION --redo   # read on to page 5
 
-Output: data/gold/ocr/<doc_id>.json
+Output: <base>/ocr/<doc_id>.json  (PDFs read from <base>/pdfs/)
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 from multiprocessing import Pool
@@ -38,6 +41,9 @@ DPI = 200
 MIN_EMBEDDED_CHARS = 200
 SHORT_COVER_CHARS = 800
 ENTITY_CANDIDATES = {"EXEC_CHANGE", "DIVIDEND", "MERGER_ACQUISITION"}
+# cover letters that only point to the real content ("enclosed as Annexure A",
+# "disclosure form attached"): the event is on the next page
+POINTS_TO_ENCLOSURE = re.compile(r"annex|disclosure form|enclosed (?:herewith|as)", re.I)
 WORKERS = 10
 
 _engine: RapidOCR | None = None
@@ -53,7 +59,9 @@ def page_cap(event_type: str) -> int:
 
 
 def needs_more_pages(first_page: dict, event_type: str) -> bool:
-    """Read past page 1 only for entity-type candidates or a short cover page.
+    """Read past page 1 only for entity-type candidates, a short cover page, or a
+    cover letter whose content is in an enclosure (found on gold doc 272284:
+    "Disclosure of Material Information" whose merger was only in Annexure A).
 
     Pages 2-3 of financial reports are dense statements (150+ OCR lines each)
     that never decide the event type; the cover letter on page 1 does.
@@ -62,7 +70,7 @@ def needs_more_pages(first_page: dict, event_type: str) -> bool:
         return True
     text = first_page["embedded_text"] if len(first_page["embedded_text"]) >= MIN_EMBEDDED_CHARS \
         else first_page["ocr_text"]
-    return len(text) < SHORT_COVER_CHARS
+    return len(text) < SHORT_COVER_CHARS or bool(POINTS_TO_ENCLOSURE.search(text))
 
 
 def ocr_page(engine: RapidOCR, page: pymupdf.Page) -> dict:
@@ -80,8 +88,8 @@ def ocr_page(engine: RapidOCR, page: pymupdf.Page) -> dict:
     }
 
 
-def process(engine: RapidOCR, doc_id: str, event_type: str) -> dict:
-    doc = pymupdf.open(PDF_DIR / f"{doc_id}.pdf")
+def process(engine: RapidOCR, doc_id: str, event_type: str, pdf_dir: Path = PDF_DIR) -> dict:
+    doc = pymupdf.open(pdf_dir / f"{doc_id}.pdf")
     n_total = doc.page_count
     pages = []
     for i in range(min(n_total, page_cap(event_type))):
@@ -98,11 +106,11 @@ def process(engine: RapidOCR, doc_id: str, event_type: str) -> dict:
     return {"doc_id": doc_id, "n_pages_total": n_total, "n_pages_read": len(pages), "pages": pages}
 
 
-def _work(args: tuple[str, str]) -> tuple[str, str | None]:
-    doc_id, event_type = args
+def _work(args: tuple[str, str, Path, Path]) -> tuple[str, str | None]:
+    doc_id, event_type, pdf_dir, out_dir = args
     try:
-        out = process(_engine, doc_id, event_type)
-        (OUT_DIR / f"{doc_id}.json").write_text(
+        out = process(_engine, doc_id, event_type, pdf_dir)
+        (out_dir / f"{doc_id}.json").write_text(
             json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8"
         )
         return doc_id, None
@@ -114,15 +122,21 @@ def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--ids", nargs="*")
     p.add_argument("--workers", type=int, default=WORKERS)
+    p.add_argument("--base", default=str(GOLD), help="folder holding the sample csv, pdfs/ and ocr/")
+    p.add_argument("--sample", default="gold_sample.csv")
+    p.add_argument("--as-type", help="treat every doc as this event type (sets the page cap)")
+    p.add_argument("--redo", action="store_true", help="overwrite existing OCR output")
     args = p.parse_args()
 
-    sample = pd.read_csv(GOLD / "gold_sample.csv", dtype={"doc_id": str})
+    base = Path(args.base) if Path(args.base).is_absolute() else ROOT / args.base
+    pdf_dir, out_dir = base / "pdfs", base / "ocr"
+    sample = pd.read_csv(base / args.sample, dtype={"doc_id": str}, encoding="utf-8-sig")
     if args.ids:
         sample = sample[sample["doc_id"].isin(args.ids)]
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
 
-    todo = [(r.doc_id, r.event_type) for r in sample.itertuples()
-            if not (OUT_DIR / f"{r.doc_id}.json").exists()]
+    todo = [(r.doc_id, args.as_type or r.event_type, pdf_dir, out_dir) for r in sample.itertuples()
+            if args.redo or not (out_dir / f"{r.doc_id}.json").exists()]
     print(f"{len(sample) - len(todo)} already done, {len(todo)} to OCR "
           f"with {args.workers} workers", flush=True)
     t0 = time.time()

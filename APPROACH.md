@@ -145,12 +145,28 @@ title rule can separate them.
 
 Two-step handling for these documents:
 
-1. **OCR page 1 only** and let the LLM classify the event type from content.
+1. **OCR page 1** and let the LLM classify the event type from content.
+   - Exception: if page 1 is only a cover letter pointing to an enclosure
+     ("Annexure A", "disclosure form", "enclosed herewith"), the next pages are
+     read too, because the event is in the enclosure.
+   - Found in gold doc 272284 (LOTCHEM, "Disclosure of Material Information"):
+     its offer for 56.19% of Engro Polymer & Chemicals was only on page 2.
+   - Rule: `POINTS_TO_ENCLOSURE` in `src/extraction/ocr.py`.
 2. Then, depending on the result:
    - **not** EXEC_CHANGE / DIVIDEND / MERGER_ACQUISITION → keep the event type
      only (page 1 is enough); no further reading.
    - **one of the 3 entity types** → read on up to **page 5** and extract the
      entity template (people/roles, dividend amounts, merger counterparty).
+
+**Validation before the full run.** `data/mi_check/` holds a simple random sample of 60 bare-MI PDFs, drawn
+outside the gold set (`make_mi_sample.py`, seed 2026). They are OCR'd, labelled with the same LLM protocol, and
+reviewed by the team (`mi_review.csv`), then scored with `python -m src.eval.eval_mi`.
+
+The LLM labels so far say 18/60 (30%, 95% CI 20–42%) hide an entity event, mostly mergers. That is about 394
+of the 1,312 pool documents.
+
+Decision rule: if human-checked LLM type accuracy is ≥ 0.85, run all 1,312. Otherwise fix the protocol and
+re-test on a new sample.
 
 Cost: ~1,312 page-1 reads (~1 h OCR on a laptop) plus extra pages for the
 minority that turn out to be entity events.
@@ -256,7 +272,7 @@ counts, to show per-type results and justify the grouping.
 
 Gold set built: 400/400 OCR'd and LLM-labelled; provisional results in
 `GOLD_SET_REPORT.md`. **Remaining before scale-up: human verification of the
-400 labels** (`data/gold/gold_review.xlsx` → `apply_review` → `eval_gold`).
+labels** on the 139-doc test sample (`data/gold/review_sample.csv` → `apply_review` → `eval_gold`).
 
 Open question for the team: is an oil/gas working-interest farm-in a
 MERGER_ACQUISITION or MATERIAL_INFO? Decide during review and add it to the

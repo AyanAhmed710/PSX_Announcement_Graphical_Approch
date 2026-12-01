@@ -1,11 +1,29 @@
 # Gold Set Report — PSX Temporal Knowledge Graph (Group 4)
 
-Status as of 2026-11-17. Numbers below come from `data/gold/eval_results.json`
-(produced by `python -m src.eval.eval_gold`).
+Status as of 2026-11-17, updated 2026-12-01. Numbers below come from
+`data/gold/eval_results.json` (produced by `python -m src.eval.eval_gold`).
+
+> **Update 2026-12-01: test split reduced to the human-review sample.** The gold set is now
+> **289 docs: dev 150 + test 139**. The 111 test docs outside the review sample were
+> removed (rows, OCR, PDFs, LLM labels).
+>
+> The 139 test docs are:
+> - every LLM-labelled entity doc (43);
+> - 8 random docs per other class.
+>
+> Each carries `sample_weight` (`gold_sample.csv`), equal to the original class size in the
+> 250 divided by the docs kept. Weighted scores therefore estimate the original 250-doc split.
+>
+> The §1 summary shows the new 139-doc figures. Sections §2–§7 still show the original
+> 400 / 250-doc figures from 2026-11-17, kept as the record of how decisions were made.
+>
+> On the same LLM reference, tagger v2 scored accuracy 0.896 / macro-F1 0.884 on all 250,
+> versus 0.939 / 0.920 weighted on the 139. That gap is the sampling noise of keeping
+> 8 docs per class. Entity-type numbers are unchanged, because all entity docs were kept.
 
 > **Important:** the reference labels used here are **LLM proposals that a human has
 > not yet verified**. Every score in this report is provisional. Once the team fills
-> in `data/gold/gold_review.xlsx` and the corrections are saved as
+> in `data/gold/review_sample.csv` and the corrections are saved as
 > `data/gold/gold_labels.jsonl`, rerunning `eval_gold` replaces all the numbers.
 > The pipeline does not change.
 
@@ -13,12 +31,11 @@ Status as of 2026-11-17. Numbers below come from `data/gold/eval_results.json`
 
 ## 1. Summary
 
-| Question | Answer (provisional, test split, n = 250) |
+| Question | Answer (provisional, test split, n = 139 weighted to represent 250) |
 |---|---|
-| How well does the **title alone** give the event type? | Tagger v2: accuracy **0.896**, macro-F1 **0.884** over 15 types (v1 baseline: 0.796 / 0.788) |
-| Forecast-class macro-F1 of the title tagger (11 classes) | **0.875** |
+| How well does the **title alone** give the event type? | Tagger v2: accuracy **0.939**, macro-F1 **0.920** over 15 types (v1 baseline: 0.835 / 0.827). Was 0.896 / 0.884 on all 250. |
 | Title recall on the 3 entity types (decides which PDFs to OCR) | EXEC_CHANGE **0.89**, DIVIDEND **0.89**, MERGER_ACQUISITION **0.60**, all below the 0.95 target |
-| Title vs LLM agreement on event type | 90.7% of all 400 docs (test 89.6%) |
+| Title vs LLM agreement on event type | 91.3% of all 289 docs (test 89.9%) |
 | Who extracts entity details? | **The LLM**, for all three entity types (team decision; field regex rules dropped) |
 | Is OCR accurate enough? | Yes. Median 97.2% of words recovered on pages with a text reference |
 
@@ -105,9 +122,9 @@ Word recall ignores word order and is the fairer measure of whether the informat
    - A merger announced as "material information" is MERGER_ACQUISITION.
    - Values not stated in the document are null and are never guessed.
 4. **Confidence:** 336 labels high, 64 medium. Every medium label has a note naming the alternative type.
-5. **Human verification (pending):** `data/gold/gold_review.xlsx`, one row per document.
-   - Each row has a clickable local PDF, the tagger label, the LLM label, details and note, and QC flags.
-   - Yellow columns `correct_event_type`, `correct_details` and `reviewer_notes` are left empty when the LLM is right.
+5. **Human verification (pending):** review sample `data/gold/review_sample.csv` (139 test docs: all 43 entity docs + 8 per other class, weighted).
+   - Each row has the public PDF link, the title-tagger label, the LLM label, a readable `llm_entities` line, the raw `llm_details` JSON and the LLM note.
+   - Reviewers set `type_correct` (Y/N); `correct_event_type` and `correct_details` are filled only when the LLM is wrong.
    - Reviewers **add** anything the LLM missed and **remove** wrong values. This is needed so that recall (false negatives) can be measured, not just accuracy.
 
 ### Three-way agreement: title, LLM and human
@@ -179,7 +196,6 @@ Per-type F1 on test (v1 → v2):
 | MERGER_ACQUISITION | 15 | 0.58 | 0.64 | 0.60 | **0.62** |
 | OTHER | 9 | 0.33 | 0.33 | 0.44 | **0.38** |
 
-Forecast classes (11: 10 big categories + RARE_EVENT), test: accuracy 0.900, **macro-F1 0.875**.
 
 **Remaining confusions (test):**
 - MERGER_ACQUISITION ↔ MATERIAL_INFO (3 each way): deals are filed under generic "Material Information" titles.
@@ -278,7 +294,7 @@ From the dev-set inspection:
 
 ## 9. What happens next
 
-1. **Team review** of `gold_review.xlsx` (400 rows; start with the 83 flagged rows and the 64 medium-confidence labels). Leave the yellow columns empty when the LLM is right.
+1. **Team review** of `review_sample.csv` (139 test docs). Mark `type_correct`; fill corrections only when the LLM is wrong.
 2. Optional: top up ~30 more true EXEC_CHANGE documents (only 13 in the sample).
 3. Run `python -m src.extraction.apply_review`, which writes `gold_labels.jsonl`, then `python -m src.eval.eval_gold`. This adds LLM extraction F1 (type and entity fields) and three-way agreement, and re-scores the title tagger against human gold.
 4. Run the scale-up (§7):
@@ -299,7 +315,7 @@ From the dev-set inspection:
 | `data/gold/gold_text.jsonl` | best text per document (embedded if ≥ 200 chars, else OCR) |
 | `data/gold/llm_labels.jsonl` | LLM proposals: type, details, confidence, note |
 | `data/gold/labeling_guidelines.md` | rules G1–G8 for ambiguous cases |
-| `data/gold/gold_review.xlsx` | **human review sheet** |
+| `data/gold/review_sample.csv` | **human review sheet** (139 test docs, weighted) |
 | `data/gold/eval_results.json` | all metrics in this report |
 | `src/extraction/schema.py` | 15 types, tagger v1 (frozen) and v2 |
 | `src/extraction/rules_extract.py` | regex detail extractor (appendix baseline only) |

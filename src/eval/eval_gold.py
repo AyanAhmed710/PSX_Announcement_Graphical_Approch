@@ -45,14 +45,21 @@ def load_reference() -> tuple[pd.DataFrame, str]:
 
 # ---------------------------------------------------------------- type metrics
 
-def type_metrics(y_true: pd.Series, y_pred: pd.Series) -> dict:
+def type_metrics(y_true: pd.Series, y_pred: pd.Series, weight: pd.Series | None = None) -> dict:
+    """Per-class P/R/F1. `weight` = sampling weights when the reference is a
+    class-balanced sample, so the scores estimate the full split; `support`
+    then becomes the weighted (estimated) class size."""
     labels = sorted(set(y_true) | set(y_pred))
-    p, r, f, s = precision_recall_fscore_support(y_true, y_pred, labels=labels, zero_division=0)
-    per = {lab: {"precision": round(pi, 3), "recall": round(ri, 3), "f1": round(fi, 3), "support": int(si)}
+    w = None if weight is None else weight.values
+    p, r, f, s = precision_recall_fscore_support(y_true, y_pred, labels=labels, zero_division=0, sample_weight=w)
+    if w is not None:
+        s = [float(w[(y_true == lab).values].sum()) for lab in labels]
+    per = {lab: {"precision": round(pi, 3), "recall": round(ri, 3), "f1": round(fi, 3), "support": round(float(si), 1)}
            for lab, pi, ri, fi, si in zip(labels, p, r, f, s)}
     present = [lab for lab in labels if per[lab]["support"] > 0]
+    hit = (y_true.values == y_pred.values)
     return {
-        "accuracy": round(float((y_true.values == y_pred.values).mean()), 3),
+        "accuracy": round(float(hit.mean() if w is None else (hit * w).sum() / w.sum()), 3),
         "macro_f1": round(sum(per[l]["f1"] for l in present) / len(present), 3),
         "per_class": per,
     }
@@ -247,18 +254,23 @@ def main() -> None:
     texts = dict(zip(texts_df["doc_id"], texts_df["text"]))
     ref, ref_kind = load_reference()
 
+    # sampling weights live in gold_sample.csv (test split is a class-balanced sample)
     df = sample.merge(ref[["doc_id", "event_type", "details"]].rename(columns={"event_type": "gold_type"}),
                       on="doc_id", how="inner")
+    # class-balanced review sample -> weight rows so scores estimate the full split
+    wcol = "sample_weight" if "sample_weight" in df else None
+    W = (lambda d: d[wcol]) if wcol else (lambda d: None)
     df["tagger_v1"] = df["title"].map(schema.tag_event_v1)
     df["tagger_v2"] = df["title"].map(schema.tag_event)
 
     results = {"reference": ref_kind, "n_docs": len(df), "splits": df["split"].value_counts().to_dict()}
+    results["weighted_sample"] = bool(wcol)
     for split in ["dev", "test"]:
         d = df[df["split"] == split]
-        results[f"type_{split}_v1"] = type_metrics(d["gold_type"], d["tagger_v1"])
-        results[f"type_{split}_v2"] = type_metrics(d["gold_type"], d["tagger_v2"])
-        results[f"forecast_{split}_v2"] = type_metrics(d["gold_type"].map(schema.forecast_class),
-                                                       d["tagger_v2"].map(schema.forecast_class))
+        if d.empty:  # e.g. only the test review sample has been labelled
+            continue
+        results[f"type_{split}_v1"] = type_metrics(d["gold_type"], d["tagger_v1"], W(d))
+        results[f"type_{split}_v2"] = type_metrics(d["gold_type"], d["tagger_v2"], W(d))
     test_ref = ref[ref["doc_id"].isin(df.loc[df["split"] == "test", "doc_id"])]
     dev_ref = ref[ref["doc_id"].isin(df.loc[df["split"] == "dev", "doc_id"])]
     llm = _load_jsonl(GOLD / "llm_labels.jsonl")
@@ -266,10 +278,14 @@ def main() -> None:
     df = df.merge(llm[["doc_id", "event_type"]].rename(columns={"event_type": "llm_type"}), on="doc_id")
     for split in ["dev", "test", "all"]:
         d = df if split == "all" else df[df["split"] == split]
+        if d.empty:
+            continue
         results[f"agreement_{split}"] = agreement(d, has_human)
         if has_human:  # LLM extraction F1 is only meaningful against human gold
-            results[f"llm_type_{split}"] = type_metrics(d["gold_type"], d["llm_type"])
+            results[f"llm_type_{split}"] = type_metrics(d["gold_type"], d["llm_type"], W(d))
             results[f"llm_details_{split}"] = llm_detail_metrics(ref[ref["doc_id"].isin(d["doc_id"])], llm)
+            results[f"llm_errors_{split}"] = (
+                d[d["gold_type"] != d["llm_type"]][["doc_id", "gold_type", "llm_type"]].to_dict("records"))
 
     issuers = dict(zip(sample["doc_id"], sample["company_name"]))
     results["details_dev"] = detail_metrics(dev_ref, texts, issuers)
@@ -285,8 +301,12 @@ def main() -> None:
     print(f"reference: {ref_kind} | docs: {len(df)} -> {out}")
     for split in ["dev", "test"]:
         for v in ["v1", "v2"]:
-            m = results[f"type_{split}_{v}"]
-            print(f"{split} tagger {v}: accuracy {m['accuracy']} macro-F1 {m['macro_f1']}")
+            m = results.get(f"type_{split}_{v}")
+            if m:
+                print(f"{split} tagger {v}: accuracy {m['accuracy']} macro-F1 {m['macro_f1']}")
+        m = results.get(f"llm_type_{split}")
+        if m:
+            print(f"{split} LLM event type: accuracy {m['accuracy']} macro-F1 {m['macro_f1']}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,26 @@
+{
+ "reference": "LLM labels (not yet human-verified)",
+ "n_docs": 60,
+ "content_mix": {
+  "MATERIAL_INFO": 35,
+  "MERGER_ACQUISITION": 16,
+  "OTHER": 4,
+  "DISCLOSURE_INTEREST": 3,
+  "EXEC_CHANGE": 2
+ },
+ "hidden_entity_share": {
+  "k": 18,
+  "n": 60,
+  "share": 0.3,
+  "ci95": [
+   0.199,
+   0.425
+  ],
+  "estimated_docs_in_pool": [
+   261,
+   394,
+   558
+  ],
+  "pool": 1312
+ }
+}

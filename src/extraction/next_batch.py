@@ -29,10 +29,17 @@ def main() -> None:
     ap.add_argument("n", nargs="?", type=int, default=20)
     ap.add_argument("--base", default=str(GOLD))
     ap.add_argument("--sample", default="gold_sample.csv")
+    ap.add_argument("--shard", default="", help="K/M: only docs at positions i with i %% M == K (for parallel labellers)")
+    ap.add_argument("--reverse", action="store_true", help="walk the (sharded) order from the end, to help another labeller without overlap")
     a = ap.parse_args()
     n, base = a.n, (Path(a.base) if Path(a.base).is_absolute() else ROOT / a.base)
     sample = pd.read_csv(base / a.sample, dtype={"doc_id": str}, encoding="utf-8-sig")
-    sample = sample.sample(frac=1, random_state=11)
+    sample = sample.sample(frac=1, random_state=11).reset_index(drop=True)
+    if a.shard:
+        k, m = map(int, a.shard.split("/"))
+        sample = sample[sample.index % m == k]
+    if a.reverse:
+        sample = sample.iloc[::-1]
     labels_f = base / "llm_labels.jsonl"
     done = set()
     if labels_f.exists():

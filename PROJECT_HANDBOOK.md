@@ -38,10 +38,10 @@ Repository: https://github.com/AyanAhmed710/PSX_Announcement_Graphical_Approch
    - event type: accuracy **0.955**, macro-F1 **0.944**;
    - entities: exec change **1.00**, dividend **1.00**, merger **0.95–0.97**.
 8. **Key discovery:** a bare **"Material Information"** title often hides a merger or exec change. A random check of
-   60 such documents found **30% hide an entity event**. So those 1,312 PDFs are also routed to OCR + LLM.
+   60 such documents found **30% hide an entity event**. So all 1,324 such documents are also routed to OCR + LLM.
 9. **Scale-up workload:**
-   - **5,142 PDFs** go to OCR + LLM: 2,074 exec change, 1,626 dividend, 130 merger and 1,312 "Material
-     Information" titles;
+   - **5,680 documents** (5,142 PDFs + 538 image scans) go to OCR + LLM: 2,354 exec change, 1,872 dividend,
+     130 merger and 1,324 "Material Information" titles;
    - the other ~24.6k announcements keep their title label.
 10. **Next:** run the scale-up, resolve entities (link the same person across companies), build the temporal
     knowledge graph, train the forecasting model, and compare it against the frequency and text-only baselines.
@@ -162,10 +162,11 @@ Rate limit: 1 request/second, with automatic retries (tenacity). Code: `src/scra
 | All announcements 2018+ (667 companies) | 125,115 raw; 123,641 cleaned | raw files in `data/raw/` (not in git). The full-company CSVs were removed on 1 Dec as out of scope; regenerate with `python -m src.scraping.export_csv` |
 | KSE-100 constituents and weights | 100 symbols | `data/kse100_symbols.json`, `data/kse100_weights.csv` |
 | **KSE-100 announcements** | 30,941 raw → **30,325 cleaned** | `data/announcements_kse100.csv` → `data/processed/events_kse100.csv` |
-| KSE-100 announcements with a PDF | **26,729 (88.1%)** | same |
+| KSE-100 announcements with a file | **30,323 (99.99%)**: 26,729 PDF + 3,594 image (GIF scan); 2 have none | same, columns `file_url`, `file_type`; image links in `data/image_links.csv` |
 | Date range | 2018-01-01 → 2026-11-16 | same |
 
-`data/processed/events_kse100.csv` is the working file. Each row has `event_type` (tagger v2) and `forecast_class`.
+`data/processed/events_kse100.csv` is the working file. Each row has `event_type` (tagger v2), `forecast_class`, `file_url` and
+`file_type` (pdf, image or none), in clock order within each company.
 Build it with `python -m src.extraction.tag_events`.
 
 ### 4.4 Why KSE-100 only (decision)
@@ -183,7 +184,7 @@ Section numbers (§) below refer to the notebook.
 
 | § | Finding | Number |
 |---|---|---|
-| 0 | Size | 30,325 announcements, 100 companies, 2018-01-01 → 2026-11-16; 88.1% with PDF; 0 duplicates after cleaning |
+| 0 | Size | 30,325 announcements, 100 companies, 2018-01-01 → 2026-11-16; all but 2 have a file (88.1% PDF, 11.9% image scan); 0 duplicates after cleaning |
 | 1 | Volume | ~3.0k per year (2019–2022) rising to ~3.7–3.9k (2023–2025); 2026 partial |
 | 2 | Uneven activity | 16 to 931 announcements per company (median 264); only weakly tied to index weight (r = 0.37). Most active: PSX 931, PKGS 739, BAFL 606, HBL 580 |
 | 3 | Class shares | BOARD_MEETING 16.2%, DISCLOSURE_INTEREST 14.2%, FINANCIAL_RESULT 12.3%, TRANSMISSION_REPORT 10.7%, OTHER 10.6%, AGM_EGM 9.6%, EXEC_CHANGE 7.8%, DIVIDEND 6.2%, MATERIAL_INFO 5.3%, CORP_BRIEFING 4.3%, BUYBACK 1.1%, BOOK_CLOSURE 0.9%, MERGER_ACQUISITION 0.4%, RIGHTS_ISSUE 0.3%, CREDIT_RATING 0.1% |
@@ -191,10 +192,10 @@ Section numbers (§) below refer to the notebook.
 | 5 | Mix over time | Stable 2019–2026. **2018 is anomalous**: 32.9% OTHER vs ~8% later, because titles were formatted differently. CORP_BRIEFING rises steadily (0.5% → 7.3%). RARE_EVENT spikes in 2023 (buy-back daily reports) |
 | 6 | Seasonality | Results, transmission reports, AGMs and briefings cluster in reporting months; 25–33% of each such class falls in its peak month (October/November) |
 | 7 | Dense streams | Median gap between a company's announcements: **5 days**; 14.8% are same-day; only 0.8% of gaps exceed 90 days; median 3 per active company-month |
-| 8 | Transitions | P(next \| current): BOARD_MEETING → FINANCIAL_RESULT 42%; FINANCIAL_RESULT → TRANSMISSION_REPORT 41%; DISCLOSURE_INTEREST → DISCLOSURE_INTEREST 54%; RARE_EVENT → RARE_EVENT 41% |
-| 9 | Naive forecasting baselines (train ≤ 2024, test 2025+, 22,931 train / 7,294 test pairs) | Global majority: acc 0.154, macro-F1 0.024. Repeat last class: 0.222 / 0.224. Company majority: 0.214 / 0.128. Transition majority: 0.325 / 0.256. **Company × transition: 0.339 / 0.286, the floor the graph model must beat** |
-| 10 | OCR routing pool | 2,074 + 1,626 + 130 + 1,312 = **5,142 PDFs** (§15) |
-| 11 | Data quality | 6–16% without PDF per year; title length median 54 characters |
+| 8 | Transitions | P(next \| current): BOARD_MEETING → FINANCIAL_RESULT 45%; FINANCIAL_RESULT → TRANSMISSION_REPORT 42%; DISCLOSURE_INTEREST → DISCLOSURE_INTEREST 54%; RARE_EVENT → RARE_EVENT 42% |
+| 9 | Naive forecasting baselines (train ≤ 2024, test 2025+, 22,931 train / 7,294 test pairs) | Global majority: acc 0.154, macro-F1 0.024. Repeat last class: 0.225 / 0.227. Company majority: 0.214 / 0.128. Transition majority: 0.335 / 0.263. **Company × transition: 0.344 / 0.292, the floor the graph model must beat** |
+| 10 | OCR routing pool | 2,354 + 1,872 + 130 + 1,324 = **5,680 documents** (§15) |
+| 11 | Data quality | 6–16% of files per year are image scans instead of PDFs (47% of DISCLOSURE_INTEREST); title length median 54 characters |
 
 **Implications:**
 - Training should start in 2019, or treat 2018 carefully.
@@ -684,7 +685,7 @@ These numbers drove the decision to use the LLM for entities.
   "Material Information".
 - The title is an envelope, not an event.
 - Across KSE-100, **1,324 of 30,325 announcements (4.4%)** are titled only "Material Information" or
-  "Disclosure of Material Information"; 1,312 have a PDF.
+  "Disclosure of Material Information"; 1,312 are PDFs and 12 are image scans.
 - 96 of the 100 companies use this title. The heaviest users are HUBC (48), MARI (47), KEL (46), KAPCO (43),
   FFC (37), SAZEW (37), MTL (34) and EFERT (34). Usage is growing every year (91 in 2018 → ~195 a year in
   2024–2026).
@@ -730,7 +731,7 @@ python -m src.extraction.apply_review --base data/mi_check --sheet mi_review.csv
 python -m src.eval.eval_mi
 ```
 This prints LLM accuracy on MI documents with a 95% interval, and applies the decision rule: **≥ 85% accuracy →
-run all 1,312 through the LLM**; otherwise fix the protocol and re-test on a new sample.
+run all 1,324 through the LLM**; otherwise fix the protocol and re-test on a new sample.
 
 ---
 
@@ -746,7 +747,7 @@ run all 1,312 through the LLM**; otherwise fix the protocol and re-test on a new
                                                                 → if entity type: read to page 5 + extract
 ```
 
-| Group | Announcements | With PDF → LLM | No PDF → title only |
+| Group | Documents → OCR + LLM | PDF | Image (GIF scan) |
 |---|---|---|---|
 | EXEC_CHANGE (title) | 2,354 | 2,074 | 280 |
 | DIVIDEND (title) | 1,872 | 1,626 | 246 |
@@ -756,7 +757,8 @@ run all 1,312 through the LLM**; otherwise fix the protocol and re-test on a new
 
 **Effort:**
 - OCR: ~7k pages, about 3–4 hours locally with 4 workers.
-- LLM: ~5.1k documents, plus a second pass for the ~30% of MI documents that turn out to be entity types.
+- The 538 image scans are one page each and go through the same steps.
+- LLM: ~5.7k documents, plus a second pass for the ~30% of MI documents that turn out to be entity types.
 
 The team prefers the LLM in chat (Claude) over a paid API for cost. An API script (`src/extraction/llm_extract.py`)
 is not built; it would be needed for a fully automated, re-runnable run.
@@ -797,7 +799,7 @@ is not built; it would be needed for a fully automated, re-runnable run.
 | Temporal graph model | RE-GCN / TGN-style over the quadruples; predicts each company's next event (11 forecast classes) |
 | Frequency baseline | Per-company event frequency + quarterly seasonality |
 | Text-only baseline | Classifier over the titles of a company's recent announcements |
-| Naive floors (EDA §9) | Company × transition majority: accuracy 0.339, macro-F1 0.286 |
+| Naive floors (EDA §9) | Company × transition majority: accuracy 0.344, macro-F1 0.292 |
 
 **Metrics:**
 - forecasting macro-F1, **per class**;
@@ -820,6 +822,8 @@ from the portal. Research only.
 | 2 | Scraping | 100-row page cap; first scrape incomplete (HBL 86 rows) | Paginate on the "of N entries" total; full re-scrape (HBL 1,009) |
 | 3 | Scraping | `date_from` ignored | Filter to 2018+ at export |
 | 4 | Scraping | Duplicates and junk rows | Cleaning in `tag_events` |
+| 4b | Scraping | 3,596 announcements looked like they had no document | They are GIF scans behind a "View" button. `fetch_image_links.py` found 3,594 of them |
+| 4c | Data | Same-day announcements sorted by time as text ("1:57 PM" before "10:52 AM") | `tag_events` and the EDA sort by clock time; baselines recomputed |
 | 5 | Scraping | CSV locked by Excel | `_safe_write` fallback filename |
 | 6 | Scraping | KSE-100 parse found 83 of 100 (status suffix "XD") | First token of the symbol cell |
 | 7 | Tooling | Auto-mode classifier blocked scraper commands | Approved via `/permissions` |
@@ -832,6 +836,7 @@ from the portal. Research only.
 | 14 | OCR | CER looked terrible (0.26) | Shown to be order/spacing artefacts; switched to word recall (97%) |
 | 15 | OCR | Embedded text layers sometimes worse than OCR | Documented; word recall is a lower bound |
 | 16 | OCR | Merger hidden in an annexure page never read (272284) | Enclosure rule; relabelled |
+| 16b | OCR | RapidOCR dropped whole lines on GIF scans (e.g. the new secretary's name in 234265) | Its upside-down-line check flipped good lines; switched off for images. Text read on 15 test images rose from 9,210 to 9,995 characters at 2x size |
 | 17 | Schema | Titles saying "Director" were share dealings, not exec changes | Guideline G5; tagger v2 rule 4 |
 | 18 | Tagger | v1 rule order caused systematic errors | v2: 7 priority rules from dev errors; test macro-F1 0.81 → 0.91 |
 | 19 | Tagger | Mergers invisible behind "Material Information" | Route bare-MI documents to OCR + LLM; 60-doc random check |
@@ -949,7 +954,7 @@ The second model received the review CSV with document text and these instructio
    85% decision rule.
 2. **Optional:** have a person check the 16 merger rows (`data/gold/to_review/pdfs/row029…row044`), so merger F1 is
    human-verified too. Also check doc 285088.
-3. **Scale-up:** OCR + LLM on 5,142 PDFs (§15).
+3. **Scale-up:** OCR + LLM on 5,680 documents, 5,142 PDFs + 538 image scans (§15).
 4. **Entity resolution**, then knowledge-graph quadruples.
 5. **Models:** temporal graph model vs frequency and text baselines; MRR, Hits@k, macro-F1 per class.
 6. **Decide:** merger as its own forecast class, or RARE_EVENT with separate reporting.

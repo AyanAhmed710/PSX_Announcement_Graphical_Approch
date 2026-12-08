@@ -286,7 +286,8 @@ The comparison shows why the LLM is used. Regex handles fixed-format dividend no
 | Title recall, MERGER_ACQUISITION | ≥ 0.95 | 0.60 | Clearly below, so deals also hide under "Material Information" |
 | LLM entity F1 (after human review) | high | pending | **LLM** extracts details for all entity docs (team decision) |
 
-**OCR pool at scale (tagger v2, KSE-100 announcements with a PDF):**
+**OCR pool at scale (tagger v2, KSE-100 announcements with a PDF).** Updated 3 Dec 2026: PSX also publishes short
+notices as GIF scans. Adding the 538 routed ones brings the pool to 5,680 documents (see PROJECT_HANDBOOK.md §15).
 
 | Pool | Docs | Pages | Why |
 |---|---|---|---|

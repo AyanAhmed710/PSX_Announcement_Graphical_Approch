@@ -31,6 +31,7 @@ BARE_MI = r"(?:disclosure of )?material information[\s\.\-:]*"
 
 def main() -> None:
     ev = pd.read_csv(ROOT / "data" / "processed" / "events_kse100.csv")
+    ev = ev.sort_values(["symbol", "date", "time"])  # row order the frozen sample was drawn from
     ev["doc_id"] = ev["pdf_url"].str.extract(r"/(\d+)\.pdf")
     gold = set(pd.read_csv(ROOT / "data" / "gold" / "gold_sample.csv", dtype={"doc_id": str},
                            encoding="utf-8-sig")["doc_id"])

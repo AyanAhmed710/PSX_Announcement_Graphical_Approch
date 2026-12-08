@@ -42,7 +42,7 @@ Source: PSX Data Portal (dps.psx.com.pk). We reverse-engineered its internal API
 | All listed instruments | 1,060 |
 | All announcements 2018 → today | 125,115 (667 companies) → 123,641 after cleaning |
 | **KSE-100 announcements** (working set) | 30,941 → **30,325 after cleaning** |
-| KSE-100 announcements with a PDF | 26,729 |
+| KSE-100 announcements with a file | 30,323 (26,729 PDF + 3,594 image scan) |
 
 Cleaning removed ~1.4k exact duplicates (portal reposts) and ~100 junk "View PDF" rows.
 
@@ -54,7 +54,7 @@ Re-run on 2026-12-01 on the cleaned KSE-100 set with tagger v2 and the 11
 forecast classes. Section numbers (§) refer to the notebook.
 
 1. **Size.** 30,325 announcements, 100 companies, 2018-01-01 → 2026-11-16.
-   88.1% have a PDF; 0 duplicates after cleaning (§0).
+   All but 2 have a file: 88.1% PDF, 11.9% image scan; 0 duplicates after cleaning (§0, §11).
 2. **Uneven activity.** A company has 16 to 931 announcements (median 264), and
    this is only weakly tied to index weight (r = 0.37) (§2).
 3. **Class balance.** The big classes are BOARD_MEETING 16.2%, DISCLOSURE_INTEREST
@@ -69,14 +69,14 @@ forecast classes. Section numbers (§) refer to the notebook.
 6. **Dense streams.** The median gap between a company's announcements is 5 days;
    14.8% fall on the same day; only 0.8% of gaps exceed 90 days (§7).
 7. **Strong next-event structure.**
-   - BOARD_MEETING → FINANCIAL_RESULT 42%
-   - FINANCIAL_RESULT → TRANSMISSION_REPORT 41%
+   - BOARD_MEETING → FINANCIAL_RESULT 45%
+   - FINANCIAL_RESULT → TRANSMISSION_REPORT 42%
    - DISCLOSURE_INTEREST → DISCLOSURE_INTEREST 54% (§8)
 8. **Baselines to beat.** On a strict time split (train ≤ 2024, test 2025+), the
-   best naive rule (company × transition majority) gets accuracy 0.339 and
-   macro-F1 0.286 (§9).
-9. **OCR routing pool.** 5,142 PDFs: 2,074 exec change + 1,626 dividend + 130
-   merger + 1,312 bare "Material Information" (§10).
+   best naive rule (company × transition majority) gets accuracy 0.344 and
+   macro-F1 0.292 (§9).
+9. **OCR routing pool.** 5,680 documents (5,142 PDF + 538 image): 2,354 exec change +
+   1,872 dividend + 130 merger + 1,324 bare "Material Information" (§10).
 10. **PDFs (gold sample).** 73% are image scans (need OCR); 67% are 1–2 pages,
    but some run to 200+ pages (annual reports) → we cap pages read.
 
@@ -233,7 +233,7 @@ Full detail: `GOLD_SET_REPORT.md` and `EDA/extraction_and_routing.ipynb` §8.
 | Title tagger v2 + provisional evaluation + report | Done (`GOLD_SET_REPORT.md`) |
 | Review sheet → **human verification by the team** | **Next — our task** |
 | Final evaluation (LLM type + entity F1, 3-way agreement) | After review (one command) |
-| Scale-up: OCR + LLM on ~5.1k docs | After that |
+| Scale-up: OCR + LLM on 5,680 docs | After that |
 | Graph build, models, baselines, metrics | After that |
 
 **What the team needs to do next:**

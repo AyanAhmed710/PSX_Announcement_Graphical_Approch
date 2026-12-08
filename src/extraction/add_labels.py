@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -22,12 +23,30 @@ def main() -> None:
     global OUT
     if len(sys.argv) > 2 and sys.argv[1] == "--out":  # e.g. --out data/mi_check/llm_labels.jsonl
         OUT = ROOT / sys.argv[2]
+    lines = sys.stdin.read().splitlines()
+    # lock file: two labelling sessions may save at the same moment; on Windows two appends can overwrite
+    lock = OUT.with_suffix(".lock")
+    for _ in range(600):
+        try:
+            lock.open("x").close()
+            break
+        except FileExistsError:
+            time.sleep(0.1)
+    else:
+        sys.exit(f"{lock} held for 60 s; if no other session is saving, delete it and retry")
+    try:
+        _append(lines)
+    finally:
+        lock.unlink(missing_ok=True)
+
+
+def _append(lines: list[str]) -> None:
     done = set()
     if OUT.exists():
         done = {json.loads(l)["doc_id"] for l in OUT.read_text(encoding="utf-8").splitlines() if l.strip()}
     added = 0
     with OUT.open("a", encoding="utf-8") as fh:
-        for line in sys.stdin.read().splitlines():
+        for line in lines:
             if not line.strip():
                 continue
             rec = json.loads(line)

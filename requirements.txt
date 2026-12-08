@@ -7,6 +7,7 @@ pandas>=2.0
 # PDF text + OCR
 pymupdf>=1.24
 rapidocr_onnxruntime>=1.4
+pillow>=10.0
 # evaluation / review sheet / EDA
 rapidfuzz>=3.0
 scikit-learn>=1.4

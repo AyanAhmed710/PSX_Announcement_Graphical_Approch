@@ -29,7 +29,7 @@ an option: the brief names mergers explicitly.
 
 The brief asks for a pipeline that "extracts companies, **executives,
 dividends, mergers** and other events" and to "report **extraction F1**".
-Labeling only *which event type a document is* would measure document
+Labeling only * which event type a document is* would measure document
 classification, which is part of extraction but not all of it. The graph also
 needs the details: without executive names there are no person nodes, and
 without merger counterparties no company-to-company links — the "graph"
@@ -139,7 +139,7 @@ OCR'd, so its person is lost from the graph.
 The gold set showed that title recall for mergers is only 0.60, because deals
 are filed under generic titles. Of the 30,325 KSE-100 announcements, **1,324
 (4.4%) are titled only "Material Information" / "Disclosure of Material
-Information"** (1,312 with a PDF, from 96 of the 100 companies). These titles
+Information"** (1,312 PDFs and 12 image scans, from 96 of the 100 companies). These titles
 hide mergers, executive changes, plant shutdowns, lawsuits and expansions; no
 title rule can separate them.
 
@@ -163,12 +163,12 @@ outside the gold set (`make_mi_sample.py`, seed 2026). They are OCR'd, labelled 
 reviewed by the team (`mi_review.csv`), then scored with `python -m src.eval.eval_mi`.
 
 The LLM labels so far say 18/60 (30%, 95% CI 20–42%) hide an entity event, mostly mergers. That is about 394
-of the 1,312 pool documents.
+of the 1,312 PDFs in the pool.
 
-Decision rule: if human-checked LLM type accuracy is ≥ 0.85, run all 1,312. Otherwise fix the protocol and
+Decision rule: if human-checked LLM type accuracy is ≥ 0.85, run all 1,324. Otherwise fix the protocol and
 re-test on a new sample.
 
-Cost: ~1,312 page-1 reads (~1 h OCR on a laptop) plus extra pages for the
+Cost: ~1,324 page-1 reads (~1 h OCR on a laptop) plus extra pages for the
 minority that turn out to be entity events.
 
 Scale-up routing becomes:
@@ -230,10 +230,12 @@ context — same company, same business group, or a consistent role history.
 Scale: the gold set (~30 docs per type) only measures extraction accuracy. The
 graph itself is built by running OCR + LLM over:
 - all KSE-100 docs that title tagger v2 marks EXEC_CHANGE / DIVIDEND / MERGER:
-  3,830 docs (2,074 / 1,626 / 130);
-- plus the ~1,312 bare "Material Information" docs (page 1 first, see above).
+  4,356 docs (2,354 / 1,872 / 130);
+- plus the 1,324 bare "Material Information" docs (page 1 first, see above).
 
-That is ~5.1k docs in total. Company ranking by index weight is in `data/kse100_weights.csv`
+That is 5,680 docs in total: 5,142 PDFs and 538 image scans. PSX publishes some short
+notices as GIF scans instead of PDFs; they go through the same OCR + LLM steps
+(links in `data/image_links.csv`). Company ranking by index weight is in `data/kse100_weights.csv`
 (top 30 = 79% of the index) should scope ever need cutting.
 
 ## Why rare events stay distinct in the graph but grouped in forecasting

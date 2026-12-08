@@ -68,6 +68,17 @@ Agreed (supersedes the original draft):
 Remaining: human review of `data/gold/review_sample.csv`, then the final
 evaluation, then the scale-up run.
 
+**Post-dataset validation (2026-12-08)** — see `EDA/post_dataset_validation.ipynb`.
+- A random check of 293 title-only docs (stratified, seed 11) found title tags right on ~86%;
+  "OTHER" right only ~20% and holds ~76% of all wrong tags.
+- Patch (approved): route all remaining OTHER docs (3,157, `OTHER_TITLE`) to OCR + LLM →
+  title-only part estimated ~96%. Download + OCR running; labelling waits for go-ahead.
+- **Planned if time allows — Fix 3:** route title-only BOARD_MEETING titles containing
+  "material information" or "other than financial" (~1,017 docs) to OCR + LLM → est. ~99%.
+  Cheap extras: tagger rule "Board Meeting…" → BOARD_MEETING; accept the
+  FINANCIAL_RESULT ↔ TRANSMISSION_REPORT confusion.
+- After patches: draw a **new** random sample to measure the patched dataset (the old one was used to choose the patch).
+
 ## Phase 2 — Temporal Knowledge Graph
 - Quadruple store: (head, relation, tail, timestamp) + event attributes.
 - Storage: plain parquet/JSONL + NetworkX for analysis; optionally Neo4j.

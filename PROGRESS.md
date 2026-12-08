@@ -63,7 +63,7 @@ are in `EDA/kse100_eda.ipynb` §12 and TEAM_BRIEFING.md §3):
 5. Quarterly seasonality (results/board meetings cluster Feb/Apr/Aug/Oct) →
    frequency baseline will be strong; honest comparison required.
 6. Data quality: ~1.4k exact duplicates, ~100 junk titles (both cleaned in
-   processed files), 11% of announcements are image-only (no PDF).
+   processed files), 12% of announcements are image-only (GIF scan, no PDF).
 
 ### Cleanup + EDA re-run (2026-12-01)
 
@@ -75,8 +75,17 @@ are in `EDA/kse100_eda.ipynb` §12 and TEAM_BRIEFING.md §3):
 - `tag_events` now writes only `events_kse100.csv`.
 - New `EDA/kse100_eda.ipynb` on the working set. It adds:
   - the transition matrix;
-  - naive forecasting baselines on a strict time split (best: accuracy 0.339, macro-F1 0.286);
-  - the OCR routing pool (5,142 PDFs).
+  - naive forecasting baselines on a strict time split (best: accuracy 0.344, macro-F1 0.292 after the 3 Dec sort fix);
+  - the OCR routing pool (5,680 documents: 5,142 PDF + 538 image).
+
+### Image notices + sort fix (2026-12-03)
+
+- Announcements without a PDF do have a file: a GIF scan behind the portal's "View" button.
+  `src/scraping/fetch_image_links.py` collected the links into `data/image_links.csv`.
+  30,323 of 30,325 announcements now have a file (26,729 PDF, 3,594 image).
+- `tag_events` adds `file_url` and `file_type`; `ocr.py` reads GIF scans like PDFs.
+- Same-day announcements were sorted by time as text ("1:57 PM" before "10:52 AM").
+  Now sorted by clock time; naive baseline moved from 0.339 / 0.286 to 0.344 / 0.292.
 
 ### Gold test split reduced to the review sample (2026-12-01)
 

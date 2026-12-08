@@ -1,0 +1,16 @@
+{
+ "doc_id": "213825",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCBBankLimited\nCompanySecretaryOffice\n6thFlor,MCBHouse\n15Main Gulberg,JailRoad\nMCB\nLahore,Pakistan\nT:+924236041998-9\nE:corporate.affairs@mcb.com.pk\nPSX-100(5F)2023/41\nAugust24,2023\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDearSir,\nSubject:\nCreditofSecond InterimCashDividend(D-82)\nMCBBankLimited\nWearepleased toinformyou that theSecond InterimCashDividend (D-82) @PKRZ.o0per share,\ni.e.70%fortheyearendingDecember31,2023hasbeencreditedelectronicallyintothedesignated\nbankaccountsoftheentitledshareholdersoftheBankonAugust24,2023.\nYours sincerely,\nFaridAhmad\nActingCompanySecretary\nmn\nRegisteredOffice:MCBHouse,15MainGulberg,JailRoad,Lahore,Pakistan\nU:+9242111000622T:+924236041998-9\nE:info@mcb.com.pkwww.mcb.com.pk",
+   "ocr_conf_mean": 0.9643,
+   "ocr_conf_min": 0.5314,
+   "n_lines": 29
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "doc_id": "253760",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/CA/D-30\n13th May 2025\nThe General Manager\nPakistanStockExchange Limited\nStockExchangeBuilding\nStock Exchange Road\nKarachi\nDear Sir,\nNewspaper clippings -Credit of interim cash dividend for the quarter ended 31st March\n2025\nWe enclose newspaper clippings in respect of the subject matter, published today i.e. 13th May\n2025, in daily “Business Recorder” and “Express\", in their Karachi, Lahore and Islamabad\neditions.\nThis is for your information.\nYours truly,\nWasimAkhtar\nHead,CorporateAffairs\nEncl.: as above\nBank Alfalah Limited,Legal and Corporate Affairs Group\nB.A.Building,1. 1. Chundrigar Road,Karachi-74000,Pakistan.\nT: +92 (21) 3241 4030-10 UAN: +92 (21) 111 777 786 F: +92 (21) 3241 3945 P.0.Box 6773 bankalfalah.com",
+   "ocr_conf_mean": 0.9807,
+   "ocr_conf_min": 0.9453,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "BUSINESS\nBUILDING\nRECORDER\nNATION\nPakistan's Largest\n1\nFounded by MA.Zaberi\nKarachTaeday 13 May 2025.\n152qad 1446\nwww.brecerder.cemlurdu.brecorder.com\nVahaeLXLNa13i 1RaoieNaMC.37\nBank Alfalah Limited\nCreditof Interim CashDividend forthe\nQuarterended31stMarch2025\nThe shareholders of Bank Alfalah Limited (\"the Bank\") are hereby\ninformed thattheinterimCashDividendattherateofRs.2.5/-per\nshare(i.e.25%o)forthequarterended31stMarch2025asdeclared\nbytheBoardofDirectorsoftheBankinitsmeetingheldon17th\nApril2025,hasbeendirectlycreditedthroughelectronicmodeinto\ndesignatedbankaccountsoftheentitledshareholderswhosenames\nwereappearingintheregisterofmembersatthecloseofbusiness\non29thApril2025andwhohaveprovidedtheirvalidNational\nIdentity Card Number(CNiC) along with complete bank account/IBAN\ndetails.\nThe respective shareholders may access Centralized Cash Dividend\nRegister(CCDR) developed by CDCvia\nhttps://eservices.cdcaccess.com.pk to retrieve details of their cash\ndividendsfromCCDRfortheirrecordpurposes.\nIn accordance with the Companies(Distributionof Dividends)\nRegulations,2017(\"the Regulations\"),payment of cash dividend\niswithheldbytheBankforthoseshareholderswhoseCNiCand/or\nIBANarenotavailablewith theBank.In thisregard,letterand\nmultipleremindersfor providing copy of CNIC and/or IBAN have\nalsobeensenttosuchshareholdersattheirregisteredaddresses.\nFor thepurpose of release/creditofwithheld cash dividend,such\nshareholders are once again requested to submit the required\ninformationalongwithalegiblecopyofvalidCNic.\nKarachi\nMianEjazAhmad\nMay 13, 2025\nCompanySecretary\nBank Alfalah\nTheWayForward",
+   "ocr_conf_mean": 0.9434,
+   "ocr_conf_min": 0.5136,
+   "n_lines": 43
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "www.express.com.pk\nSC(MC)989\nDAILYEXPRESS\nTUESDAY,MAY13,2025\n4010202513144615\n24727\n52025g31\n20253\n520257\n（25\n5202529\nsl, htpp://eservices.cdcaccess.com.pk\n2017\n（）\nls\n2028,13\nBankAlfalah\nThe Way Forward",
+   "ocr_conf_mean": 0.8097,
+   "ocr_conf_min": 0.5023,
+   "n_lines": 18
+  }
+ ]
+}

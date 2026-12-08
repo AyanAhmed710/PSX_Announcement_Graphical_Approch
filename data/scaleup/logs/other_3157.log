@@ -1,0 +1,150 @@
+pool 9521 -> D:\PSX_Document_Description\data\scaleup\pool.csv
+file_type             image   pdf
+routed_by                        
+BARE_MATERIAL_INFO       12  1312
+DIVIDEND                246  1626
+EXEC_CHANGE             280  2074
+GENERIC_BOOK_CLOSURE      6   104
+MERGER_ACQUISITION        0   130
+OTHER_MATERIAL_INFO       6   275
+OTHER_TITLE              97  3060
+RANDOM_CHECK             19   274
+reused 13 OCR files and 13 labels
+copied 0, 3144 files to fetch with 4 threads
+--- 100/3144 files | failed 0 | ~84 min left
+--- 200/3144 files | failed 0 | ~80 min left
+--- 300/3144 files | failed 0 | ~83 min left
+--- 400/3144 files | failed 0 | ~86 min left
+--- 500/3144 files | failed 0 | ~80 min left
+--- 600/3144 files | failed 0 | ~84 min left
+--- 700/3144 files | failed 0 | ~78 min left
+--- 800/3144 files | failed 0 | ~72 min left
+--- 900/3144 files | failed 0 | ~68 min left
+--- 1000/3144 files | failed 0 | ~64 min left
+--- 1100/3144 files | failed 0 | ~63 min left
+--- 1200/3144 files | failed 0 | ~61 min left
+--- 1300/3144 files | failed 0 | ~56 min left
+--- 1400/3144 files | failed 0 | ~52 min left
+--- 1500/3144 files | failed 0 | ~48 min left
+--- 1600/3144 files | failed 0 | ~44 min left
+--- 1700/3144 files | failed 0 | ~40 min left
+--- 1800/3144 files | failed 0 | ~37 min left
+--- 1900/3144 files | failed 0 | ~34 min left
+--- 2000/3144 files | failed 0 | ~32 min left
+--- 2100/3144 files | failed 0 | ~28 min left
+--- 2200/3144 files | failed 0 | ~25 min left
+=== restart Tue, Dec  8, 2026  2:32:28 AM after low-memory kill ===
+pool 9521 -> D:\PSX_Document_Description\data\scaleup\pool.csv
+file_type             image   pdf
+routed_by                        
+BARE_MATERIAL_INFO       12  1312
+DIVIDEND                246  1626
+EXEC_CHANGE             280  2074
+GENERIC_BOOK_CLOSURE      6   104
+MERGER_ACQUISITION        0   130
+OTHER_MATERIAL_INFO       6   275
+OTHER_TITLE              97  3060
+RANDOM_CHECK             19   274
+reused 0 OCR files and 0 labels
+copied 0, 884 files to fetch with 4 threads
+--- 100/884 files | failed 0 | ~22 min left
+--- 200/884 files | failed 0 | ~17 min left
+114195: FAILED RetryError[<Future at 0x1a1acd6a620 state=finished raised ReadTimeout>]
+--- 300/884 files | failed 1 | ~24 min left
+--- 400/884 files | failed 1 | ~18 min left
+--- 500/884 files | failed 1 | ~14 min left
+--- 600/884 files | failed 1 | ~10 min left
+--- 700/884 files | failed 1 | ~6 min left
+--- 800/884 files | failed 1 | ~3 min left
+download done: fetched 883, failed 1 ['114195']
+6176 already done, 3143 to OCR with 3 workers
+MuPDF error: library error: FT_New_Memory_Face(ADCFAA+MyriadPro-Bold): unknown file format
+
+MuPDF error: library error: FT_New_Memory_Face(ADCFAA+MyriadPro-Regular): unknown file format
+
+--- 20/3143 docs, ~1159 min left
+--- 40/3143 docs, ~1500 min left
+--- 60/3143 docs, ~1264 min left
+--- 80/3143 docs, ~1137 min left
+--- 100/3143 docs, ~1082 min left
+--- 120/3143 docs, ~1052 min left
+--- 140/3143 docs, ~1000 min left
+--- 160/3143 docs, ~985 min left
+--- 180/3143 docs, ~948 min left
+--- 200/3143 docs, ~960 min left
+--- 220/3143 docs, ~941 min left
+--- 240/3143 docs, ~943 min left
+--- 260/3143 docs, ~909 min left
+--- 280/3143 docs, ~896 min left
+--- 300/3143 docs, ~869 min left
+--- 320/3143 docs, ~842 min left
+--- 340/3143 docs, ~833 min left
+--- 360/3143 docs, ~823 min left
+--- 380/3143 docs, ~809 min left
+--- 400/3143 docs, ~798 min left
+--- 420/3143 docs, ~793 min left
+--- 440/3143 docs, ~784 min left
+--- 460/3143 docs, ~776 min left
+--- 480/3143 docs, ~766 min left
+--- 500/3143 docs, ~768 min left
+--- 520/3143 docs, ~756 min left
+--- 540/3143 docs, ~742 min left
+--- 560/3143 docs, ~747 min left
+--- 580/3143 docs, ~734 min left
+--- 600/3143 docs, ~720 min left
+--- 620/3143 docs, ~718 min left
+--- 640/3143 docs, ~720 min left
+--- 660/3143 docs, ~712 min left
+--- 680/3143 docs, ~703 min left
+--- 700/3143 docs, ~707 min left
+--- 720/3143 docs, ~701 min left
+--- 740/3143 docs, ~696 min left
+--- 760/3143 docs, ~694 min left
+--- 780/3143 docs, ~691 min left
+--- 800/3143 docs, ~681 min left
+--- 820/3143 docs, ~673 min left
+--- 840/3143 docs, ~673 min left
+--- 860/3143 docs, ~665 min left
+--- 880/3143 docs, ~654 min left
+--- 900/3143 docs, ~649 min left
+--- 920/3143 docs, ~638 min left
+--- 940/3143 docs, ~634 min left
+--- 960/3143 docs, ~629 min left
+--- 980/3143 docs, ~627 min left
+--- 1000/3143 docs, ~624 min left
+--- 1020/3143 docs, ~613 min left
+--- 1040/3143 docs, ~607 min left
+--- 1060/3143 docs, ~597 min left
+--- 1080/3143 docs, ~593 min left
+--- 1100/3143 docs, ~588 min left
+--- 1120/3143 docs, ~581 min left
+--- 1140/3143 docs, ~572 min left
+--- 1160/3143 docs, ~563 min left
+--- 1180/3143 docs, ~559 min left
+--- 1200/3143 docs, ~551 min left
+--- 1220/3143 docs, ~546 min left
+--- 1240/3143 docs, ~539 min left
+--- 1260/3143 docs, ~532 min left
+--- 1280/3143 docs, ~527 min left
+--- 1300/3143 docs, ~520 min left
+--- 1320/3143 docs, ~514 min left
+--- 1340/3143 docs, ~506 min left
+--- 1360/3143 docs, ~497 min left
+--- 1380/3143 docs, ~489 min left
+--- 1400/3143 docs, ~480 min left
+=== restart Tue, Dec  8, 2026  8:20:28 PM after session end ===
+pool 9521 -> D:\PSX_Document_Description\data\scaleup\pool.csv
+file_type             image   pdf
+routed_by                        
+BARE_MATERIAL_INFO       12  1312
+DIVIDEND                246  1626
+EXEC_CHANGE             280  2074
+GENERIC_BOOK_CLOSURE      6   104
+MERGER_ACQUISITION        0   130
+OTHER_MATERIAL_INFO       6   275
+OTHER_TITLE              97  3060
+RANDOM_CHECK             19   274
+reused 0 OCR files and 0 labels
+copied 0, 1 files to fetch with 4 threads
+download done: fetched 1, failed 0 []
+7593 already done, 1727 to OCR with 3 workers

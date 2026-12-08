@@ -1,0 +1,32 @@
+{
+ "doc_id": "273976",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "AGP\nwevaluelife\nAGP-Sec./392\nApril 13, 2026\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStock Exchange Road\nKarachi.\nSUBJECT:NEWSPAPERCLIPPINGSREGARDINGNOTICEOFCHANGEOFBOOKCLOSURE\nDATES\nDear Sir,\nWe enclose herewith copy of the Notice of Change of Book Closure Dates that was published in“The\nNation\" (English Newspaper) and “Nawai Waqt\" (Urdu Newspaper) on Saturday, April, 11, 2026.\nKindly share this information with TRE Certificate holders of the Exchange.\nYours Sincerely,\nMuhammadAsadKhan\nCompany Secretary",
+   "ocr_conf_mean": 0.9905,
+   "ocr_conf_min": 0.9682,
+   "n_lines": 18
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "AGP\nAGP Limited\nwe value life\nCHANGEINCLOSUREOFSHARETRANSFERBOOKS\nThis is toinform you that the share transferbooksofthe\nCompanywillremainclosedfromApril14,2026toApril20,\n2026(both days inclusive).Transfersreceived in order at the\noffice of Company's Registrar,M/s CDC ShareRegistrar\nServices Limited situated at CDC House,99-B,Block B\nS.M.C.H.S.MainShahrah-e-Faisal,Karachi-74400 by the close\nofbusinessonApril13,2026,willbetreated asbeingintimefor\nthe purposes of entitlement of transfers.\nKarachi.\nMuhammadAsadKhan\nDated:April11,2026\nCompanySecretary",
+   "ocr_conf_mean": 0.9626,
+   "ocr_conf_min": 0.901,
+   "n_lines": 16
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "AGP\nAGPLimited\nPuA（）226\nC2026137400-\n20263",
+   "ocr_conf_mean": 0.7897,
+   "ocr_conf_min": 0.5647,
+   "n_lines": 5
+  }
+ ]
+}

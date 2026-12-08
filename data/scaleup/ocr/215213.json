@@ -1,0 +1,16 @@
+{
+ "doc_id": "215213",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "BankALHabib\nBank AL Habib Limited\nBAHL-PSX-2023/D-25\nSeptember 20,2023\nThe General Manager\nThePakistanStockExchangeLimited,\nStock Exchange Building,\nStockExchangeRoad,\nKarachi.\nDear Sir,\nSubject:\nCreditofInterimCashDividend\nWe arepleasedtoinformyou that the45%InterimCashDividendi.e.Rs.4.50persharefor the\nyear ending December 31, 2023, has been credited electronically into the designated bank\naccountsoftheshareholderswhohavesubmitted theirComputerizedNationalIdentityCardand\nvalidInternationalBankAccountNumber.\nYou may please inform the members of the Exchange accordingly.\nThanking you,\nYours truly,\nMohammad Taqi Lakhani\nCompany Secretary\nPRINCIPALOFFICE:2ndFLOORMACKINNONSBUILDING,I.I.CHUNDRIGARROAD,KARACHI-PAKISTAN.\nPHONES:(92-21)32412421-32412986&111-786-110FAX:(92-21)32419752&32401171\nEMAIl:info@bankalhabib.comWEBSITE:www.bankalhabib.com\nREGISTEREDOFFICE:126-C,OLDBAHAWALPURROAD,MULTAN",
+   "ocr_conf_mean": 0.9816,
+   "ocr_conf_min": 0.9529,
+   "n_lines": 25
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "149003",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/199/2020\nJune 17,2020\nThe GeneralManager\nPakistan Stock Exchange Limited\nStock Exchange Building\nStock Exchange Road\nKarachi\nDear Sir\nSubject:\nChange of Director\nWe have to inform you that Lt Gen Javed Iqbal, HI (M) (Retd), Director has ceased to be the\nDirector of the Bank w.e.f. June 10, 2020 and Mr. Sarfaraz Ahmed Rehman has been appointed\nas Director.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours truly\nUmarShahzad\nActing Company Secretary&\nHead of Legal Affairs\nCompany Secretary Office:\n4thFloor,Plot#18,NPTBuilding,F-8Markaz,Islamabad-Pakistan.\nPABX:+92512857424-39FaX:+92512857448SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9763,
+   "ocr_conf_min": 0.8863,
+   "n_lines": 23
+  }
+ ]
+}

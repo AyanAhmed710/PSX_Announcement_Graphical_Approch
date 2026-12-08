@@ -1,0 +1,16 @@
+{
+ "doc_id": "123945",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "K-ELECTRICLIMITED\nKE\nKE House,39-B,Sunset Boulevard,Phase-II,Defence Housing Authority Karachi\nTel:32637133,111-537-211,32647014Fax:99205165\nEmail:rizwan.dalia@ke.com.pk Website:ke.com.pk\nPost-ID:123945\nJanuary 1,2019,11:47:53\nTheGeneralManager\nPakistan Stock Exchange Limited\nStock ExchangeBuilding\nStock Exchange Road\nKarachi\nSubject:MaterialInformation\nDear Sir,\nIn accordance with Section 96 of the Securities Act, 2015 and Clause 5.6.1(a) of PSX Regulations,\nweherebyconveythefollowinginformation:\nDue to delay in GOP nominations on K-ElectricBoard of Directors (BOD) and pending acquisition of up to 66.40%\nvoting shares of K-ElectricLimited by Shanghai Electric Power Company Limited (SEP) subject to receipt of requisite\nregulatory & other approvals and consequent restructuring ofBoard of Directors of K-Electric,theCompany has applied to\ntheRegistrar,CROKarachifora further extension intimeforholdingelection ofdirectors,till the timeGOPnominees on\nKE BOD arefinalized and notified.You may please inform the TRE CertificateHolders of theExchange accordingly.\nYours Sincerely,\nEmail:rizwan.dalia@ke.com.pkWebsite:ke.com.pk",
+   "ocr_conf_mean": 0.9768,
+   "ocr_conf_min": 0.9465,
+   "n_lines": 23
+  }
+ ]
+}

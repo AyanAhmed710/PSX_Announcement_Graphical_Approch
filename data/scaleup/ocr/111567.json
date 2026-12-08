@@ -1,0 +1,16 @@
+{
+ "doc_id": "111567",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PAKISTAN STOCK EXCHANGELIMITED\nStockExchangeBuilding,StockExchangeRoad,Karachi-74000,Pakistan.\n6S\nUAN:111-001-122FaX:32410825\nWebsite:www.psx.com.pkEmail:info@psx.com.pk\nRef. No. PSX/\nMarch12,2018\nMr.AmirM.Khan Afridi\nDirector (CI)\nPublic Offering & Regulated Persons Department\nSecuritiesMarketDivision\nSecurities & Exchange Commission of Pakistan\nNIC Building, Jinnah Avenue,\nBlueArea,Islamabad\nMr.Muhammad Ghufran\nDeputy General Manager, Operations\nPakistan Stock Exchange Limited\nStock Exchange Building,\nStock Exchange Road,\nKarachi\nSubject:\nRESIGNATIONOFDIRECTORS\nDear Sirs,\nWewouldliketoinformyouthatMs.RahatKaunainHassan andMr.SamirAhmed have\nresigned as directors of Pakistan Stock Exchange Limited [PSX].\nIn this regard, the Board of Directors of PSX, at its meeting held today, has taken note of\nthe same.\nLourstruly,\nMUHAMMADRAFIQUEUMER\nCompany Secretary",
+   "ocr_conf_mean": 0.9692,
+   "ocr_conf_min": 0.6663,
+   "n_lines": 30
+  }
+ ]
+}

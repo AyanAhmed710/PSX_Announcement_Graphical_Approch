@@ -1,0 +1,24 @@
+{
+ "doc_id": "222222",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Ghani GlassLimited\n39-L,ModelTownExt.Lahore\nPakistan,54700.\n+92-42-111-949949,\nwww.ghaniglass.com\nNo.GGL/PSX/2023/32\nDecember7,2023\nTheGeneralManager\nPakistanStockExchangeLimited\nFax::021-111-573-329\nStock Exchange Building\nStockExchangeRoad\nKarachi.\nELECTIONOFDIRECTORS\nDear Sir,\nWe enclose herewith a copy of the notice u/s 159(4) of the Companies Act, 2017 for your\ninformationandrecord.\nThe aforesaidnoticeshall bepublished innewspapers.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours truly,\nHafizMuhammadImranSabir\nCompany'Secretary\nEncl:As above",
+   "ocr_conf_mean": 0.9839,
+   "ocr_conf_min": 0.9551,
+   "n_lines": 23
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Ghani\nGhani GlassLimited\n39-L,Model Town Ext.Lahore,\nPakistan,54700\n+92-42-111-949949,\nwww.ghaniglass.com\nELECTIONOFDIRECTORS\nIn pursuance of Section 159(4) of the Companies Act, 2017, the members of the Company\nare notified that the following eighteen (18) persons have filed with the Company,\nnoticesoftheirintentiontoofferthemselvesforelectionasDirectorsatthe\nExtraordinary General Meeting of the company,scheduled to beheld on Thursday\nDecember14,2023.\n1.\nMr.ImtiazAhmadKhan\n2.\nMr.AnwaarAhmadKhan\n3.\nMr.AftabAhmedKhan\n4.\nMrs.Reema Anwaar\n5.\nMr.Junaid Ghani\nMr.Jubair Ghani\n6.\n7.\nMr.Zaid Ghani\n8.\nMr.Hamza Ghani\n9.\nMr.MoeezGhani\n10.Mr.Ibrahim Ghani\n11.Mr.ShamimAhmed\n12.Mr.ZubairShamim\n13.Mr.NaumanShaukat\n14.Mr.WaqarZafar\n15.Mr.KhalidAslamButt\n16.SyedWasiHaider(NomineeEOBI)\n17.Mr.AwaisAhmad\n18.Mr.Muhammad Zubair\nSincethenumberofpersonswhohaveofferedthemselvestobeelecteddoesnotexceed\nthenumberofDirectorsfixedbytheboardu/s159（1)oftheCompaniesAct,2017,the\npersons named above shall be deemed to have been elected as Directors at\nExtraordinaryGeneralMeetingofthecompanytobeheldonDecember14,2023.\nH/ima\nHafizMuhammadImranSabir\nCompany Secretary",
+   "ocr_conf_mean": 0.9778,
+   "ocr_conf_min": 0.7593,
+   "n_lines": 46
+  }
+ ]
+}

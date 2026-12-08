@@ -1,0 +1,26 @@
+{
+ "doc_id": "223355",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "SEC/02/PKGS                                                                                                   \n    01 January 2024 \n                          \n \nThe General Manager \nPakistan Stock Exchange Limited \n \n \n \n \nStock Exchange Building, \nStock Exchange Road,  \nKarachi. \n \n \nSub: Notice to Shareholders regarding Transfer of Shares Registrar / Transfer Agent Services   \n(Post Publication) \n \nPlease find enclosed herewith a copy of the captioned notice to the shareholders of Packages \nLimited subsequent to its publication. \n \nThe appended notice has respectively been published in newspapers namely Business Recorder \n[English] and Nawa-i-Waqt [Urdu] on Saturday, 30 December 2023. \n \n \nYours Sincerely,  \n \nFor PACKAGES LIMITED \n \n \n \n \nIqra Sajjad \nCompany Secretary",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 2,
+   "embedded_text": "BUSINESS RECORDER  \n \n \n \n \n \n        \n \n NAWA-I-WAQT  \n                            \n      KHI/LHR/ISB  \n \n \n \n \n \n \n \n                 KHI/LHR/ISB  \nPUBLISHED ON: 30 DECEMBER 2023  \n \n \n \n \n                       30 DECEMBER 2023",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

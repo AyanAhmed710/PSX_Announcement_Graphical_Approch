@@ -1,0 +1,24 @@
+{
+ "doc_id": "227934",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "AGP\nWe\nAGP-Sec./317\nMarch 25,2024\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi.\nSubject:\nCreditofFinalCashDividend\nDear Sir,\nWe are pleased to inform you that the final cash dividend @ Rs. 2.50 per share, i.e. 25% for the year ended\nDecember 31， 2023, has been credited electronically into the designated bank accounts of those\nshareholders of the Company who have provided their valid International Bank Account Number (IBAN), on\nMarch 21, 2024.\nYours Sincerely,\nUmair Mukhtar\nCompany Secretary\nAGP Limited B-23-C, S.1.T.E., Karachi-75700, Pakistan\nTel: +9221 111 247 247, Fax: +9221 32570678 E-mail: info@agp.com.pk, URL: www.agp.com.pk N.T.N. 4281954-7",
+   "ocr_conf_mean": 0.9748,
+   "ocr_conf_min": 0.7586,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "AGP\nAGP Limited\nwevaluelife\nPAYMENT OF FINAL CASH DIVIDEND\nWe are pleased to inform our shareholders that the final cash\ndividend at the rate of 25% (PKR 2.50 per share) has been\nelectronically credited on March21,2024,into the designated\nbank account of those entitled Shareholders who have\nsubmitted their Computerized National Identity Card (CNIC) /\nSmart National Identity Card (SNIC) and bank details,\nincluding the International BankAccount Number (IBAN).\nThe dividend of those entitled Shareholders who have not\nprovided their valid CNIC / SNIC and complete bank account\ndetails, including IBAN has been withheld, in accordance with\nthe requirements of Section 242 of the Companies Act, 2017\nand Regulation 6 of the Companies (Distribution of\nDividends) Regulations, 2017.\nFor the release of withheld dividend, shareholders holding\nphysical shares are advised to provide requisite details to the\nCompany's Shares Registrar at CDC Share Registrar\nServices Limited, CDC House, 99-B, Block-B, S.M.C.H.S.,\nMain Shahra-e-Faisal, Karachi along with a legible and valid\ncopy of their CNIC / SNIC and provide complete bank details\nincluding IBAN by filing the form available at the Company's\nwebsite i.e. http://www.agp.com.pk. In case of shares held in\nCDC, shareholders are requested to provide requisite details\nto CDC InvestorAccount Services/CDS participants/Broker.\nBy the Order of the Board\nUmair Mukhtar\nKarachi: March 25, 2024\nCompany Secretary",
+   "ocr_conf_mean": 0.9849,
+   "ocr_conf_min": 0.952,
+   "n_lines": 31
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "276760",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "@pk.gsk.com\nGSK\nGlaxoSmithKline\nPakistanLimited\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nPakistan\nT+9221111475725\n6\" May 2026\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchanged Building\nStockExchangeRoad\nKarachi\nSubject:CreditofFinal CashDividend\nDear Sir,\nWe arepleased toinformyou thatfinalcash dividend @Rs.12.00persharedi.e.120%for the\nyear ended December 31,2025,has been credited electronically into the designated bank\naccounts of the shareholders of the Company onMay 6th,2026.\nBest regards,\nGlaxoSmithKlinePakistanLimited\nRakistan\nHina Mir\nCompany Secretary\nRegistered in Pakistan,registration no.K-304of1948-49",
+   "ocr_conf_mean": 0.9758,
+   "ocr_conf_min": 0.8592,
+   "n_lines": 26
+  }
+ ]
+}

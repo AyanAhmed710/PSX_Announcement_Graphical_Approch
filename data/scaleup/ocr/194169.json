@@ -1,0 +1,32 @@
+{
+ "doc_id": "194169",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "godoon\nOEKO-TEX?\nCONFIDENCEINTEXTILES\nTextileMillsLimited\nSTANDARD 100\n1018CITEVE\nTestedfrhrmtsustances\nwww.oeko-tex.com/standard100\nOctober6,2022\nTheGeneral Manager\nPakistanStockExchangeLimited,\nStock Exchange Building,\nStockExchangeRoad,\nKarachi.\nCREDIT OFFINALCASHDIVIDEND(D-27)\nFORTHEYEARENDEDJUNE30,2022\nDear Sir,\nWearepleased toinformthatthe finalcashdividend@Rs.20pershare(i.e.200%)for the\nyearendedJune30,2022asapproved inthe35thAnnual General Meetingof theCompany\nheldonSeptember27,2022hasbeencreditedelectronicallytodayi.e.0ctober6,2022into\nthedesignatedbankaccountsoftheentitledshareholders.\nNewspaperadvertisementsinthisregardareattachedwhichwillbepublishedinthe\nBusinessRecorder(English)andRoznamaDunya(Urdu)tomorrowi.e.October 7,2022.\nYoumaypleaseinform theTRECertificateHoldersoftheExchangeaccordingly.\nThanking you,\nYours truly,\nFOrGADOONTEXTILEMILLSLIMITED\nMuhammad Umair\nCompanySecretary\nRegistered Office:\nnammadAli HousingSociety,\n200-201,GadoonAmazai\nAbdulAziz Haji HashimTabbaStreet,\nIndustrialEstate,\nAPartof\nefachi-75350,Pakistan.\nDistrictSwabi",
+   "ocr_conf_mean": 0.9641,
+   "ocr_conf_min": 0.8206,
+   "n_lines": 37
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "TextileMillsLimited\nCREDITOFFINALCASHDIVIDEND\n(D-27)\nShareholdersof theCompanyareherebyinformed that thefinal cash\ndividendfortheyearendedJune30,2022ofRs.20pershare(200%)\nhasbeencreditedthroughelectronicmodedirectlyintothedesignated\nbankaccountsoftheentitledshareholdersonOctober6,2022,who\nhavesubmittedtheirvalidCNiCandInternationalBankAccounts\nNumbers(IBAN)totheCompanyoritsShareRegistrar.\nInordertocomplywiththerequirementsofsection242ofthe\nCompaniesAct,2017andCompanies（DistributionofDividends)\nRegulations,2017，theCompanyhaswithhelddividendofthose\nentitledshareholderswhostillhavenotprovidedtheirvalidCNiC\ncopyandcompletebankdetailsincluding\ngIBAN.Accordingly,\nshareholders,areadvisedtocontacttheCompanyoritsshare\nregistraralongwithvisibleandvalidcopyoftheirCNiCandcomplete\nbankdetailsincludingIBANforreleaseoftheirentitlement.\nMuhammadUmair\nKarachi:October7,2022\nCompanySecretary",
+   "ocr_conf_mean": 0.9764,
+   "ocr_conf_min": 0.9252,
+   "n_lines": 21
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "TextileMillsLimited\n(D-27)\n20220\n20（R.20\n2020\n2017（）12422017\nSAE\n2022x107",
+   "ocr_conf_mean": 0.7548,
+   "ocr_conf_min": 0.5508,
+   "n_lines": 8
+  }
+ ]
+}

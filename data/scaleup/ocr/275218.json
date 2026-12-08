@@ -1,0 +1,16 @@
+{
+ "doc_id": "275218",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "NBP\nNationalBankofPakistan\nHO/SBoD/282\nApril 24, 2026\nThe General Manager\nPakistan StockExchange\nStockExchange Building\nStockExchangeRoad\nKarachi\nDear Sir,\nCREDITOFCASHDIVIDEND(D-2025)\nWe arepleased toinformyou that theCashDividend(D-2025)ofPKR35.00per share,which is\n350%for theyear endedDecember 31,2025has beencredited electronically to the designated\nbank accounts of theBank's shareholders on April 24,2026.\nYou may please inform theTRE Certificate holders accordingly.\nYours truly,\n(MehnazSalar)\nCompanySecretary(Acting)\nSecretaryBoardofDirectors\nNBP,2ndFloor,HeadOffice,1.1.ChundrigarRoad,Karachi.Ph:99220224Fax:99220239\nWebsite:www.nbp.com.pk",
+   "ocr_conf_mean": 0.9765,
+   "ocr_conf_min": 0.9363,
+   "n_lines": 21
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "273710",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "LINK OF CORPORATE BRIEFING SESSION RECORDING OF FAYSAL BANK LIMITED HELD ON \nAPRIL 3, 2026 AS MENTIONED BELOW: \n \n \nhttps://www.youtube.com/watch?v=cQETyqJ3oCs",
+   "ocr_text": "LINKOFCORPORATEBRIEFINGSESSIONRECORDINGOFFAYSALBANKLIMITEDHELDON\nAPRIL3,2026ASMENTIONEDBELOW:\nhttps://www.youtube.com/watch?v=cQETyqJ3oCs",
+   "ocr_conf_mean": 0.9862,
+   "ocr_conf_min": 0.9692,
+   "n_lines": 3
+  }
+ ]
+}

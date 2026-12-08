@@ -1,0 +1,32 @@
+{
+ "doc_id": "228888",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/82/2024\nApril 9, 2024\nTheGeneralManager\nPakistanStockExchange Limited\nStock Exchange Building\nStockExchangeRoad\nKarachi,\nDear Sir\nSubject:\nCredit of Final CashDividend (D-21)\nWe are pleased to inform you that Final Cash Dividend at Rs. 2.5 per share, i.e., 25% for the year\nended December 31, 2023, as approved at the 32nd Annual General Meeting of the Bank held on\nMarch28,2024,hasbeen credited electronically onApril 9,2024 to those entitled shareholders\nof theBankwhohavesubmitted theirvalidInternationalBankAccount Number(IBAN)and\nComputerized National Identity Card (CNIC).\nYoumayplease inform theTRE Certificate Holders of the Exchange accordingly.\nYours truly\nSyed Ali SafdarP\nPaqvi\nCompanySecretany\nCopy to:\nTheDirector/HOD\nTheSurveillanceSupervisionandEnforcementDepartment\nSecurities&ExchangeCommissionofPakistan\nNICBuilding,JinnahAvenue,BlueArea\nIslamabad\nAskariBankLimited,CompanySecretaryOffice,\nPlot#18,4thFloor,NPTBuilding,F-8Markaz,Islamabad.-Pakistan,\nPABX:+92512857424-39,FaX:+92512857448,SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9712,
+   "ocr_conf_min": 0.9105,
+   "n_lines": 31
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nUMETEC\nNotice of Credit of CashDividend (D-21)\nWearepleasedtoinformourshareholdersthatCashDividend\natRs.2.5persharei.e.,25%fortheyearendedDecember\n31,2023,approved by the shareholdersin their Annual\nGeneral MeetingheldonThursday,March28,2024hasbeen\ncreditedthroughelectronicmodedirectlyintodesignated\nbankaccountsoftheshareholderswhohavesubmittedtheir\nvalidInternational Bank Account Number （IBAN)and\nComputerizedNational IdentityCard(CNiC).\nTheshareholdersmay accessCentralized CashDividend\nRegister(CCDR)on eServicesWeb Portalof Central\nDepository Company ofPakistan(CDC)to obtain statusof\ntheircashdividendsuchaseitherpaidorunpaid,withheldby\ntheBank,totalamountofcashdividend,taxdeductionsand\nnetcashcreditedinto theirdesignatedbankaccounts(IBANs).\nTheshareholdersarerequested toregisterthemselvesatCDC's\neServicesPortal link,https://eservices.cdcaccess.com.pk\ntoretrieve the aforesaid information.\nInordertocomplywiththerequirementsofsection242of the\nCompaniesAct,2017 and theCompanies（Distributionof\nDividends)Regulations,2017,theBankhaswithhelddividend\n(D-21)ofthoseshareholderswhohavestillnotprovidedtheir\ncompletebankdetails,including IBANalongwithcopy of\nvalid CNIC.\nAccordingly,suchshareholdersareadvisedtoprovidealegible\nandvalidcopyofCNiCalongwithcompletebankdetails\nincluding24digit IBANbyfilling“FormforDividendMandate”\navailableattheBank'sWebsitewww.askaribank.comto\nBank'sShareRegistrar(incase ofshareholdinginphysical\nform)&StockMarketBrokers(incaseofshareholdinginCDS)\natearliest,enabling theBanktoproceedwithelectronically\ncredit/payment of cash dividend(s).\nTheshareholdershavingphysicalshareholdingsare\nencouragedtoplacetheirphysicalsharesintoscriplessform\nas defined in section 72(2)of the Companies Act,2017&\nSECP'snotification.\nRawalpindi\nSyedAliSafdarNaqvi\nCompanySecretary\nApril10,2024\nPress15x2Col",
+   "ocr_conf_mean": 0.9617,
+   "ocr_conf_min": 0.5144,
+   "n_lines": 43
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "askaribank\n（-2）\n202428\n2023\n252.5\nCNCBAN\n（CCDR)（CDC)\nBAN\n-Uhttps://eservices.cdcaccess.com.pk\n2017（222017\nBANCNIC\nwww.askaribank.comV1BANUx24\n722017\n202410\nPress15x2Col",
+   "ocr_conf_mean": 0.779,
+   "ocr_conf_min": 0.5657,
+   "n_lines": 15
+  }
+ ]
+}

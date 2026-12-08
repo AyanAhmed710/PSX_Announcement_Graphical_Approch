@@ -1,0 +1,16 @@
+{
+ "doc_id": "223861",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICAL\nLOTTEChemicalPakistanLtd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n15January2024\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road,\nKarachi.\nSubject:\nMaterial Information\nInaccordancewithSection96and131oftheSecuritiesAct,2015andclause5.6.1of\nPSX Regulations,wehereby convey the following information:\nTo efficiently manage inventory,the management of the Company has decided to\ntemporarilysuspendthePlantoperationsfrom15January2024to24January2024\n(both days inclusive).\nYou mayplease inform theTRECertificateHoldersof theExchange accordingly.\nYours sincerely,\nFaisal Abid\nCompany Secretary\nCC:\nDirector/HOD\nSurveillance,SupervisionandEnforcementDepartment\nSecuritiesandExchangeCommissionofPakistan\nNIC Building,63Jinnah Avenue,Blue Area,\nIslamabad",
+   "ocr_conf_mean": 0.9726,
+   "ocr_conf_min": 0.8976,
+   "n_lines": 28
+  }
+ ]
+}

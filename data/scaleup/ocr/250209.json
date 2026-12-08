@@ -1,0 +1,16 @@
+{
+ "doc_id": "250209",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/CA/105\n26tMarch2025\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir,\nDisbursement/creditof FinalCashDividend (D29)@Rs2.5/-per share(i.e.25%)through\nelectronicmode\nWearepleased toinformyou that theFinal Cash Dividend@Rs.2.5/-per share i.e.25%,as declared\nbyBankAlfalahLimited(\"theBank\")for theyearendedDecember31,2024andunanimously\napprovedbytheshareholdersinthe33rdAnnual GeneralMeetingheldon20thMarch2025,hasbeen\ncreditedon25thMarch2025intothedesignatedbankaccountsforthoseshareholderswhohave\nprovided theirvalidInternationalBankAccountNumbers(IBAN).\nInaccordancewiththeprovisionsoftheCompanies(DistributionofDividends)Regulations,2017,\nthefinalcashdividendsumforthoseshareholderswhohavenotprovidedtheirvalidCNICnumber\nand/orvalidIBANhavebeenwithheld.Kindlynotethatuponreceiptupdateofrequisiteinformation\nbytheshareholders,whosedividendhasbeenwithheld,thepaymentofthesamewill becreditedinto\ntheirdesignatedbankaccount,within15daysofreceiptofinformation.\nYoumaypleaseinformtheTRECertificateholders accordingly.\nYours truly,\nMuhammadAkramSawleh\nCompany Secretary\nBankAlfalahLimited,LegalandCorporateAffairsGroup\nB.A.Building,l.1.ChundrigarRoad,Karachi-74000,Pakistan.\nT:+92(21)32414030-10UAN:+92(21)111777786 F:+92(21)32413945P.0.Box6773bankalfalah.com\nBAF-Protected",
+   "ocr_conf_mean": 0.979,
+   "ocr_conf_min": 0.9416,
+   "n_lines": 29
+  }
+ ]
+}

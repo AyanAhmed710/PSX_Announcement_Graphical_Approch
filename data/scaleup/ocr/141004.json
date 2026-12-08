@@ -1,0 +1,16 @@
+{
+ "doc_id": "141004",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Pakistan State Oil Company Limited\nPSO\nPSOHouse,Khayaban-e-lqbal,Clifton,Karachi-75600,Pakistan.\nUAN:111-111-PSO(776),Website:www.psopk.com\nThe General Manager\nRef.:CS/PSO/506\nPakistanStockExchangeLimited\nDecember30,2019\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir,\nSubject:\nAppointmentofMember-BoardofManagement\nWe have to inform you that Dr.Tanveer Ahmad Qureshi hasbeen appointed as Member of the\nBoard of Management of PakistanState Oil Company Limited with effect from\nDecember 27,2019.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours sincerely\nfor Pakistan State Oil CompanyLimited\nRashidUmerSiddiqui\nCompanySecretary\nMCS-001",
+   "ocr_conf_mean": 0.9794,
+   "ocr_conf_min": 0.9383,
+   "n_lines": 23
+  }
+ ]
+}

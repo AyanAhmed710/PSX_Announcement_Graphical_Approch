@@ -1,0 +1,24 @@
+{
+ "doc_id": "131134",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "UnileverPakistanFoodsLimited\nAvari PlazaFatima JinnahRoadKarachi-\n75530\nUnilewer\nT;+922135660062\nF:+922135674968\nemail:corporate.affairs@unilever.com\nwww.unilever.pk\n16May2019\nTheGeneral Manager\nPakistanStockExchangeLimited\nRFrFIVFD\nStockExchangeBuilding\nStockExchangeRoad\n2 1 MAY 2019\nKarachi\n10136\nKARACHI\nDear Sir,\nUNILEVERPAKISTANFOODSLIMITED\nIssuance of RightShares-Update on Implementationof Expansion Project\nThis Progress Report forImplementationofExpansionProject isbeingsubmittedin\ncompliancetotherequirementofPakistanStockExchangeLimited.\nAnoverviewof theprojectisgivenhereunderalongwithtimelinesandcoststatusasfollows:\nPKR Mn\nEstimatedProjectCost\n1949\nCost Incurred\n1643\nProjectFunded throughEquity\n1273\nThe scope ofproject includes installation ofnew high capacitymanufacturing lines,\nwarehouseandrelatedexpansioninutilities.\nMajororderingforforequipmentsofmanufacturinglinesiscomplete.\nFactoryacceptancetestingoftwomanufacturingandpackinglinesiscomplete\nmachinesaredeliveredonsiteandareundercommissioning.Orderingofremaining\nmachines areinprocess.\nCivil worksforproductionfloor,primary structures,utilitiesand electrical worksforthe site\narecompleted.\nOthercivilworksincluding thosefor gensets,biomass boilers,road and warehouse is\ncompleted.",
+   "ocr_conf_mean": 0.9748,
+   "ocr_conf_min": 0.838,
+   "n_lines": 41
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "UnileverPakistanFoods Limited\nAvariPlaza Fatima Jinnah Road Karachi-\nUnilever\n75530\nT;+922135660062\nF:+922135674968\nemail:corporate.affairs@unilever.com\nwww.unilever.pk\nWewillkeeptheexchangeupdatedaboutthestatusofexpansiononaquarterlybasisas\nrequired by sub-clause(ix) of Rule5 of theCompanies(Issue of Capital Rules,1996.\nYours faithfully,\nUNILEVERPAKISTANFOODSLIMITED\nAMANGHANCHI\nCompany Secretary\nCC:\nHeadofDepartment\n1)\nSurvillence,Supervision&EnforcementDivision\nTheSecurities&ExchangeCommissionofPakistan\nNIC Building\n63JinnahAvenue\nBlue Area\nIslamabad.\n2)\nThe EnforcementDirector\nTheSecurities& Exchange CommissionofPakistan\nNIC Building\n63JinnahAvenue\nBlue Area\nIslamabad.",
+   "ocr_conf_mean": 0.9723,
+   "ocr_conf_min": 0.9185,
+   "n_lines": 30
+  }
+ ]
+}

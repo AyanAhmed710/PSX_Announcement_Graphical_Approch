@@ -1,0 +1,16 @@
+{
+ "doc_id": "111695",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "URS\nUKAS\nTHATTACEMENT\nQUALITY\nMANAGEI\nIENT\n043-A\nFORM-19\nCOMPANYLIMITED\nMarch16,2018\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nSubject:\nAppointmentofChiefFinancialOfficer&CompanySecretary\nDearSir,\nWehavetoinformyouthatMr.ShahidYaqoobhasbeenappointedasChiefFinancial\nOfficer&CompanySecretaryoftheCompanywitheffectfromMarch16,2018inplace\nofMr.Muhammad TahaHamdani.\nYoumaypleaseinformtheTRECertificateHoldersoftheExchangeaccordingly.\nYoursSincerely,\nChiefExecutiveOfficer\nFactory:\nHead Office:\nGhulamullah Road,Makli,\nOffice#606-608A,Continental TradeCentre\nDistrict Thatta,Sindh 73160\nBlock-8,Clifton,Karachi,Pakistan.\nTel:92298111842882\nTel:9221111842882\nFax:92298555004\nFax:922135303074-75\nE-mail:info@thattacement.com",
+   "ocr_conf_mean": 0.9738,
+   "ocr_conf_min": 0.8282,
+   "n_lines": 35
+  }
+ ]
+}

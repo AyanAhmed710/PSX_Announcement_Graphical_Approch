@@ -1,0 +1,16 @@
+{
+ "doc_id": "232855",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "pk.gsk.com\nGSK\nGlaxoSmithkline\nPakistanLimited\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nPakistan\nT+9221111475725\nJune 11,2024\nTheGeneralManager\nPakistanStockExchange Limited\nStockExchangeBuilding\nStock Exchange Road,\nKarachi\nDear Sir/Madam,\nAPPOINTMENTCOMPANYSECRETARY\nThis is to inform you that Ms. Hina Mir, has been appointed as Company Secretary of\nGlaxoSmithKlinePakistanLimitedw.e.f.June11,2024,inplaceofMr.AghaSalmanTaimur.\nYou may please inform the TREC Holders of the Exchange accordingly.\nYours faithfully,\nGlaxoSmithKlinePakistanLimited\nErumShakirRahim\nChiefExecutiveOfficer\nC.c.\nHeadofOperations\nCentral Depository Company ofPakistanLimited\nCDCHouse,99-B,BlockB,S.M.C.H.S,\nMainShahra-e-Faisal,Karachi-7400\nRegistered inPakistan,registrationno.K-304of1948-49.",
+   "ocr_conf_mean": 0.9841,
+   "ocr_conf_min": 0.9431,
+   "n_lines": 30
+  }
+ ]
+}

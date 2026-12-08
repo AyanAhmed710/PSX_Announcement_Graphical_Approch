@@ -1,0 +1,32 @@
+{
+ "doc_id": "288756",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/CA/26\n6thNovember2026\nTheGeneralManager\nPakistanStockExchangeLimited\nStock Exchange Building,\nStock Exchange Road,\nKarachi\nDear Sir,\nNewspaperclippingsregardingwithholdingofcashdividendduetonon-availabilityof Computerized\nNational IdentityCard(CNIC)and/orInternationalBankAccountNumber(IBAN)\nWe enclose newspaper clippings in respect of subject matter, published today i.e. 6th November 2026, in\ndaily\"BusinessRecorder\"and\"Express\",in theirKarachi,Lahore and Islamabad editions.\nThisisforyourinformation.\nYours truly,\nWasimAkhtar\nHead,CorporateAffairs\nEncl:as above\nBankAlfalahLimited,LegalandCorporateAffairsGroup\nB.A.Building,1.1.ChundrigarRoad,Karachi-74000,Pakistan.\nT:+92(21) 3241 4030-10 UAN:+92 (21) 111777 786F:+92(21) 32413945 P.0.Box 6773 bankalfalah.com",
+   "ocr_conf_mean": 0.9834,
+   "ocr_conf_min": 0.9497,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "APEX PRINTRY\nSTOCKS\nBUSINESS\nThe Engine tor\nStock Analysis\nRECORDER\nContact\nA211514\n3225166732255745&3225007\nWWW.KHISTOCKS.COM\nFounded by ML.A.Zuberi\nKarachFriday 6 Noreber2026,\nSodtnlypblshdfiKa\nLahoxe&lrata\nwww.brecorder.com|urdu.brecorder.com\nPages11-Price R4e\nBank Alfalah Limited\nWithholdingofPaymentof CashDividend due toNon-Availability of\nComputerized National Identity Card(CNiC) and/or International BankAccount\nNumber (IBAN)\nTheBoardofDirectorsofBankAlfalah Limited(theBank\")initsmeetingheldonOctober\n22,2026has recommendedpayment of third interim cash dividend at the rate of Rs.1.5\nper share (i.e.30%) for the 3rd quarter/nine months ended September30,2026.The\nShareTransferBooksoftheBankarebeingclosedfromNovember5,2026,toNovember\n6,2026(both days inclusive).As perrequirement of the Companies Act,2017, the Cash\nDividendwillbedirectlycredited intobankaccountsoftheentitledshareholderswhose\nnamesare appearing inregisterofmembersatthecloseofbusinessonNovember 4,\n2026.\nIt may please be noted that,asperprovisions of the Companies(Distribution of Dividends)\nRegulations,2017(\"the Regulations\"),paymentof cash dividend is withheld by the Bank\nfor those shareholderswhose National Identity Card Number(CNiC)and/or valid and\ncompletebankaccountdetails(including24digitIBAN)arenotavailablewiththeBank.\nWehave alreadysentletters to thoseshareholderswhohavenotyetsubmitted the\nrequiredinformation,suchshareholdersareonceagainremindedtosubmit/sendthesame\nasearlyaspossible.Thepaymentofwithheld dividendamountwillbereleased/made\nelectronicallywithin15daysofreceivingtherequisiteinformation.Theshareholdersare\nrequested to submit theinformation alongwith a legible copy ofvalid CNiC:\nTo CDC Participant(Broker)/lnvestor Account Services (if shares are held in CDC in\nelectronicform);OR\nTo the Bank's Share Registrar,F.D.Registrar Services(Pvt.) Ltd,Office #1705,17th\nFloor, Saima Trade Tower -A,1.1.Chundrigar Road,Karachi-74000 (if shares are held in\nphysical form).\nMian EjazAhmad\nKarachi:\nCompanySecretary\nNovember6,2026\nBankAlfalah\nThe Way Forward",
+   "ocr_conf_mean": 0.9355,
+   "ocr_conf_min": 0.579,
+   "n_lines": 48
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "www.express.com.pk\nSC(MC)989\nDAILYEXPRESS\nFRDAY,NOVEMBER6,2026\n40-1220266144825\n6229\n2026301（\n1.520265122\n202606202605（30%）\n2017（\n22026.0445\n207（\nB24\n170（\n（74000A\nallel4\n202606\nBankAlfalah\nThe WayForward",
+   "ocr_conf_mean": 0.7835,
+   "ocr_conf_min": 0.5238,
+   "n_lines": 19
+  }
+ ]
+}

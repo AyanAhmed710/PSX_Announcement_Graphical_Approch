@@ -1,0 +1,32 @@
+{
+ "doc_id": "151382",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "50\nHABIBMETRO\nBUILDINGTOGETHER\nHO/CS/13770/2020\nHabibBankAGZurich\nAugust26,2020\nSINCE1967\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi.\nDear Sir,\nCLIPPINGSOFNEWSPAPERS\nPLACEMENTOFQUARTERLYACCOUNTSONBANK'SWEBSITE\nPleasefind enclosed herewithclippingsof Noticeof\"Placementof QuarterlyAccountson\nBank'sWebsite”publishedinDailyBusinessRecorderandDailyJangonAugust26,2020.\nYou may please inform theTRECertificate Holders of theExchange accordingly.\nYours truly,\nAtherAliKhan\nMuhammad Nadeem\nManager-CorporateAffairs\nCompanySecretary\nEncl.\nHabibMetropolitanBankLtd.\n(Subsidiaryof HabibBankAGZurich)\nHeadOffice:Spencer'sBuildingI.I.ChundrigarRoad,Karachi,Pakistan.\nUAN9221111-141-414Fax922132630404-05\nwww.habibmetro.com",
+   "ocr_conf_mean": 0.9834,
+   "ocr_conf_min": 0.9432,
+   "n_lines": 29
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "BUSINESS\nRECORDER\nKarachi,Wednesday26August2020,6Muharram1442\nHABIBMETROPOLITANBANKLTD.\n[Subsidiary of HabibBankAGZurich]\nPLACEMENTOFHALFYEARLY\nACCOUNTSFORTHEPERIODENDED\nJUNE30,2020ONBANK'SWEBSITE\nTheHalf-yearlyAccounts（un-audited)of\nHabibMetropolitanBankLimitedfortheperiod\nendedJune30,2020havebeenplacedat\nitswebsite(www.habibmetro.com).The\nShareholderscanalsoview/downloadthese\naccountsthroughthelink:\nhttps://www.habibmetro.com/financials/\nTheBankshall,however,providethecopyof\nHalf-yearlyAccountstotheshareholders,on\nwrittendemand,attheirregisteredaddresses\nfreeofcost,withinoneweekofsuchrequest.\nRequestscanbesentattheRegisteredOffice\nof theBankatSpencer'sBuilding,l.l.Chundrigar\nRoad,Karachi.\nKarachi:\nATHERALIKHAN\nCompanySecretary\nAugust26,2020",
+   "ocr_conf_mean": 0.9771,
+   "ocr_conf_min": 0.9342,
+   "n_lines": 26
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "DHIJANG KARACH\nTHE\n☆☆☆\n20\n235\n2020261442\n1843\n（www.habibmetro.com)\n/\nhttps://www.habibmetro.com/financials/\nUlbebi\nsropog-in",
+   "ocr_conf_mean": 0.7971,
+   "ocr_conf_min": 0.508,
+   "n_lines": 12
+  }
+ ]
+}

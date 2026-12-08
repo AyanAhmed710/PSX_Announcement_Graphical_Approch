@@ -1,0 +1,48 @@
+{
+ "doc_id": "154154",
+ "ocr_version": 2,
+ "n_pages_total": 156,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Commitment\ntoExceence\nMASJID\nSTADIUM\nSECURITY\nSPORTS CLUB\nMEDICAL CENTER\n2O\nANNUAL REPORT",
+   "ocr_text": "ovwitreint-\nxcellence\nJAVEDAN\nCORPORATION LIMITED\n220\nANNUAL REPORT\nMASJID\nSTADIUM\nSECURITY\nMEDICAL CENTER\nSPORTS CLUB",
+   "ocr_conf_mean": 0.9465,
+   "ocr_conf_min": 0.7185,
+   "n_lines": 11
+  },
+  {
+   "page": 2,
+   "embedded_text": "Jinnah\nIt is only with united effort and faith\nin our destiny that we shall be able to translate the\nPakistan of our dreams into reality.”\n“",
+   "ocr_text": "it is only with united effort and faith\nin our destiny that we shall be able to translate the\nPakistan of our dreams into reality.J\nJinnah",
+   "ocr_conf_mean": 0.9776,
+   "ocr_conf_min": 0.9572,
+   "n_lines": 4
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  },
+  {
+   "page": 4,
+   "embedded_text": "",
+   "ocr_text": "19\n用用",
+   "ocr_conf_mean": 0.776,
+   "ocr_conf_min": 0.6465,
+   "n_lines": 2
+  },
+  {
+   "page": 5,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  }
+ ]
+}

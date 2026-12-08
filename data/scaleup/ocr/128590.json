@@ -1,0 +1,16 @@
+{
+ "doc_id": "128590",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/194/19\nApril 11, 2019\nTheGeneralManager\nPakistan StockExchange Limited\nStockExchangeBuilding\nStock Exchange Road\nKarachi\nDear Sir\nSubject:\nE-Payment&Dispatch of Counterfoils ofFinal CashDividend(D-18)\nWe are pleased to inform you that final cash dividend @ 10 % i.e. Re. 1 per share for the year\nended December 31, 2018 has been credited on April 10,2019 directly into designated bank\naccounts of shareholders who had submitted their valid International Bank Account Number\n(IBAN). Counterfoils of dividend have also been dispatched through registered post to the\nregistered addresses of all shareholders on April 11, 2019.\nYours truly\nShahid Abbasi\nCompanySecretary\nEncls:As Above\nCompanySecretaryOffice:\n4thFioor,Plot#18,NPTBuilding,F-8Markaz,Islamabad-Pakistan\nPABX:+92512857424-39FaX:+92512857448SWIFT:ASCMPKKA.",
+   "ocr_conf_mean": 0.979,
+   "ocr_conf_min": 0.9315,
+   "n_lines": 24
+  }
+ ]
+}

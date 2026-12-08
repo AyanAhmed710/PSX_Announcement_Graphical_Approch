@@ -1,0 +1,50 @@
+{
+ "doc_id": "257154",
+ "ocr_version": 2,
+ "n_pages_total": 26,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Ghani Glass Limited\nCORPORATE BRIEFING SESSION - NINE MONTHS & 3RD QUARTER 2024-25",
+   "ocr_text": "Ghani\nGhani Glass Limited\nCORPORATEBRIEFINGSESSION-NINEMONTHS&3RDQUARTER2024-25",
+   "ocr_conf_mean": 0.9743,
+   "ocr_conf_min": 0.9525,
+   "n_lines": 3
+  },
+  {
+   "page": 2,
+   "embedded_text": "ABOUT US\nIncorporation\nDecember 31, 1992\nCommencement of Business \nFebruary 14, 1993\nListing in Stock Exchange\n1994 (PSX: GHGL)\nPaid-up Capital\nPKR 9.9 Billion\nShareholders’ Equity \nRs. 37 Billion\nProduction Capacity\nOver 500,000 tpa",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "Board Of Directors\nMr. Zaid Ghani\nMr. Imtiaz Ahmad \nKhan\nMr. Anwaar Ahmad \nKhan\nMr. Aftab Ahmed \nKhan\nMrs. Reema \nAnwaar\nMr. Junaid Ghani\nMr. Jubair Ghani\nMr. Hamza Ghani\nMr. Moeez Ghani\nMr. Ibrahim Ghani\nMr. Awais Ahmed\nMr. Shamim Ahmed\nMr. Zubair Shamim\nMr. Nouman\nShaukat\nMr. Waqar Zafar\nMr. Khalid Aslam\nButt\nMr. Muhammad \nZubair\nSyed Wasi Haider\n(Nominee EOBI)",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "GROUP PORTFOLIO\nGhani \nGroup of \nIndustries\nGhani Glass \nLtd\nGhani Value\nGlass Ltd\nGhani \nCeramics \nLtd\nAhmad \nBrothers \nMaterials\nGhani Metal \n& Rubber \nIndustries\nRAK Ghani \nGlass LLC \nUAE",
+   "ocr_text": "Ghani\nGROUP PORTFOLIO\nGhani\nGhani Glass\nLtd\nRAK Ghani\nGhani Value\nGlass LLC\nGlass Ltd\nUAE\nGhani\nGroup of\nIndustries\nGhani\nGhani Metal\n& Rubber\nCeramics\nIndustries\nLtd\nAhmad\nBrothers\nMaterials",
+   "ocr_conf_mean": 0.9908,
+   "ocr_conf_min": 0.9627,
+   "n_lines": 22
+  },
+  {
+   "page": 5,
+   "embedded_text": "The Company is engaged in the \nbusiness of Manufacturing & Sale of \nGlass containers & Float Glass.",
+   "ocr_text": "Ghani\nThe Company is engaged in the\nbusiness of Manufacturing & Sale of\nGlass containers & Float Glass.",
+   "ocr_conf_mean": 0.9908,
+   "ocr_conf_min": 0.9807,
+   "n_lines": 4
+  }
+ ]
+}

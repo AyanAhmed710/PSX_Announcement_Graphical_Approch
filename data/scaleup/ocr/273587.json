@@ -1,0 +1,33 @@
+{
+ "doc_id": "273587",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/CA/D-33\n6th April 2026\nTheGeneralManager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi\nDear Sir,\nNewspaperclippings-Creditoffinalcashdividendfortheyearended31stDecember2025\nWe enclose newspaper clippings in respect ofthe subject matter, published today i.e. 6th April 2026,\nin daily“Business Recorder”and“Express\",in theirKarachi,Lahore and Islamabad editions.\nThisisforyourinformation.\nYours truly,\nWasimAkhtar\nHead, Corporate Affairs\nEncl.: as above\nBankAlfalahLimited,LegalandCorporateAffairsGroup\nB.A.Building,1.1.ChundrigarRoad,Karachi-74000,Pakistan.\nT: +92 (21) 3241 4030-10 UAN:+92 (21) 111 777 786 F: +92 (21) 3241 3945 P.0.Box 6773 bankalfalah.com",
+   "ocr_conf_mean": 0.9818,
+   "ocr_conf_min": 0.9391,
+   "n_lines": 20
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "APEXPRINTRY\nBUSINESS\nQuaysupoleofMui-coloun\nRECORDER\nContact\nTl3225166732255745832250071-5\nFounded by ML.A.Zaberi\nKarachiMfondxy6April2o26,\n17Shawwal1447\nwww,brecorder.comIurdu.brecorder.com\nVoameLXILNo.94RegisirafiaNaMC-27\nBank Alfalah Limited\nCredit of Final Cash Dividend for the Year Ended\n31st December 2025\nTheshareholdersofBankAlfalahLimited(\"theBank\")areherebyinformed thattheFinal Cash\nDividend attherateofRs.3/-pershare(i.e.30%)fortheyearended31stDecember2025,approved\nbytheshareholdersoftheBankinthe34thAnnualGeneralMeetingheldon26thMarch2026has\nbeen directlycreditedthrough electronicmodeinto designatedbankaccounts of theentitled\nshareholders whose names are appearing in register of members at the close of business on 16th\nMarch2026andwhohaveprovidedtheirvalidNational IdentityCardNumber(CNiC)andcomplete\nbankaccount/IBANdetails.\nTherespectiveshareholdersmay accessCentralizedCashDividend Register(CCDR) developedbyCDC\nviahttps://eservices.cdcaccess.com.pktoretrieve detailsof theircash dividendsfromCCDRfortheir\nrecord purposes.\nIn accordancewith theCompanies(DistributionofDividends)Regulations,2017(\"theRegulations\"),\npaymentofcash dividend iswithheldby theBankfor thoseshareholderswhoseCNiC and/or IBAN\narenotavailablewiththeBank.Inthisregard,letterandmultipleremindersforprovidingcopyof\nCNIC and/or IBAN have alsobeen sentto such shareholders at their registered addresses.\nForthepurposeofrelease/creditofwithheldcashdividend,suchshareholdersareonceagain\nrequestedtosubmittherequiredinformationalongwithalegiblecopyofvalidCNic.\nKarachi\nMianEjazAhmad\nApril 6, 2026\nCompany Secretary\nBankAlfalah\nTheWayForward\n[BAFL Document]",
+   "ocr_conf_mean": 0.9518,
+   "ocr_conf_min": 0.6488,
+   "n_lines": 37
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "MONDAY,APRIL6,2026\nDAILY EXPRESS\n202\n3420253\n30202626\n202616\nhttps:/eservices.cdcaccess.com.pk\niSjo\nb（20\ni\n#5\n20261\nBankAlfalah\nThe WayForward",
+   "ocr_conf_mean": 0.7503,
+   "ocr_conf_min": 0.5146,
+   "n_lines": 14,
+   "used_cls": true
+  }
+ ]
+}

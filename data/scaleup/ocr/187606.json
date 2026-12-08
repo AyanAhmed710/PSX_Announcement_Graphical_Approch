@@ -1,0 +1,16 @@
+{
+ "doc_id": "187606",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCBBankLimited\nCompany Secretary Office\n6thfloor,MCBHouse\nMCB\n15MainGulberg,JailRoad\nLahore,Pakistan\nBankforLife\nT:+924236041998-9\nE:cat@mcb.com.pk\nPSX-100(5F)2022/21\nMay 20,2022\nThe General Manager\nPakistanStockExchangeLimited\nStock ExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir,\nSubject:\nCreditofFirstInterimCashDividend(D-77)\nMCBBankLimited\nWearepleased toinformyouthattheFirstInterimCashDividend(D-77)@PKR5.00per\nshare,i.e.50%fortheyearendingDecember31,2022hasbeencreditedelectronicallyinto\nthedesignatedbankaccountsoftheshareholdersoftheBankonMay20,2022.\nYours sincerely,\nFaridAhmad\nActingCompanySecretary\nFmns\nRegisteredOffice:MCBHouse,15MainGulberg,JailRoad,Lahore,Pakistan\nU:+9242111000622T:+924236041998-9\n9E:info@mcb.com.pk\nwww.mcb.com.pk\nHA-",
+   "ocr_conf_mean": 0.9623,
+   "ocr_conf_min": 0.6443,
+   "n_lines": 32
+  }
+ ]
+}

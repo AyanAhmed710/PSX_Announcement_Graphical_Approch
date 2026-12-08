@@ -1,0 +1,16 @@
+{
+ "doc_id": "149330",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "fauji foods\nFFL/HO/CS/\nJune26,2020\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nRESIGNATIONBYADIRECTOR\nDear Sir,\nWe have to inform you that Mr.Muhammad Ali Gulfarazhasresigned from theBoard of\nDirectors of FaujiFoodsLimitedwith effect fromMay 18,2020.\nYoumayplease informTRE CertificateHoldersof the Exchange accordingly.\nYours Sincerely,\nBrigZahidNawazMann(Retd)\nCompanySecretary\n+92-42-37136315\nwww.faujifoods.com\nHead Office:42CCA,ExParkView,DHA PhaseVIll,Lahore.\n+92-42-37136316\n+92-42-37136317",
+   "ocr_conf_mean": 0.9764,
+   "ocr_conf_min": 0.8907,
+   "n_lines": 21
+  }
+ ]
+}

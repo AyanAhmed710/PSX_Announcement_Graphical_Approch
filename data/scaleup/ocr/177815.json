@@ -1,0 +1,16 @@
+{
+ "doc_id": "177815",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Ghani\nGhani GlassLimited\n39-L,Model TownExt.,Lahore，\nPakistan,54700.\n+92-42-111949949,\nwww.ghaniglass.com\nNo.GGL/PSX/2021/36\nNovember24,2021\nThe GeneralManager\nPakistanStockExchangeLimited\nFax:021-111-573-329\nStock Exchange Building\nStock Exchange Road\nKarachi.\nCreditofE-PaymentofFirstInterimCashDividend\nDear Sir,\nWearepleasedtoinformyouthatthedividendamountinrespectoffirstInterimcash\ndividenddeclaredbytheBoardofDirectorsofGhaniGlassLimitedinitsmeetingheld\non October 28,2021 @ Rs.1.5/-per share i.e.15% for theyear endingJune 30,2022has\nbeentransferredelectronicallyintothedesignatedbankaccountsofshareholders.\nDividendpaymenttoshareholderswhohavenotprovided theirvalidIBANandCNIC,\nhasbeenwithheldandthesedividendswillbedealtwithinaccordancewiththe\napplicablelawsandregulations.\nYours truly,\nmLu\nHafizMuhammadImranSabir\nCompany Secretary",
+   "ocr_conf_mean": 0.9712,
+   "ocr_conf_min": 0.58,
+   "n_lines": 27
+  }
+ ]
+}

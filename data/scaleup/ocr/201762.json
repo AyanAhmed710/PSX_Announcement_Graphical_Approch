@@ -1,0 +1,24 @@
+{
+ "doc_id": "201762",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "FaysalBankLimited\nRegisteredOffice\nFaysal House\nFaysal House\nUAN+9221111747747\nST02Shahrah-e-Faisal\nST02Shahrah-e-Faisal\nTEL+922132795200\nKarachi,Pakistan\nFAX+922132795226\nKarachi,Pakistan\nFebruary10,2023\nfaysalbank\nThe General Manager\nPakistanStockExchangeLimited,\nStockExchange Building,\nStockExchangeRoad,\nKarachi.\nDear Sir,\nSub:BoardofDirectors'MeetingofFaysalBankLimited\nWehavetoinformyouthataMeetingoftheBoardofDirectorsofFaysalBankLimitedwillbeheld\nonFebruary23,2023at11:00a.m.inKarachiforconsiderationofUnconsolidated&Consolidated\nFinancialStatementsoftheBankfortheyearendedDecember31,2022togetherwithDirectors'&\nAuditors'ReportsthereonandotherAgendaItems.\nTheBankhasdeclared theclosedperiodfromFebruary15,2023toFebruary23,2023(bothdays\ninclusive)asrequired under theclause5.6.4of theRuleBookof theExchange.Accordingly，no\nDirector,ChiefExecutiveOfficerorExecutiveoftheBankshalldealinthesharesoftheBankinany\nmannerdirectlyorindirectlyduringtheclosedperiod.\nYoumaypleaseinformtheTRECertificateHoldersoftheExchangeaccordingly.\nYours truly,\nAurangzebAmin\nCompanySecretary&\nHead of Legal\nStockExch-2.Doc\n282044\nSerial No.\nwww.faysalbank.com",
+   "ocr_conf_mean": 0.9762,
+   "ocr_conf_min": 0.9302,
+   "n_lines": 37
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  }
+ ]
+}

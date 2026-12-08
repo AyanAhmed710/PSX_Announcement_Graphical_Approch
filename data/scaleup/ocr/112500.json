@@ -1,0 +1,16 @@
+{
+ "doc_id": "112500",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "fauji foods\nFFL/HO/CS /1368\nApril09,2018\nTheGeneral Manager\nPakistanStockExchangeLimited\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nDear Sir,\nCHANGEOFDIRECTOR\nWe have to inform you that Lt Gen Shafqaat Ahmed, Hl(M), (Retd) has ceased to be the Director\nof the Company w.e.f. March 26,2018 and Lt Gen Tariq Khan,HI(M), (Retd) has been appointed\nasDirector of the Company w.e.f.March 27,2018.\nYoumayplease inform theTRECertificateHoldersof theExchange accordingly.\nYours Sincerely,\nBrig Rizwan Rafi (Retd)\nCompany Secretary\nHeadOffice:3rdFloor,BahriaComplexTower,103A/B,\n+92-42-99205933-34\nwww.faujifoods.com\nShahrah-e-Quaid-e-Azam,Lahore.",
+   "ocr_conf_mean": 0.9745,
+   "ocr_conf_min": 0.9316,
+   "n_lines": 21
+  }
+ ]
+}

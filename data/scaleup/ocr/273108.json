@@ -1,0 +1,32 @@
+{
+ "doc_id": "273108",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/92/2026\nMarch27,2026\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchange Building\nStockExchange Road\nKarachi\nDear Sir\nSubject:\nCredit ofFinal CashDividend(D-25)\nWe arepleased toinformyou that Final Cash Dividend at Rs.1.75per share,i.e.,17.50%for the\nyear ended December 31, 2025 as approved at the 34thAnnual General Meeting of the Bank held\non March 17,2026,has been credited electronically on March 27,2026 to those entitled\nshareholdersoftheBankwhohavesubmitted theirvalidInternationalBankAccountNumber\n(IBAN) and Computerized National Identity Card (CNIC).\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours\nSyed AliSafdar\nNaqvi\nSeeretary\nmpany\nCopy to:\nThe Director\nSurveillanceSupervisionandEnforcementDepartment\nSecurities&ExchangeCommissionofPakistan\nNICBuilding,JinnahAvenue,BlueArea\nIslamabad\nAskariBankLimited,CompanySecretaryOffice\nPlot#18,4thFloor,NPTBuilding.F-8Markaz,Islamabad-Pakistan,\nPABX:+92512857424-39,FaX:+92512857448,SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9725,
+   "ocr_conf_min": 0.8643,
+   "n_lines": 32
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nNoticeofCreditofCashDividend(D-25)\nWe are pleased to inform our shareholders that FinalCash\nDividend (D-25)@ Rs.1.75/-per sharei.e.17.50%for the year\nendedDecember31,2025asapprovedbytheshareholdersin\n34thAnnualGeneralMeetingoftheBankheldonTuesday,March\n17,2026 has been credited through electronic mode directlyinto\ndesignatedbankaccountsoftheshareholderswhohave\nsubmitted theirvalid International BankAccountNumber(IBAN)\nand Computerized National Identity Card (CNIC).\nTheshareholdersmayaccessCentralizedCashDividendRegister\n(CCDR)oneServicesWebPortalofCentralDepositoryCompanyof\nPakistan(CDC)toobtain status of their cash dividend such as\neitherpaidorunpaid,withheldbytheBank,totalamountofcash\ndividend，taxdeductionsandnetcashcreditedintotheir\ndesignated bank accounts(IBANs).\nThe shareholders arerequested to register themselves at CDC's\neServices Portal link, https://csp.cdcaccess.com.pk to retrieve\ntheaforesaidinformation.\nInordertocomplywiththerequirementsofsection242of the\nCompaniesAct,2017andtheCompanies(Distributionof\nDividends）Regulations,2017，the Bank has withheld dividend\n(D-25)of thoseshareholderswhohavestillnotprovided their\ncompletebankdetail，includingIBANalongwithcopyofvalid\nCNIC.\nAccordingly, suchShareholders are advised toprovidea legible\nandvalidcopyofCNiCalongwithcompletebankdetailsincluding\n24digit IBANbyfilling“FormforDividend Mandate”available at\ntheBank'sWebsitewww.askaribank.comattheearliestto\nrespectiveCDcParticipant/StockBroker/InvestorAccount\nservices (incase ofshareholding inCDS)and toBank's Share\nRegistrar(in case of shareholding in physical form) at the following\naddress enabling theBanktoproceed with electronically credit/\npaymentofcashdividend(s):\nCDCShareRegistrarServicesLimited,ShareRegistrar\nDepartment, Mezzanine Floor, South Tower, LSE Plaza,19th\nKhayaban-e-Aiwan-e-lqbalLahoreTel:042-36362061-66\nURL:info@cdcsrsl.com,Email:Info@cdcsrsl.com.\nThe shareholdershavingphysical shareholdings areencouraged\ntoplace theirphysicalshares intoscripless formasdefinedin\nsection72(2)of theCompaniesAct,2017&SECP'sNotification.\nRawalpindi\nSyedAliSafdarNaqvi\nMarch28,2026\nCompanySecretary\n16.35CmX2",
+   "ocr_conf_mean": 0.981,
+   "ocr_conf_min": 0.9498,
+   "n_lines": 47
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLMITED\nK(D-25)己以\nl17\n202531342026\n 17.501.75(D-25)\n(1BA\n-U/)(CNIC)\n(CDC)5L20\n(CCDR)\n-(1BANs\n-Ug https://csp.cdcaccess.com.pk -U//\"心\n2017 ()12422017\n2)\nUUAUIBANCNICUGLE\nSECDC\n042-36362061-66:-19\ninfo@cdcsrsl.com:U51info@cdcsrsl.com:U\nLGS72(2)L2017eUCB\n-f\n202628\n16.35CmX2",
+   "ocr_conf_mean": 0.7907,
+   "ocr_conf_min": 0.5288,
+   "n_lines": 22
+  }
+ ]
+}

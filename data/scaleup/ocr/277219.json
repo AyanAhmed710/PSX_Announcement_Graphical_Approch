@@ -1,0 +1,26 @@
+{
+ "doc_id": "277219",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "SEC/34/PKGS                                                                                                       May 14, 2026 \n                                              \n \nThe General Manager \nPakistan Stock Exchange Limited \nStock Exchange Building \nStock Exchange Road \nKarachi \n \n \nSUB: CREDIT OF FINAL CASH DIVIDEND  \n \nDear Sir, \n \nWe are pleased to inform you that the final cash dividend @ Rs. 16.00 per share, i.e. 160% for \nthe year ended 31 December 2025, has been credited electronically into the designated bank \naccounts of the entitled shareholders of the Company on 13 May 2026. \n \nIn this regard, please find attached herewith the related notice published in daily newspapers \nnamely Business Recorder [English] and Nawa-i-Waqt [Urdu], on Thursday, 14 May 2026. \n \n \nYours sincerely, \n \nFor PACKAGES LIMITED \n \n \n \nIqra Sajjad \nCompany Secretary",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 2,
+   "embedded_text": "BUSINESS RECORDER   \n \n \n \n \n \n          \n        NAWA-I-WAQT  \n                            \n        KHI/LHR/ISB  \n \n \n \n \n \n \n \n           KHI/LHR/ISB  \n       PUBLISHED ON: 14 MAY 2026 \n \n \n \n \n                     \n          14 MAY 2026",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

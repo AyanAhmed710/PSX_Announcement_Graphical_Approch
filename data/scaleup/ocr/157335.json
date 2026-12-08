@@ -1,0 +1,16 @@
+{
+ "doc_id": "157335",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/380/2020\nNovember 13,2020\nThe General Manager\nPakistan Stock Exchange Limited\nStock Exchange Building\nStockExchangeRoad\nKarachi\nDear Sir\nSubject:\nChange of Director-Askari Bank Limited\nWe have to inform you that Mr.Imran Moid has ceased to be the Director of Askari Bank\nLimited (AKBL) w.e.f. November 11, 2020. The name of new incumbent will be intimated\nshortly.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours truly\nSyed Ali Safdar Naqvi\nCompany Secretary\nCopy to:\nSecurities&ExchangeCommissionofPakistan\nCompanySecretaryOffice:\n4thFloor,Plot#18,NPTBuilding,F-8Markaz,Islamabad-Pakistan.\nPABX:+92512857424-39FaX:+92512857448SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9812,
+   "ocr_conf_min": 0.9503,
+   "n_lines": 24
+  }
+ ]
+}

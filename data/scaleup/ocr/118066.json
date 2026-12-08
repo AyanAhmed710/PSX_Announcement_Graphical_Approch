@@ -1,0 +1,17 @@
+{
+ "doc_id": "118066",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "ENGRO  \nSHARES DECLARATION FORM \nFields marked with (*) are required Fields. \nName of listed Company \nwhose shares were \ntransacted: * \n \nEmployee’s Name: * \nEmployee CNIC: * \nName of Company in which \nemployee works: * \n \nTransaction By \n Himself \n Relative \nCNIC Share Holder: * \nTransaction Type: * \nSold  \nBought \nNumber of Shares \nSold/Bought: * \n \nPrice at which Shares \nSold/Bought: * \n \nDate of Transaction: * \nShares held on: * \nCDC  \nPaper Share Certificates  \nWhether the transactions \nwere done on: * \nStock Exchange  \nPrivately \nSubmitted By: \nDate: * \n  \n  \n \nEngro Fertilizers \nMUHAMMAD ASIF SULTAN TAJIK \n42301-5610553-9 \nEngro Fertilizers \n-- \n27500 \n76.99 \n(MM/DD/YYYY) \n9/17/2018 \n2018-09-17 \natajik \n9/18/2018 \n \natajik has updated form on 2018-09-\n18T11:11:47. User set Transaction Type= Bought , No. of Shares = 27500 , Shares Price =76.99 , Transaction Date =2018-09-17",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

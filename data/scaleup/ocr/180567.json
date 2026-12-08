@@ -1,0 +1,32 @@
+{
+ "doc_id": "180567",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "INTERLOOPLIMITED\ninterlop\nRef:ILP/PSX/06/2022\nDate:27/01/2022\nThe General Manager\nPakistan Stock Exchange Limited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nPUCARS/TCS\nSubject:Publication of Interim CashDividend for theYearEnding June30,2022inNewspapers\nDear Sir,\nEnclosedpleasefindacopyoftheNoticeofInterimCashDividend,whichwillbepublishedin the\nnewspapers nationwide of daily Business Recorder (English) and daily Nawa-i-waqt (Urdu) on January 28,\n2022.\nYours Sincerely,\nFaisalabad\n(Rana Ali Raza)\nCompanySecretary\nCopy to:\nTheDirector/HOD\nSurveillance,SupervisionandEnforcementDepartment\nSecurities&ExchangeCommissionofPakistan\nNICBuilding,63JinnahAvenue,BlueArea,\nIslamabad\nOffice:\nFactory:\nAl-SadiqPlazaP-157,RailwayRoad.\n1-KmKhurrianwala-JaranwalaRoad,\nFaisalabad-Pakistan\nKhurrianwala,Faisalabad-Pakistan\nT:+92-41-2619724\nT:+92-41-4360400\nwww.interloop-pk.com\nF:+92-41-2639400\nF:+92-41-2428704,2428698,2428697",
+   "ocr_conf_mean": 0.9847,
+   "ocr_conf_min": 0.951,
+   "n_lines": 36
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Announcement of\nINTERLC?\nInterim Cash Dividend\nWe are pleased to announce that the Half\nYear Interim Cash Dividend of Rs. 2.0\nper\nshare,i.e. 20 % has been declared by the\nBoard of Directors\nof lnterloop\nLimited (\"the Company\") at its meeting\nheld on January 26, 2022.\nThe Share Transfer Books of the Company\nwill be closed from February 08, 2022 to\nFebruary 10, 2022\n(both days inclusive).\nThe above entitlement will be paid to those\nShareholders whose names appear in the\nRegister of Members of the Company as on\nFebruary 07, 2022.\nDate of credit of dividend in bank account\nwill be intimated to the Shareholders in\ndue course.\nRana Ali Raza\nJanuary 28, 2022\nFaisalabad\nFaisalabad\nCompany Secretary",
+   "ocr_conf_mean": 0.983,
+   "ocr_conf_min": 0.9004,
+   "n_lines": 27
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "CMeISuemaie gilieS)g.eLi\nINTERLC?\n202022261\na2.0\n10202282V50\n(2022\nU20227\nLL\n202228\nFaisalabad\nUe",
+   "ocr_conf_mean": 0.7754,
+   "ocr_conf_min": 0.5152,
+   "n_lines": 11
+  }
+ ]
+}

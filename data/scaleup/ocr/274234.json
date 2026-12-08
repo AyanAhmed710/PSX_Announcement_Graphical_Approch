@@ -1,0 +1,16 @@
+{
+ "doc_id": "274234",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "HABIBMETRO\nHO/CS/18817/2026\nApril16,2026\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nMEETINGOFTHEBOARDOFDIRECTORS\nThis is to informyou that the meetingof theBoard of Directorsof theBankwill beheld atKarachi onThursday,\nApril23,2026at03:00p.m.toconsidertheQuarterlyAccountsfortheperiodendedMarch31,2026.\nFurther,intermsoftheListingRegulationsofthePakistanStockExchangeLimited,fromApril 16,2026toApril\n23,2026(bothdays inclusive),shall betheclosedperiod.\nYoumaypleaseinformtheTRECertificateHoldersof theExchangeaccordingly.\nYoursSincerely\nMehvishMuneera\nHeadofLegal&CompanySecretary\nHabibMetropolitanBankLtd.\n(SubsidiaryofHabibBankAGZurich)\nHabibMetro Head Office,\n1.1. ChundrigarRoad\nKarachi-Pakistan\nUAN:+9221111141414,\nFax:+922132630404-05\nWebsite:www.habibmetro.com\nISTAYAHEAD",
+   "ocr_conf_mean": 0.9787,
+   "ocr_conf_min": 0.9251,
+   "n_lines": 27
+  }
+ ]
+}

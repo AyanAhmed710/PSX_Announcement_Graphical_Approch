@@ -1,0 +1,32 @@
+{
+ "doc_id": "275673",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Allied Bank\nA-0293703\nCORPORATEAFFAIRSGROUP\nHO/CAG/RAU/2026/22\nApril 29, 2026\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nSubject:NoticesregardingPlacementofFinancialStatementsofAlliedBankLimited on\nBank'sWebsitefortheperiodendedMarch31,2026-PriortoPublication\nDear Sir,\nIncompliancewithRegulationNo.5.6.9（b)ofPSxRuleBook,pleasefindenclosedherewith\ntextoftheNotices(English&Urdu)regardingplacementofFinancial StatementsofAlliedBank\nLimitedonBank'swebsitefor theperiodendedMarch31,2026tobepublishedinDaily\nBusinessRecorderandNawa-i-Waqt(combined editions;Karachi,LahoreandIslamabad)on\nThursday,April30,2026.\nYours Sincerety,\nAdeelJavaid\nCompanySecretary&\nChiefCorporateAffairsGroup\nEncl:Asabove\nAlliedBankLimited,HeadOfficeandRegisteredOffice34TipuBlock,MainBoulevard,NewGardenTown,Lahore.Tel:+924235880043Website:www.abl.com",
+   "ocr_conf_mean": 0.9726,
+   "ocr_conf_min": 0.8406,
+   "n_lines": 24
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "TobepublishedinDailyBusinessRecorder（combinededitions;Karachi,Lahore&Islamabad）onThursday,April30,2026\nAlliedBank\nwww.abl.com\nPlacement of March, 2026 Financial\nStatements on Bank's Website\nThe financial statements of Allied Bank Limited for the 1st quarter ended\nMarch 31, 2026 have been placed on its website at the following link:\nhttps://www.abl.com/investor-relations/financials/financial-reports/\nShareholders are requested to visit the above-mentioned link for reviewing/\ndownloading the financial statements. If any shareholder wishes to have a\nprinted copy of the financial statements, he/she may send the request at the\nfollowing address:\nThe Company Secretary, Allied Bank Limited, Head Office,\n3-Tipu Block, New Garden Town, Lahore.\nA printed copy of the financial statements will be provided free of cost within 7\ndays of receipt of the request. In addition to Bank's website link, QR code for\naccessing the financial statements of the Bank is given below:\nAdeel Javaid\nCompany Secretary\nDated: April 30, 2026",
+   "ocr_conf_mean": 0.9892,
+   "ocr_conf_min": 0.9547,
+   "n_lines": 20
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "(）202630\nA\nAllied Bank\nwww.abl.com\n520264V\n216U\n202631~\nhttps:/www.abl.com/ur/investor-relations/financials/financial-reports/\ngg5\n3\nOREKLV\n2026 30 :",
+   "ocr_conf_mean": 0.7655,
+   "ocr_conf_min": 0.5156,
+   "n_lines": 12
+  }
+ ]
+}

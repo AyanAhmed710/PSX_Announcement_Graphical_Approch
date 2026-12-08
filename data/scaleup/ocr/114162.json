@@ -1,0 +1,16 @@
+{
+ "doc_id": "114162",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "AWT\nINVESTMENTS\nRef:AWTIL-AMC/C0SEC/114/2018\nForm-20\nApril30,2018\nThe GeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding,\nStockExchange Road,\nKarachi.\nSUBIECT:CHANGEOFDIRECTOR\nDearSir,\nWe have toinformyou thatMr.Ahmed Ateeq,DirectorAWTIL,hasceased to be the\nDirectoroftheCompanywitheffectfromApril24th,2018.\nYoumaypleaseinform theTRECertificate Holdersof theExchange accordingly.\nYours Sincerely,\nNaveedul Islam\nCompanySecretary\nCc.TheDirector(Enforcement)\nSecuritiesandExchangeCommissionofPakistan\nNICBuilding,Jinnah Avenue,BlueArea,\nIslamabad,Pakistan\nAWTINVESTMENTSLIMITED\nRawalpindi:2ndFloor,AWTlaza,MallRoad.\n：+92-51-9272379\nKarachi\n:3rdFloor,HorizonVista,Block4,Clifton5.:+92-21-38658883\nLahore\n:2ndFloor,AGlAwamiComplex,GardenTown:+92-42-35860871-5",
+   "ocr_conf_mean": 0.9705,
+   "ocr_conf_min": 0.7962,
+   "n_lines": 29
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "doc_id": "253371",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/CA/25\n2ndMay2025\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchange Road\nKarachi\nDear Sir,\nNewspaperclippingsregardingwithholdingofcashdividenddue tonon-availabilityof\nComputerizedNational IdentityCard(CNIC)and/orInternational BankAccountNumber\n(IBAN)\nWe enclose newspaper clippings in respect of subjectmatter,published today i.e.2ndMay 2025,in\ndaily“Business Recorder”and“Express\",in their Karachi,Lahore and Islamabad editions.\nThisisforyourinformation.\nYours truly,\nWasimAkhtar\nHead,CorporateAffairs\nEncl.:as above\nBankAlfalahLimited,Legal andCorporateAffairsGroup\nB.A.Building,l.1.ChundrigarRoad,Karachi-74000,Pakistan.\nT:+92(21)32414030-10 UAN:+92(21)111777786F:+92（21)32413945P.0.Box6773bankalfalah.com",
+   "ocr_conf_mean": 0.9716,
+   "ocr_conf_min": 0.9299,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "APEX PRINTRY\nBUSINESS\nRECORDER\nContact\nTel3225186732255745433250071-8\nFouned by M.A.Zuberi\nKaraclFrday 2 Ma 2025.\n4Zlgead1416\nwww.brecarder.com|urdu.brecorder.cum\nBank Alfalah Limited\nWithholding ofPaymentof Cash Dividend due to Non-\nAvailability of Computerised National Identity Card (CNiC)\nand/or International Bank Account Number (IBAN)\nTheBoardofDirectorsofBankAlfalahLimited（\"theBank\"),inits\nmeetingheldon 17thApril,2025,hasrecommendedpaymentof\nInterimCashDividendattherateofRs.2.5/-pershare(i.e.25%o)\nfor the1stquarterended3istMarch2025.Asperrequirementof\ntheCompaniesAct,2017,theCashDividendwillbedirectlycredited\nintothebankaccountsoftheentitledshareholderswhosenames\nwillappearin theRegisterofMembersatthecloseofbusinesson\n29thApril2025.\nItmayplease be noted that,as perprovisionsof the Companies\n(Distribution ofDividends)Regulations,2017(\"the Regulations\"),\npaymentof cash dividend shall be withheld by the Bank for\nthose shareholderswhose National Identity Card Numbers(CNiC)\nand/orvalid and completebankaccountdetails(including24-\ndigitIBAN)are notavailablewith theBank.\nWehavealreadysentletterstothoseshareholderswhohavenot\nyetsubmitted therequired information;suchshareholdersare,\nonceagain,remindedtosubmit/send thesameasearlyaspossible.\nThepaymentofwithhelddividendamountwillbereleased/made\nelectronicallywithin15daysafterreceivingtherequisiteinformation.\nTheshareholdersarerequestedtosubmittheinformation,along\nwithalegiblecopyoftheirvalidCNiC:\nTo CDCParticipant(Broker)/lnvestor AccountServices(if\nsharesareheld inCDCinelectronicform);OR\nTo the Bank'sShare Registrar,F.D.RegistrarServices（Pvt.)Ltd,\nOffice#1705,17thFloor,Saima TradeTower-A,1.1.Chundrigar\nRoad,Karachi-740o0(ifsharesareheld inphysical form).\nKarachi:\nMianEjazAhmad\nMay2,2025\nCompanySecretary\nBankAlfalah\nTheWayForward",
+   "ocr_conf_mean": 0.9537,
+   "ocr_conf_min": 0.6653,
+   "n_lines": 45
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": ".express.com.pk\nSC(MC)989\nDAILYEXPRESS\nFRIDAY,MAY2,2025\n401220252144642\n0（\n201\nUeLS\n20252\nBankAlfalah\nThoWay Forward",
+   "ocr_conf_mean": 0.8414,
+   "ocr_conf_min": 0.5391,
+   "n_lines": 11
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "doc_id": "228100",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCBBankLimited\nCompanySecretaryOffice\n6thFlor,MCBHouse\nMCB\n15MainGulberg,JailRoad\nLahore,Pakistan\nT:+924236041998-9\nE:corporate.affairs@mcb.com.pk\nPSX-100(5F)2024/18\nMarch28,2024\nGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDearSir,\nSub:\nPlacementofAnnualAuditedFinancialStatements-2023ontheWebsiteoftheBank\nTextofadvertisementpriortopublication\nIn compliance with Rule No.5.6.9 (b)of PSXRuleBook,pleasefind enclosed herewith the text of\nadvertisement that MCBBank Limited intends topublishinrespect of \"Placement of Annual Audited\nFinancialStatements-2023on theWebsiteof theBank\"intheDaily“BusinessRecorder\"and the\nDaily\"Jang”on March 29, 2024.\nYours sincerely,\nMuhammadImran\nSVP/DepartmentHead\nCorporateAffairsDivision\nEncl:\nAsabove\nRegisteredOffice:MCBHouse,15MainGulberg,JailRoad,Lahore，Pakistan\nU:+9242111000622T:+924236041998-9E:info@mcb.com.pkwww.mcb.com.pk",
+   "ocr_conf_mean": 0.9808,
+   "ocr_conf_min": 0.9258,
+   "n_lines": 31
+  },
+  {
+   "page": 2,
+   "embedded_text": "Lahore \nMarch 29, 2024\nFarid Ahmad\nCompany Secretary\nMCB Bank Limited\nPlacement of Annual Audited Financial \nStatements-2023 on the Website of the Bank\nAnnual Audited Financial Statements of MCB Bank Limited (the “Bank”) for \nthe year ended December 31, 2023, have been placed on Bank’s website \nand \nare \naccessible \nfrom \nthe \nlink \ni.e. \nhttps://www.mcb.com.pk/assets/documents/Annual-Report-2023.pdf \nShareholders are requested to kindly visit Bank’s website for reviewing the \nsaid Financial Statements. Moreover, Annual Financial Statements of the \nBank have also been published in the Daily Business Recorder on \nMarch 28, 2024. \nThese Annual Audited Financial Statements have already been sent to the \nshareholders in electronic mode i.e. DVD along with the Notice of 76th Annual \nGeneral Meeting of the Bank on March 06, 2024; however, if any shareholder \nwishes to have a printed copy of the said Annual Audited Financial \nStatements, he/she can obtain it through a written request to the undersigned \nat Registered Office, i.e., MCB Building, 6th Floor, 15-Main Gulberg, Jail \nRoad, Lahore. The requested printed copy will be sent to his/her registered \naddress free of cost within one week of the receipt of request.",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "MCB Bank Limited\nhttps://www.mcb.com.pk/assets/documents/Annual-Report-2023.pdf",
+   "ocr_text": "2023-\n202331\nhttps://www.mcb.com.pk/assets/documents/Annual-Report-2023.pdf\n202428\n-C\nDVDA20240676\n5\nMCB\nBankforLife\n202429",
+   "ocr_conf_mean": 0.868,
+   "ocr_conf_min": 0.5873,
+   "n_lines": 10
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "doc_id": "176816",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Business Recorder,Lahore\nFriday,November5,2021\nCredit of Final\nIbrahim\nFibres\nCash Dividend\nLimited\nWe are pleased to inform our shareholders that the final cash dividend at the rate\nof Rs.2/- per share (i.e.20%) has been credited on November 04, 2021 through\nelectronic mode directly into the designated bank account of the shareholders who\nhave submitted their CNIC and intemational Bank Account Numbers (IBAN).\nIn order to comply with the requirements of section 242 of the Companies Act, 2017\nand subsequent notification through SRO 1145(1) 2017 of Securities and Exchange\nCommission of Pakistan, the Company has withheld dividend of those shareholders\nwho have still not provided their completebank details, including IBAN.\nAccordingly, shareholders are advised to contact the company's shares\nregistrar/CDC/broker along with legible and valid copy of their CNIC and\nprovide complete bank details including 24 digits IBAN by filling the form\nposled at the company's website.\nThe Central Depository Company (CDC) has developed a Centralized Cash\nDividend Register (CCDR), as eservices web portal which would incorporate\ndetails pertaining to cash dividends paid/unpaid or withheld by listed companies.\nThis is to facilitate the shareholders in retrieving details of cash dividends from\ncentralizedregister.TheShareholdersmayaccesstheCCDRvia\nhttp://eservices.cdcaccess.com.pk. In addition, the Dividend/Zakat and Tax\nDeduction Report can also be obtained directly from your Participant (Stock\nbroker) which has been provided to them on their CDS terminals. Moreover, you\nwill also receive a copy of this report on your Provided/Registered email addresses.\nKarachi\nMuhammad Labeeb Subhani\nNovember 05,2021\nCompany Secretary\nwww.igcpk.com",
+   "ocr_conf_mean": 0.9697,
+   "ocr_conf_min": 0.9302,
+   "n_lines": 33
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "20215（3）\nIbrahim\nFibres\nLimited\n202104（20%）\n（BANCNIC\n1145）20142017\nUAIBAN\nBA\n56\nCCDRCDC\nCDR\nuhttp://eservices.cdcaccess.com.pk\nSE\n202105\nwww.igcpk.com",
+   "ocr_conf_mean": 0.7878,
+   "ocr_conf_min": 0.5056,
+   "n_lines": 16
+  }
+ ]
+}

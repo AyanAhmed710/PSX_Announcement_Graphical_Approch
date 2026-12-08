@@ -1,0 +1,33 @@
+{
+ "doc_id": "249399",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICAL\nLOTTEChemicalPakistanLtd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\n10March2025\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nNoticeforUnclaimedDividendUnderSection244oftheCompaniesAct,2017\nPrior toPublication.\nPleasefindenclosed acopyof thenoticeforUnclaimedDividendundersection244\noftheCompaniesAct,2017.Thenoticeisscheduledtobepublishedinthe\nnewspaperson11March2025.\nYours sincerely,\nloM3\nFaisal Abid\nCompanySecretary\nThe Chairman,\nCC:\nSecurities&ExchangeCommissionofPakistan",
+   "ocr_conf_mean": 0.9672,
+   "ocr_conf_min": 0.6388,
+   "n_lines": 24
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "10x2\nLOTTE CHEMICALJ\nPAKISTAN LTD\nFINAL NOTICE\nTo File Claim in Respect\nof Unclaimed Dividend Under Section 244\nof the Companies Act, 2017.\nNotice ishereby given that thedividend declared by the Lotte\nChemical Pakistan Limited (\"the Company\") details whereof are\nappearing\nnthe\nCompany's;\nwebsite\non\nwww.lottechem.pk/unclaimed-dividend-shares/haveremained\nunclaimed or unpaid for a period of three years from the date\nthese have become due and payable.\nThat a Notice wassent dated 10 December 2024 in respect of\ndividend (D-9) by registered post on the last known addresses\nof the shareholders to submit their claims within three months\nto the Company's Share Registrar, M/s. FAMCO Share\nRegistration Services (Pvt.) Ltd, 8-F, near Hotel Faran, Nursery,\nBlock-6, P.E.C.H.S, Shahrah-e-Faisal, Karachi, but only few\nshareholdershave lodged their claims.\nThat the Company hereby invites claims from the Shareholders\nto be lodged within 90 days, and in case no claim is received\nwithin the given period from this Notice, the Company shall\nproceed to deposit the unclaimed/unpaid amount with theFederal\nGovernment pursuant to the provisions of sub-section(2) of\nsection 244 of the Companies Act, 2017.\nKarachi\nFaisal Abid\nCompany Secretary\n11March2025\nBOND",
+   "ocr_conf_mean": 0.9767,
+   "ocr_conf_min": 0.8339,
+   "n_lines": 35
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "10x2\nLOTTE CHEMICAL PAKISTAN LTD\nbL244L2017\nLotte\n小\nU3y  www.lottechem.pk/unclaimed-dividend-shares/ \nD9202410\nFAMCO\n68\nU\n(2)242017\n2025飞11\nBOND",
+   "ocr_conf_mean": 0.8287,
+   "ocr_conf_min": 0.5608,
+   "n_lines": 13,
+   "used_cls": true
+  }
+ ]
+}

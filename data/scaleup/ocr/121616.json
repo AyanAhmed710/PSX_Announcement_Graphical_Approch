@@ -1,0 +1,16 @@
+{
+ "doc_id": "121616",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "EE\nMeezan Bank\nThePremicrIslamicBank\nOctober30,2018\nCS/PSX-14/124/2018\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi.\nDispatch/Credit ofBonus Share Certificates\nDear Sir,\nWe arepleased toinformyou that the share certificatesinrespect of BonusShares announced onAugust\n29,2018havebeendispatched tophysical shareholders through TCScourier service andcredited to\nrespectiveaccountsof thoseshareholderswhoaremaintainingtheir accountsinCentralDepository\nSystem(CDS)ofCentral Depository Company ofPakistanLimited(CDC)on October15,2018.\nYours Sincerely,\nMuhammadSohail Khan\nCompanySecretary\nEncl:As above.\nMeezanBankLtd.\nMeezanHouse.C-25,EstateAvenue,SITE,Karachi-Pakistan.\nTel:(92-21)38103500Fax:(92-21)36406049www.meezanbank.com",
+   "ocr_conf_mean": 0.9771,
+   "ocr_conf_min": 0.9574,
+   "n_lines": 23
+  }
+ ]
+}

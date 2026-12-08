@@ -1,0 +1,16 @@
+{
+ "doc_id": "201139",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "fauji foods\nFFL/HO/CS/\nJanuary 27, 2023\nThe GeneralManager\nPakistan StockExchange Limited\nStock ExchangeBuilding\nStock Exchange Road\nKarachi\nSubject:Appointment of Director\nDear Sir,\nWe have to inform you that Mr. Waqar Ahmed Malik has been appointed as Director of\nthe Fauji Foods Limited with effect from January 26, 2023 in place of Mr. Imran Husain\nwho has resigned from his directorship with effect from January 25, 2023.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours Sincerely,\nBrig HamidMahmood Dar (Retd)\nCompany'Secretary\n+92-42-37136315\nwww.faujifoods.com\nHeadOffce:42CCA,ExParkView,DHAPhase-VIl,Lahre\n+92-42-37136316\n+92-42-37136317",
+   "ocr_conf_mean": 0.9767,
+   "ocr_conf_min": 0.8017,
+   "n_lines": 22
+  }
+ ]
+}

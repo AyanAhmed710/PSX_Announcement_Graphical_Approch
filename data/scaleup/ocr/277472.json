@@ -1,0 +1,32 @@
+{
+ "doc_id": "277472",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/141/2026\nMay 19,2026\nTheGeneral Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchange Road\nKarachi\nDear Sir\nSubject:\nCreditofFirst InterimCashDividend(D-26)\nWe are pleased to inform you that First Interim Cash Dividend (D-26) at Rs.2.0 per share, i.e.,\n20%for theyear endingDecember 31,2026,as declared and approvedforpayment by theBoard\nof Directors of Askari Bank Limited(theBank\")in its meetingheld onApril 27,2026,hasbeen\ncreditedelectronicallyonMay19,2026tothoseentitledshareholdersof theBankwhohave\nsubmitted theirvalidInternational BankAccountNumber(IBAN)and ComputerizedNational\nIdentityCard (CNIC).\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours truly\nSyedAliSafdar\nNaqvi\nCompanySecretary\nCopy to:\nTheQirector\nSurveillanceSupervisionandEnforcementDepartment\nSecurities&ExchangeCommissionofPakistan\nNIC Building,JinnahAvenue,BlueArea\nIslamabad\nAskari BankLimited,CompanySecretaryOffice,\nPlot#18,4thFloor,NPTBuilding,F-8Markaz,Islamabad-Pakistan,\nPABX:+92512857424-39,FaX:+92512857448,SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9766,
+   "ocr_conf_min": 0.937,
+   "n_lines": 32
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nNotice of Credit of Cash Dividend (D-26)\nWearepleasedtoinformourshareholdersthatFirstInterim\nCash Dividend (D-26) @ Rs.2.0 per share i.e. 20 % for the\nyearendingDecember31,2026asdeclaredbytheBoardof\nDirectorsof Askari Bank Limited in its meeting held on April\n27, 2026 has been credited through electronic mode directly\nintodesignatedbankaccountsoftheshareholderswhohave\nsubmitted theirvalidInternationalBankAccountNumber\n(IBAN) and Computerized National Identity Card (CNIC).\nThe shareholders may access Centralized Cash Dividend\nRegister (CCDR)oneServices Web Portal of Central\nDepository Company of Pakistan (CDC) to obtain status of\ntheir cash dividend such as either paid or unpaid,withheld by\nthe Bank, total amount of cash dividend, tax deductions and\nnet cash credited into their designated bank accounts (IBANs)\nThe shareholders are requested to register themselves at\nCDC's eServices Portal link, https://csp.cdcaccess.com.pk to\nretrieve the aforesaid information.\nIn order tocomplywith therequirementsofsection242of the\nCompanies Act, 2017 and the Companies (Distribution of\nDividends)Regulations,2017,the Bank haswithheld dividend\n(D-26) of those shareholders who have stillnot provided their\ncomplete bank details,including IBAN along with copy of\nvalid CNIC.\nAccordingly, such Shareholders are advised to provide a\nlegibleandvalidcopyofCNiCalongwithcompletebank\ndetails including 24 digit IBAN by filling “Form for Dividend\nMandate\"\navailable\nat\nthe\nBank's\nWebsite\nwww.askaribank.com at  the earliest to respective CDC\nParticipant/ Stock Broker/ Investor Account services (in case\nof shareholding in CDS) and to Bank's Share Registrar (in case\nof shareholding in physical form) at the following address\nenabling the Bank to proceed with electronically credit/\npayment of cash dividend(s).\nCDC Share Registrar Services Limited, Share Registrar\nDepartment, Mezzanine Floor, South Tower, LSE Plaza, 19th\nKhayaban-e-Aiwan-e-lqbalLahoreTel:042-36362061-66\nURL:info@cdcsrsl.com, Email: Info@cdcsrsl.com.\nThe  shareholders having physical  shareholdings  are\nencouragedtoplacetheirphysicalsharesintoscriplessform\nas defined in section 72 (2) of the Companies Act, 2017 &\nSECP's Notification.\nRawalpindi\nSyed Ali Safdar Naqvi\nCompany Secretary\nMay 20, 2026\nPressAdEng17x2Col",
+   "ocr_conf_mean": 0.9722,
+   "ocr_conf_min": 0.9237,
+   "n_lines": 53
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nK(-2）\n2026531202627\n202.0D-2\n（B\n(CNIC)\n1\nE(CCDR)(CDC)\n（BANS\n-U//https://csp.cdcaccess.com.pk@t/1\n2017（）2422017\nUIBANCNIC\nSEDC\n042-36362061-66:--19\ninfo@cdcsrsl.com:1info@cdcsrsl.com\n72(2)2017\n202620\nPressAdUrdu17x2Col",
+   "ocr_conf_mean": 0.7692,
+   "ocr_conf_min": 0.5508,
+   "n_lines": 18
+  }
+ ]
+}

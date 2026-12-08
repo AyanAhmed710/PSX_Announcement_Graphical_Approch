@@ -1,0 +1,32 @@
+{
+ "doc_id": "177186",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICAL\nLOTTEChemical Pakistan Ltd.\nAl-TijarahCnre,4thFloor,2/A,MainSharah--Fasl\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n11November2021\nTheGeneral Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi.\nPriorIntimationofNoticeforCreditofInterimCashDividend\nDear Sir,\nIn accordance with the clause 5.6.9 (b) of the Rule Book of the Exchange, please find\nenclosed herewithcopyofnoticeinrespectof“Creditof Interim CashDividend\",tobe\npublished in newspapers.\nYou maypleaseinform theTRECertificateHoldersof theExchangeaccordingly.\nYours sincerely,\nICuse\nFaisal Abid\nCompany Secretary\nEncls:as above",
+   "ocr_conf_mean": 0.9513,
+   "ocr_conf_min": 0.7205,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICALPAKISTAN LTD\nCREDITOFINTERIM\nCASH DIVIDEND (D-9)\nTheshareholdersof LotteChemical Pakistan\nLimited (the “Company\") are hereby informed\nthatinterimcashdividendfortheyearending\n31December2021@Rs1.50/-pershare\ni.e.15%hasbeencreditedthroughelectronic\nmodedirectlyintothedesignatedbank\naccountoftheshareholderswhohave\nsubmittedtheirvalidComputerizedNational\nIdentityCard(CNiC)andInternational Bank\nAccount Number (IBAN).\nIncompliancewiththerequirementsof\nCompanies Act,2017 and Companies\n(DistributionofDividend)Regulations,2017,\ntheCompanyhaswithhelddividendofthose\nshareholderswhohavestill notprovidedtheir\nvalidCNlCsandcompletebankdetails,\nincludingIBAN.\nAccordingly,shareholdersarerequestedto\nfillin“ElectronicCreditBankMandateForm”\navailableonCompany'swebsite\nwww.lottechem.pk/standard-request-forms/\nandsenditdulysignedalongwithacopyof\nvalidCNIC/NTNtotheirrespectiveCDC\nparticipant / CDC Investor account services\nortotheCompany'sShareRegistrarM/s.\nFAMCOAssociates(Pvt)Limited,8-F,Next\ntoHotel Faran,NurseryBlock-6,PECHS,\nShahrah-e-Faisal,Karachi.\n12November2021\nFaisalAbid\nKarachi\nCompanySecretary\nBOND",
+   "ocr_conf_mean": 0.9795,
+   "ocr_conf_min": 0.9286,
+   "n_lines": 36
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "LOTTECHEMICALJPAKISTANLTD\n5D-9)x\nNn)Lotte\n202131\n1.501\n15\n2017\n2017\nwww.lottechem.pk/standard-request-forms/\n6\n2021.12\nHle Jei\nSE\nBOND",
+   "ocr_conf_mean": 0.7944,
+   "ocr_conf_min": 0.6078,
+   "n_lines": 14
+  }
+ ]
+}

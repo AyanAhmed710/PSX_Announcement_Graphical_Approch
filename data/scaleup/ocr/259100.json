@@ -1,0 +1,16 @@
+{
+ "doc_id": "259100",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/238/2025\nSeptember 10, 2025\nThe General Manager\nPakistanStockExchange Limited\nStock Exchange Building\nStockExchangeRoad\nKarachi\nDear Sir\nSubject:\nCredit ofFirst Interim CashDividend(D-23)\nWe are pleased to inform you that First Interim Cash Dividend (D-23) at Rs.2.0 per share,i.e.,\n20%for theyear endingDecember 31,2025,asrecommended bythe Board of Directors of\nAskari Bank Limited (*the Bank\")in their meeting held on August 21,2025,has been credited\nelectronically on September 10,2025tothose entitled shareholders of theBankwhohave\nsubmitted theirvalid International BankAccountNumber(IBAN)and Computerized National\nIdentityCard(CNIC).\nYoumay please inform theTRE Certificate Holders of the Exchange accordingly.\nYourstruly\nSyed AliSafdarNagN\nompanySecretary\nCopy to:\nTh&Director\nSurveiHanceSlapervisionandEnforcementDepartment\nSecurities&ExchangeCommissionofPakistan\nNICBuilding,JinnahAvenue,BlueArea\nIslamabad\nAskariBankLimited,CompanySecretaryOffice，\nPlot#18,4thFloor,NPTBuilding,F-8Markaz,Islamabad-Pakistan,\nPABX:+92512857424-39,FaX:+92512857448,SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9684,
+   "ocr_conf_min": 0.9304,
+   "n_lines": 31
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "139579",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCBBankLimited\nCompanySecretaryOffice\n6thFloor,MCBHouse,\nMCB\n15-MainGulberg,JailRoad,\nLahore(Pakistan)\nBankforLife\nT:+92-42-36041998-9\nE:cat@mcb.com.pk\nSE-100(5F)2019/57\nNovember21,2019\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchange Road\nKarachi\nDearSir,\nSubject:\nCreditofThirdInterimCashDividend(D-69)\nMCBBankLimited\nWearepleased toinformyouthattheThirdInterimCashDividend(D-69)@PKR4.00per\nshare,i.e.40%fortheyearendingDecember31,2019hasbeencreditedelectronicallyinto\nthedesignatedbankaccountsoftheshareholdersoftheBankonNovember21,2019.\nYourstruly\nFidaAli Mirza\nCompanySecretary\nRegisteredOffice:MCBHouse,15MainGulberg,JailRoad,Lahore,Pakistan\nU:+9242111000622T:+924235987878E:info@mcb.com.pk\nwww.mcb.com.pk",
+   "ocr_conf_mean": 0.9803,
+   "ocr_conf_min": 0.8993,
+   "n_lines": 29
+  }
+ ]
+}

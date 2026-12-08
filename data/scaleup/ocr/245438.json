@@ -1,0 +1,16 @@
+{
+ "doc_id": "245438",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "engro holdings\nJanuary6,2025\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi-74000\nDearSir,\nAPPOINTMENTOFCHIEFEXECUTIVEOFFICER\nTheBoardofDirectorsofEngroHoldingsLimited（the\"Company\"),initsmeetingheldonJanuary3,2025,\napprovedtheappointmentofMr.AbdulSamadDawoodastheChiefExecutiveOfficeroftheCompanyin\nplaceofMr.MohammadShamoonChaudry,witheffectfromJanuary3,2025.\nTheBoardrecordsitssincereappreciationfortheinvaluablecontributionsmadebyMr.Mohammad\nShamoonChaudryduringhistenureasChiefExecutiveOfficer.\nYoumaypleaseinformtheTRECertificateHoldersoftheExchangeaccordingly.\nSincerely,\nmotl\nImranChagani\nCompanySecretary\nEngroHoldingsLimited (formerlyDawoodHerculesCorporationLimited)\n9thFloor,DawoodCenter,M.T.KhanRoad,Karachi-75530\nTel:+92-21-35686001-11\nengro.com",
+   "ocr_conf_mean": 0.9706,
+   "ocr_conf_min": 0.5934,
+   "n_lines": 23
+  }
+ ]
+}

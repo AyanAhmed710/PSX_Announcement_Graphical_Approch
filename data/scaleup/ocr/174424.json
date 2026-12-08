@@ -1,0 +1,32 @@
+{
+ "doc_id": "174424",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICAL\nLOTTE Chemical Pakistan Ltd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n15October2021\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nPRESSNOTICEFORINTERIMCASHDIVIDENDANDBOOKCLOSURE\nPlease find enclosed a copyof thenoticeforInterim CashDividendandBookClosure\nwhich isbeing issuedforpublication in thenewspaperson18October2021.\nYours sincerely,\nFaisalAbid\nCompanySecretary\nEncl (s): As above\nThe Chairman,\nCC:\nSecurities&ExchangeCommissionofPakistan",
+   "ocr_conf_mean": 0.9734,
+   "ocr_conf_min": 0.9047,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "12x2\nLOTTECHEMICALPAKISTANLTD\nINTERIMCASHDIVIDEND\nANDBOOKCLOSURE\nWearepleasedtoinformthattheBoardofDirectorsof\nourCompanyintheirmeetingheldon15October2021\nhasrecommendedandapprovedaninterimcashdividend\nfor theyearending31December2021@Rs1.50/-per\nshare i.e.15%.\nTheShareTransferBooksoftheCompanywillremain\nclosedfrom29October2021to02November2021（both\ndaysinclusive).Transferreceived attheCompany'sShare\nRegistraroffice,Ms FAMCOAssociates（Pvt)Limited，\n8-F,Next to Hotel Faran,Nursery Block-6,PECHS,\nShahrah-e-Faisal,Karachi at thecloseof businesson28\nOctober2021willbetreatedintimeforthepurposeof\npaymentofinterimdividendtothetransferees.\nShareholders arerequested tofill in“ElectronicCredit\nBankMandateForm”available onCompany'swebsite\nwww.lottechem.pk/standard-request-forms/andsend it\ndulysigned alongwithacopyofvalidCNIC/NTNtotheir\nrespectiveCDCparticipant/CDCInvestoraccount\nservices(incaseofshareholdinginBookEntryForm)or\nto theCompany'sShareRegistrarM/s.FAMCOAssociates\n(Pvt)Limited,(in case of shareholding inPhysical Form).\nIncaseofnon-receiptofvalidCNIC/NTNandcomplete\nandvaliddetailsofdesignatedbankaccount,including\n24digitsIBAN,ofentitledshareholder,theCompanywil\nbeconstrainedtowithholdpaymentofdividendunderthe\nCompanies(Distributionof Dividends)Regulations,2017.\nKarachi\nFaisal Abid\n18October2021\nCompanySecretary\nBOND",
+   "ocr_conf_mean": 0.9727,
+   "ocr_conf_min": 0.9005,
+   "n_lines": 35
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "LOTTECHEMICALPAKISTANLTD\n202131202115\n15.0\n202102202129\n8-Fa\nLa\n6\nwww.lottechem.pk/standard-request-forms/\nxJ1BANU24J\n2017.\n202118\nSiE\nBOND",
+   "ocr_conf_mean": 0.8084,
+   "ocr_conf_min": 0.6109,
+   "n_lines": 13
+  }
+ ]
+}

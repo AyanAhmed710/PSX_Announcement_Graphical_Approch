@@ -1,0 +1,33 @@
+{
+ "doc_id": "112630",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PAKISTANSTOCKEXCHANGELIMITED\nPSX/N-2333\nNOTICE\nApril 12,2018\nReproducedhereunderletterNo.NCCPL/OPS/APR-18/06datedApril10,2018receivedfrom\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED,regardingNoticeforDeclarationof\nUnpaidRightSecurityEligibleforClearingandSettlementThroughNCsS,forinformationofall\nconcerned.\n(Copyof thesameisalsoavailableonourWebsitewww.psx.com.pk)\nUKAS\nSGS\n005\nNational Clearing Company\nISO27001Certified\nNCCPL/OPS/Apr-18/06\nMr.Richard Morin\nApril10,2018\nChiefExecutiveOfficer\nPakistan Stock Exchange Limited (*PSX\")\nStock Exchange Building,\nStockExchangeRoad,\nKarachi.\nNOTICEFORDECLARATIONOFUNPAIDRIGHTSECURITY\nELIGIBLEFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nDear Sir,\nPlease find attached Notice on the above subject. We request you to circulate a copy of the Notice to\nall Members of thePakistanStockExchange at your earliest.\nWith kind regards,\nMuhammadAsif\nHeadof Operations\nEncls:As above\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8thFloor,Stock ExchangeBuilding,Stock Exchange Road,Karachi-74000,Pakistan.\nTel:(92-21)32460811-19Fax:(92-21) 32460827Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9821,
+   "ocr_conf_min": 0.9534,
+   "n_lines": 34
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "UKAS\nMANSCEMENT\nSGS\n005\nISO27001Certified\nNational Clearing Company\nNCCPL/OPS/Apr-18/05\nToAll ClearingMembers\nApril 10, 2018\nNOTICEFORDECLARATIONOFUNPAIDRIGHTSECURITY\nELIGIBLEFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nNotice is hereby given that National Clearing Company of Pakistan Limited declares Unpaid Right as\nspecified in the appended table (annexure attached), eligible for the clearing and settlement through National\nClearing & Settlement System (\"NCSS\"). Please ensure the provision of trade feed for the said security\neffective from the date specified in the appended table:\nDate of\nLast date of\ncommencementof\nLast date of\nSecurity Name\nTrading\nTrading at\nSettlement\nExchanges\n08-05-2018\n10-05-2018\nUNILEVERPAKISTANFOODSLIMITED\n16-04-2018\nMuhammad Asif\nHead ofOperations\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8thFloor,StockExchangeBuilding,StockExchangeRoad,Karachi-74000,Pakistan.\nTel:(92-21)32460811-19Fax:(92-21)32460827 Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9759,
+   "ocr_conf_min": 0.796,
+   "n_lines": 33
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "ELIGIBILITY\n16-Apr-18\nNCSS\nDATE\nSLB\nELIGIBLEFOR\nREGULAR\nsaI\nTFC\nFOODS&PERSONALCARE\nPRODUCTS\nSECTOR\nDeclarationofNcsSEligibleSecurities\nAnnexure toNoticeDated:10-04-2018\nUNILEVERPAKISTANFOODSLIMITED-LOR\nZ\nCOMPANYNAME\nPK0076903019\nISIN\nSYMBOL\nCODE\nUPFLR\nNCC\nS.NO.",
+   "ocr_conf_mean": 0.9732,
+   "ocr_conf_min": 0.6862,
+   "n_lines": 24,
+   "used_cls": true
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "doc_id": "231899",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/CA/\n20th May 2024\nTheGeneralManager\nPakistanStockExchangeLimited\nStock Exchange Building\nStock ExchangeRoad\nKarachi\nDear Sir,\nNewspaper Clippings-ElectionofDirectors\nWe enclosenewspaper clippings inrespect of Electionof Directors of theBankpublished inToday's\n(i.e.20th May 2024)“Business Recorder”and “Express”,in their Karachi, Lahore and Islamabad\neditions.\nThisisforyourinformation.\nYours truly,\n/MuhammadAkramSawleh\nCompanySecretary\nEncls.as above\nBank AlfalahLimited,Legal and Corporate Affairs Group\nB.A.Building,1.1.ChundrigarRoad,Karachi-74000,Pakistan.\nT:+92(21)3241 4030-10 UAN:+92(21)111777786F:+92(21)32413945P.0.Box 6773 bankalfalah.com\nBAF-Departmental",
+   "ocr_conf_mean": 0.973,
+   "ocr_conf_min": 0.8837,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "BUSINESS\nRECORDER\nFounded byM.A.Zuberi\nwww.brecorder.com|urdu.brecorder.com\nBankAlfalah Limited\nElection of Directors\nPursuant toSection159(4)of theCompaniesAct,2017(Act'),themembersofBank\nAlfalahLimited（theBank')areherebynotifiedthatthefollowingpersonshavefiled\nwiththeBank,noticesoftheirintentiontoofferthemselvesforelectionas\nDirectorsoftheBankattheExtraOrdinaryGeneralMeeting(EOGM)scheduled to\nbeheldonMonday,27thMay，2024at10:30AM,oratanyadjournmentthereof:\n1.\nH.H.SheikhNahayanMabarakAlNahayan\n2.\nMr.AbdullaNasserHawaileelAiMansoori\n3.\nMr.AbdullaKhalil AlMutawa\n4.\nMr.KhalidManaSaeedAl Otaiba\n5.\nDr.AyeshaKhan\n6.\nDr.Gyorgy Tamas Ladics\n7.\nMr.Khalid Qurashi\n8.\nMr.Efstratios GeorgiosArapoglou\n9.\nMr.Atif Aslam Bajwa\nSincethenumberofpersonswhohaveofferedthemselvesforelectionisnotmore\nthan thenumberofdirectorstobeelected,asfixedbytheBoardunderSection159\n(1)of theAct,theabovenamedpersonsshallbedeemed tobeelectedunopposed\nasDirectorsof theBankattheabovereferredEOGM,oratany adjournment\nthereof,subjecttoapproval ofStateBankofPakistan.\nKarachi:\nMuhammadAkramSawleh\n20th May2024\nCompany Secretary\n111 225 111\nBankAlfalah\nbankalfalah.com\nThe Wey Forwar",
+   "ocr_conf_mean": 0.9682,
+   "ocr_conf_min": 0.8817,
+   "n_lines": 42
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "www.express.com.pk\nSC(MC)989\nDAILYEXPRESS\nMONDAY,MAY20,2024\n25526\n40-10202420144511\n（159（4（27\n20242\ni10\nsalb.2\ns3\nela.4\nlsaleis.5\n8\nyet.9\n5（1）\n202420\nBankAlfalah\n111225111\nbankalfalah.com\nThe Way Fonar",
+   "ocr_conf_mean": 0.7899,
+   "ocr_conf_min": 0.5262,
+   "n_lines": 21
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "116139",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "HBL\nHABIB BANK\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchange Building\nStockExchangeRoad\nKarachi\nJuly 19,2018\nDear Sir,\nComplianceof ListingRegulation5.6.1(d)ofthePakistanStockExchangeRuleBook-Trading\nbyExecutive\nIncompliancewiththeRegulation5.6.1(d)ofthePakistanStockExchangeRuleBook,pleasenotethat\nMs.SadiaKhan,Directorhas informed theCompanySecretary thatshehaspurchased sharesof the\nBank.Thedetailsofthetransactionaregivenbelow:\nTransaction Date\nNo.of Shares\nRate\nNature\nFormofShares\nJuly18,2018\n100\n168.50\nPurchase\nElectronic\nTheinformationisbeingforwarded tothePakistanStockExchangefordisseminationtoall concerned.\nYours faithfully,\nRayomond Kotwal\nCFo/ActingCompanySecretary\nHabib Bank Limited\nCorporateSecretariat\n(Registered Office)\ngthFloor,\nHabib Bank Tower,\nJinnah Avenue,Blue\nArea,Islamabad\nPhone051-2270856\n051-2821183\nFax 051-2872205\nwww.hbl.com",
+   "ocr_conf_mean": 0.9791,
+   "ocr_conf_min": 0.9209,
+   "n_lines": 39
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "128200",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "HONDA\nHondaAtlasCars(Pakistan) Ltd.\n43-KmMultanRoad,\nManga Mandi,Lahore.(Pakistan)\nTel:(042)35384671-80\nFax:(042)35384691-92\nWeb:www.honda.com.pk\nApril 01,2019\nThe General Manager\nPakistanStockExchange Limited\nStockExchangeBuilding,\nStockExchangeRoad,\nKarachi.\nSubject:\nChangeofDirector\nDearSir,\nWehave toinformyouthatMr.Kazunori Shibayama hasbeen appointed asDirector on theBoard of\nHondaAtlasCars(Pakistan)LimitedwitheffectfromApril01,2019 inplaceof Mr.SatoshiSuzuki,who\nhassubmittedhisresignationfrom thedirectorshipof thecompany.\nYoumaypleaseinform theTRECertificateHoldersof theExchangeaccordingly.\nThanking you.\nYourSincerely,\nForHondaAtlas-Cars(Pakistan)Limited,\nImranFarooq\nGeneralManager-CorporateAffairs",
+   "ocr_conf_mean": 0.9746,
+   "ocr_conf_min": 0.936,
+   "n_lines": 25
+  }
+ ]
+}

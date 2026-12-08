@@ -1,0 +1,16 @@
+{
+ "doc_id": "273250",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "HONDA\nHonda AtlasCars(Paklstan) Ltd.\n43-Km Multan Road,\nManga Mandi, Lahore.(Pakistan)\nTel:(042) 35384671-80\nFax:(042)35384691-92\nWeb:www.honda.com.pk\nMarch 31, 2026\nThe General Manager,\nPakistan Stock Exchange\nStock Exchange Building,\nStock Exchange Road,\nKarachi. Ph # 111-001-122\nSubject:\nAppointmentofNewDirectors\nDear Sir,\nWe wish to inform you that Mr. Satoshi Suzuki has been appointed as Director in place of Mr.\nGaku Nakanishi, and Mr. Akira Kitazawa has been appointed as Director in place of Mr. Hidenori\nAshikawa,with effect from April 01,2026.\nYou are kindly requested to notify the members of the Exchange accordingly.\nThank you\nYours truly,\nFor Honda Atlas Cars (Pakistan) Limited,\n(Maqsood ur Rehman)\nCompanySecretary&VicePresident",
+   "ocr_conf_mean": 0.9843,
+   "ocr_conf_min": 0.9344,
+   "n_lines": 25
+  }
+ ]
+}

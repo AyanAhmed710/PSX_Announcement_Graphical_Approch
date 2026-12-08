@@ -1,0 +1,24 @@
+{
+ "doc_id": "131672",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "COLGATE-PALMOLIVE(PAKISTAN)LTD\nLakson Square,Building No.2,\nSarwarShaheedRoad,Karachi-74200\nTelephone:3840 0000\nFax:92-21-35684712\nJune 13,2019\nThe Managing Director\nPakistan Stock Exchange Limited\nStock ExchangeBuilding\nStockExchangeRoad\nKarachi.\nThe Chairman\nSecurities andExchangeCommissionofPakistan\nNIC Building, 63-Jinnah Avenue,\nBlue Area,\nIslamabad.\nMATERIALINFORMATRION\nDear Sirs,\nIt is hereby informed that Colgate-Palmolive (Pakistan) Limited (\"Target Company\") has\nreceived attached letter dated June 12, 2019 from Colgate-Palmolive Company, USA\n(Acquirer\") in respect of appointment of Arif Habib Limited of 2F, Arif Habib Centre, 23,\nM. T. Khan Road, Karachi-74000 as manager to the offer in replacement of Citibank N.A.\nThanking you,\nYours faithfully,\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOORAHMED)\nCompanySecretary",
+   "ocr_conf_mean": 0.9846,
+   "ocr_conf_min": 0.9547,
+   "n_lines": 27
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "COLGATE-PALMOLIVECOMPANY\n300ParkAvenue\nA DelawareCorporation\nNew York,NY 10022\nJune 12,2019\nThe Chief Executive\nColgate-Palmolive(Pakistan) Ltd\nLaksonSquare\nBuilding No.2,Sarwar Shaheed Road\nKarachi-74200\nTheExecutiveDirector\nPublicOfferingandRegulatedPersonsDepartment\nSecurities and Exchange Commission of Pakistan\nNational Insurance Corporation Building\nJinnahAvenue\nIslamabad\nThe General Manager,CompanyAffairs\nPakistan Stock Exchange Limited\nPakistan StockExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sirs,\nRe:Public announcement of intention to acquire up to twenty-one percent (21%) shares of\nColgatePalmolive (Pakistan) Limited by Colgate-Palmolive Company under the Securities\nAct,2015and the Listed Companies (Substantial Acquisition of VotingShares and\nTakeovers)Regulations,2017(the\"Acquisition\")\nPlease be advised that wehave,with immediate effect,appointedArif HabibLimited of2/F,Arif\nHabibCentre,23,M.T.Khan Road,Karachi 74000 as manager to the offerin respect ofthe\nproposedAcquisition in replacementof CitibankN.A.Pakistan.\nAuthorizedsignatory\nStephane Lionnet\nVicePresidentandTreasurer",
+   "ocr_conf_mean": 0.9741,
+   "ocr_conf_min": 0.9239,
+   "n_lines": 32
+  }
+ ]
+}

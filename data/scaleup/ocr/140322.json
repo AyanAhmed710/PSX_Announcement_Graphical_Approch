@@ -1,0 +1,16 @@
+{
+ "doc_id": "140322",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "fauji foods\nFFL/HO/CS\nDecember11,2019\nGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding,\nStockExchange Road,\nKarachi.\nDear Sir,\nRESIGNATIONBYADIRECTOR\nWe have to inform you that Mr. Salman Hayat Noon has resigned from the Board of Directors of\nFauji FoodsLimited onDecember 10,2019.\nYours sincerely,\nBrig Zahid NawazMann(Retd)\nCompany Sedfetary\n+92-42-37136315\nwww.faujifoods.com\nHead Office:42CCA,ExParkView,DHAPhase-VIl,Lahore.\n+92-42-37136316\n+92-42-37136317",
+   "ocr_conf_mean": 0.9755,
+   "ocr_conf_min": 0.931,
+   "n_lines": 20
+  }
+ ]
+}

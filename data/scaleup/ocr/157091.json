@@ -1,0 +1,24 @@
+{
+ "doc_id": "157091",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Ghani GlassLimited\n39-L,ModelTownExt.,Lahore,\nPakistan,54700.\n+92-42-111949949,\nwww.ghaniglass.com\nNo.GGL/PSX/2020/22\nNovember09,2020\nTheGeneralManager\nPakistanStockExchangeLimited\nFax:021-111-573-329\nStock Exchange Building\nStock Exchange Road\nKarachi.\nDear Sir,\nElection of Directors-Ghani Glass Limited\nTheBoard of Directors,vide theirresolutionpassed throughcirculation,hasfixed the number of\nDirectors tobeelectedu/s159(1)of theCompaniesAct2017fornexttermof threeyears as\nEighteen (18).\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours truly,\nH\nW\nHafizMuhammadImranSabir\nCompany Secretary\nEncl: As above\nCC:The CorporateSupervision,SECP,Islamabad",
+   "ocr_conf_mean": 0.9668,
+   "ocr_conf_min": 0.6897,
+   "n_lines": 26
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Ghani\nGhaniGlassLimited\n39-L,ModelTownExt.,Lahore,\nPakistan,54700.\n+92-42-111949949,\nwww.ghaniglass.com\nRESOLUTION THROUGH CIRCULATIONON NOVEMBER 07,2020-FIXATION OF\nNUMBEROFDIRECTORSTOBEELECTEDFORTHENEXTTENUREOFTHREEYEARS\n\"RESOLVEDTHATpursuant toSection159(1)of theCompaniesAct2017,thenumber of\nelecteddirectorsforthenexttermofthreeyearsbe and isherebyfixed asEighteen(18).\"\nCertified True Copy\nH\nCompanySecretary",
+   "ocr_conf_mean": 0.972,
+   "ocr_conf_min": 0.8902,
+   "n_lines": 13
+  }
+ ]
+}

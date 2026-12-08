@@ -1,0 +1,16 @@
+{
+ "doc_id": "115393",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCB\nBankforLife\nSE-100(5F)2018/63\nJune20,2018\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchange Road\nKarachi\nSub:\nRESIGNATIONOFCHIEFFINANCIALOFFICER(\"CFO\")\nMCBBANKLIMITED\nDearSir,\nThisistoinformyouthatMr.SalmanZafarSiddiqi-ChiefFinancial Officer(\"CFo\")ofMCBBank\nLimitedhasresignedfromhispositionwitheffectfromJune19,2018.\nYourstruly,\nFidaAli Mirza\nCompanySecretary\nMCBBankLimited\nRegistered Office:MCB Building,15-Main Gulberg,Lahore-Pakistan,UAN:+92-42-111-000-111,Website:www.mcb.com.pk\nCompanySecretaryOffice:6thFloor,MCBBuilding,15-MainGulberg,Lahore-Pakistan.Ph:+92-42-36041621Fax:+92-42-35776616",
+   "ocr_conf_mean": 0.9788,
+   "ocr_conf_min": 0.941,
+   "n_lines": 21
+  }
+ ]
+}

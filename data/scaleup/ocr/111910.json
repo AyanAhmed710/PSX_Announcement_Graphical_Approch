@@ -1,0 +1,16 @@
+{
+ "doc_id": "111910",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Faysal Bank Limited\nFaysai House\nUAN 021 111 747 747\nST-02.Shahrah-e-Faisal\nTEL 021 32795200\nfaysabank\nKarachi.Pakistan\nFAX\n021 32795226\nMarch 21,2018\nThe General Manager\nPakistanStockExchange Limited,\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nDear Sir,\nCOMPLIANCEWITHREGULATIONS5.6.1.(d)AND5.19.15\nIn accordance with the above Regulations of the Pakistan Stock Exchange Limited, we would like to inform you\nthat the shares of Faysal Bank Limited, in favour of trustee to the fractional shares have been made as per\nfollowing details:\nDetail of Transaction(s)\nNature\nName\nNo.of\nRate\nForm of\n(Sale/\nRemarks\nshares\n(Rs.)\nshares\nDate\nPurchase)\nThroughStock\nAurangzeb Amin\n15/3/2018\nSale\n4,435\n26.00\nCDC\nbroker\nTrusteeto theFractional\n15/3/2018\nSale\n4,500\n25.70\nCDC\nShares\n15/3/2018\nSale\n1,000\n25.71\nCDC\n15/3/2018\nSale\n27,000\n25.90\nCDC\n\"\n15/3/2018\nSale\n3,000\n25.75\nCDC\n15/3/2018\nSale\n2,000\n25.80\nCDC\n15/3/2018\nSale\n15,000\n25.73\nCDC\n\"\nYourstruly,\nAurangzeb Amin\nCompany Secretary &\nHead of Legal\nRegistered Office\nFaysal HouseEupemI\nST-02,Shahrah-e-Faisal\nKarachi.Pakistan\nwww.faysalbank.com/Barkat",
+   "ocr_conf_mean": 0.9774,
+   "ocr_conf_min": 0.5799,
+   "n_lines": 84
+  }
+ ]
+}

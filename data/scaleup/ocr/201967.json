@@ -1,0 +1,24 @@
+{
+ "doc_id": "201967",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Faysal BankLimited\nRegisteredOffice\nFaysal House\nFaysal House\nUAN+9221111747747\nST02Shahrah-e-Faisal\nST02Shahrah-e-Faisal\nTEL+922132795200\nKarachi,Pakistan\nKarachi,Pakistan\nFAX+922132795226\nfaysalbank\nFebruary15,2023\nTheGeneral Manager\nPakistanStockExchangeLimited,\nStockExchangeBuilding,\nStockExchange Road,\nKarachi.\nDearSir,\nSub:BoardofDirectorsMeetingofFaysal BankLimited\nThisreferstoourletterdatedFebruary10,2023onthecaptionedsubject.\nWeherebyinformyouthatthetimeoftheBoardofDirectorsMeetingofFaysalBankLimitedwhich\nistobeheldonFebruary23,2023,hasbeenchangedfrom11:00a.m.to10:00a.m.inKarachifor\nconsiderationofUnconsolidated&ConsolidatedFinancialStatementsoftheBankfortheyear\nendedDecember31,2022togetherwithDirectors'&Auditors'ReportsthereonandotherAgenda\nItems.\nYoumayplease inform theTRECertificateHoldersof theExchange accordingly.\nYours truly,\nAurangzebAmik\nCompanySecretary&\nHead Legal\nBODmeetingletter.Doc\nSerial No.282046\nwww.faysalbank.com",
+   "ocr_conf_mean": 0.9784,
+   "ocr_conf_min": 0.9377,
+   "n_lines": 34
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  }
+ ]
+}

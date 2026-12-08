@@ -1,0 +1,16 @@
+{
+ "doc_id": "116764",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/1259/2018\nAugust 10,2018\nThe GeneralManager\nPakistan StockExchange\nLimitedStockExchange\nBuilding\nStock Exchange\nRoad Karachi\nDear Sir\nSubject:\nAppointmentofDirector-AskariBankLimited\nWe have to inform you that Brig.Saleem Ahmed Moeen,SI (Retd.) has been appointed as\nDirector of Askari Bank Limited w.e.f. July 27, 2018 in place of Justice (Retd.) Sarmad Jalal\nOsmany.\nYoumay please inform theTRE Certificate Holders of the Exchange accordingly.\nYours Sincerely,\nUmar Shahzad\nCompanySecretary\nCompanySecretaryOffice:\n4thFioor,Plot #18,NPTBuilding,F-8Markaz,Islamabad-Pakistan\nPABX:+92512857424-39FaX:+92512857448SWIFT:ASCMPKKA.",
+   "ocr_conf_mean": 0.9753,
+   "ocr_conf_min": 0.9154,
+   "n_lines": 23
+  }
+ ]
+}

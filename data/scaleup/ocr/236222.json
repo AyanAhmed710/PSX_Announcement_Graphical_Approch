@@ -1,0 +1,50 @@
+{
+ "doc_id": "236222",
+ "ocr_version": 2,
+ "n_pages_total": 25,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "1\nwww.systemsltd.com\nINVESTOR’S\nBRIEFING\nHY 2024\nDated: 02nd September 2024",
+   "ocr_text": "systems\nINVESTOR'S\nBRIEFING\nHY2024\nDated: 02nd September 2024\nwww.systemsltd.com",
+   "ocr_conf_mean": 0.9877,
+   "ocr_conf_min": 0.9748,
+   "n_lines": 6
+  },
+  {
+   "page": 2,
+   "embedded_text": "2\nAgenda\n2\n4\n5\nSystems Limited -\nAt a glance\nKey Facts & \nMarket Overview\nStrategic Plan \n& Way Forward\nFinancial \nPerformance\nESG\nQ&A",
+   "ocr_text": "systems\nAgenda\n2\n3\n4\nKey Facts &\nStrategic Plan\nFinancial\nSystems Limited -\nAt a glance\nMarket Overview\n&Way Forward\nPerformance\n5\nESG\nQ&A",
+   "ocr_conf_mean": 0.988,
+   "ocr_conf_min": 0.9507,
+   "n_lines": 16
+  },
+  {
+   "page": 3,
+   "embedded_text": "3\nAt a glance\nSystems Limited is a leading global \ndigital transformation IT consulting and \nservices provider, boasting a global \nteam of over 7000 innovative \nminds. We pioneer the creation of \ncutting-edge enterprise solutions, \nshaping our clients' digital footprint for \nenduring growth and profitability. Our \nardor lies in tailoring scalable, efficient \nproducts and services to surmount \ncustomer challenges. Our people stand \nas both our pledge and strategy for \nsteering worldwide digital engagement. \nAs tech service experts, we foster open \nidea exchange, fueling our \nadvancement and proficiency through \nstrategic investments in\nour team.\nSpecialization\nDigital\nData & AI\nCloud\nIndustry Focus\nTelco\nBFSI\nPharma\nRetail & CPG\nGovernment",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "4\n4\nKey Stats & Market \nOverview",
+   "ocr_text": "systems\nKey Stats & Market\nOverview",
+   "ocr_conf_mean": 0.9923,
+   "ocr_conf_min": 0.9828,
+   "n_lines": 3
+  },
+  {
+   "page": 5,
+   "embedded_text": "5\n5\n1,559 \n2,406 \n3,542 \n6,205 \n9,839 \n4,714 \n2019\n2020\n2021\n2022\n2023\nHY 2024\nEBITDA \nPKR ’M\n7,536 \n9,877 \n15,304 \n28,827 \n53,435 \n31,023 \n2019\n2020\n2021\n2022\n2023\nHY 2024\nRevenue \nPKR ’M\n5.84\n8.08\n16.21\n23.61\n29.86\n11.12\n2019\n2020\n2021\n2022\n2023\nHY 2024\nEPS Basic\nFact Sheet\nPKR 121 Bn+\nMarket Capitalization\n47+\nYears in Business\n7000+\nEmployees Globally\n235+\nGlobal Active Clients\nAwards & Recognitions\nTechnology Partners\n*One off trading transaction (CLOS) has been excluded in 2022\nMEA Delivery partner of \nthe year\n278\n436\n696\n1,455\n1,749\n2019\n2020\n2021\n2022\n2023\nDividends Distribution\n 150\n 300\n 450\n 600\n2020\n2021\n2022\n2023\nShare Price (Normalized for Bonus Issue Impact)\n*EBITDA Adjusted for one-off impairment loss in 2023",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

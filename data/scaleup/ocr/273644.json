@@ -1,0 +1,24 @@
+{
+ "doc_id": "273644",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": " pk.gsk.com\nGSK\nGlaxoSmithKline\nPakistan Limited\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nPakistan\nT+9221111475725\n7th April 2026\nThe General Manager\nPakistan Stock Exchange\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nSubject:Material Information\nDear Sir,\nPleasebeinformedthatinordertofillinthecasualvacancyduetoresignationofMs.LaiKuenGoh\nfromtheBoardofDirectorsofGlaxoSmithKlinePakistanLimited,itisdecidedbythemembersofthe\nBoard toappointMr.DmytroOlinyk,VPHead ofFinance,InternationalRegionof GlaxoSmithKline,\nasNon-ExecutiveDirector andChairpersonof GlaxoSmithKlinePakistanLimitedwitheffectfrom6th\nApril2026.\nYoumaypleaseinform theTRECertificateHolders of theExchangeaccordingly.\nThank you,\nFor and onbehalfof\nGlaxoSmithKlinePakistanLimited\nHina Mir\nCompany Secretary\nCC:\nExecutiveDirector/HOD\nOffsite-IIDepartment,SupervisionDivision,\nSecuritiesandExchangeCommissionofPakistan\nNICBuilding,63JinnahAvenue,\nBlue Area,Islamabad\nRegistered in Pakistan,registrationno.K-304of1948-49",
+   "ocr_conf_mean": 0.9785,
+   "ocr_conf_min": 0.9436,
+   "n_lines": 35
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": " pk.gsk.com\nGSK\nGlaxoSmithKline\nPakistanLimited\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nPakistan\nT+9221111475725\n7th April 2026\nThe General Manager\nPakistan Stock Exchange\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nSubject:Material Information\nDear Sir,\nPleasebeinformedthatinordertofillinthecasualvacancyduetoresignationofMs.LaiKuenGoh\nfromtheBoardof DirectorsofGlaxoSmithKlinePakistanLimited,itisdecidedbythemembersofthe\nBoard toappointMr.DmytroOlinyk,VPHead ofFinance,International Regionof GlaxoSmithKline,\nasNon-ExecutiveDirector and ChairpersonofGlaxoSmithKlinePakistanLimitedwitheffectfrom6th\nApril 2026.\nYou mayplease inform theTRE Certificate Holders of theExchange accordingly.\nThank you,\nFor andonbehalfof\nGlaxoSmithKlinePakistanLimited\ne\nHina Mir\nCompanySecretary\nCC:\nExecutiveDirector/HOD\nOffsite-IIDepartment,SupervisionDivision,\nSecuritiesandExchangeCommissionofPakistan\nNICBuilding,63JinnahAvenue,\nBlueArea,Islamabad\nRegistered inPakistan,registration no.K-304of1948-49",
+   "ocr_conf_mean": 0.9801,
+   "ocr_conf_min": 0.9492,
+   "n_lines": 36
+  }
+ ]
+}

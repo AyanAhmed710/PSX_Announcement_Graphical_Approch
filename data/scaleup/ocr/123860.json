@@ -1,0 +1,32 @@
+{
+ "doc_id": "123860",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "HBL\nHABIBBANK\nThe General Manager\nM/s.PakistanStockExchangeLimited\nStockExchangeBuilding,\nStockExchange Road,\nKarachi.\nDecember28,2018\nDear Sir,\nSubject:PaymentofThirdInterimCashDividend D-2018\nWeenclosethenewspaperadvertisementforpaymentof thirdinterimdividendD-2018of HabibBankLimited\nthat will be published in Monday's Newspaper (Business Recorder and Daily Jang) dated December 31, 2018\nfor circulation amongst theTRE Certificate Holders of theExchange.\nYours faithfully,\nNeelofarHameed\nCompanySecretary\nCC:\nDirector/HOD,Surveillance,Supervision & Enforcement Department,Securities & Exchange\nCommissionofPakistan,NICBuilding,63JinnahAvenue,BlueArea,Islamabad.\nHabib Bank Limited\nCorporate Secretariat\n(Registered Officc)\n9thFloor,\nHabib Bank Tower,\nJinnah Avenue, Blue\nArea, Islamabad\nPhone 051-2270856\n051-2821183\nFax 051-2872205\nwww.hbl.com\n111-111-425www.hbl.com\nHBL Mobile\nhblbank\nHBLPak\nhblpak\n回\nHBL",
+   "ocr_conf_mean": 0.9673,
+   "ocr_conf_min": 0.8538,
+   "n_lines": 37
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "HBL\nHABIBBANK\nPAYMENTOFTHIRDINTERIM\nDIVIDENDD-2018\nTheBoardofDirectorsof HabibBankLimited(\"the\nBank')atitsmeetingof October 25,2018 had\napprovedpaymentofthethirdinterimdividendof\nRs.1/-persharei.e.10%fortheThirdQuarterended\nSeptember30,2018tothoseShareholdersentitled\nasatcloseofbusinessonDecember10,2018.\nThesaldInterlmdlvidendhasbeencreditedupto\nDecember28,2018forthoseShareholderswhohad\nprovideddetailsoftheirvalidInternationalBank\nAccountNumbers(IBAN).Detailsofthenumberof\nsharesheld,totalamountofcashdividend,taxand\nZakatdeductionsandthenetamountcreditedinto\nthedesignatedbankaccountofShareholdershas\nbeenuploadedtotheCentralizedCashDividend\nRegister(CcDR)asrequiredbylaw.\nShareholdersmayobtain aforesaiddetailsfrom the\nCentralizedCashDividendRegisterin electronic\nformforrecordpurposesortaxfilingbyregistering\nforeDividendat https://eservices.cdcaccess.\ncom.pk/public/investorRegistration.xhtml.\nAs per directions of the Securities and Exchange\nCommissionofPakistan,theBank haswithheld\npaymentofdividend to thoseShareholderswho\nhavenot providedvalidIBANdetails.These\nShareholdersarerequestedtocommunicatetheir\nvalidBankaccountdetails(alongwith acopyofvalid\nCNIC) to the ShareRegistrarat the addressnoted\nbelow:\nShare RegistrarDepartment\nM/s.Central DepositoryCompanyofPakistanLimited\nCDCHouse,99-B,Block\"B\",\nS.M.C.H.S.,MainShahrah-e-Faisal,\nKarachi-74400,Pakistan.\nTel:CustomerSupportService(Toll Free)\n0800-CDCPL(23275)\nFax:(92-21)34326053\nEmail:info@cdcpak.com\nWebsite:www.cdcpakistan.com\nKarachi\nNeelofarHameed\nDecember31,2018\nCompany Secretary\n20 x 2 (7.82 cm)\nBusinessRecorder",
+   "ocr_conf_mean": 0.9747,
+   "ocr_conf_min": 0.9025,
+   "n_lines": 48
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "HABIB BANK\nHBL\nD-2018\n25\n2018302018\n201810\n201828\n(IBAN)U\n（CCDR)\nhttps://eservices.cdcaccess.com.pk/public/investor\n-xRegistration.xhtml\nBAN\nB99BU\n74400-\n0800-CDCPL(23275)\n(92-21) 34326053:0\ninfo@cdcpak.com:\nwww.cdcpakistan.com:\n201831\nGLS\nPress 22x2 Col.",
+   "ocr_conf_mean": 0.8631,
+   "ocr_conf_min": 0.5805,
+   "n_lines": 21
+  }
+ ]
+}

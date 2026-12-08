@@ -1,0 +1,16 @@
+{
+ "doc_id": "120155",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "UnileverPakistanFoodsLimited\nAvariPlazaFatimaJinnahRoadKarachi-75530\nT:+922135660062\nUnilever\nF:+922135674968\nemail:corporate.affairs@unilever.com\nwww.unilever.pk\n15THOCTOBER2018\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nSubject:Credit of Interim CashDividend 440%\nWearepleasedtoinformyouthatwehavecredited theInterimCashDividend@Rs.\n44pershare,i.e.of440%on24September2018.\nYoumaypleasedisseminatetheinformationaccordingly.\nYours Sincerely,\nAMANGHANCHI\nCompanySecretary",
+   "ocr_conf_mean": 0.9822,
+   "ocr_conf_min": 0.9439,
+   "n_lines": 21
+  }
+ ]
+}

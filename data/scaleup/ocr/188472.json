@@ -1,0 +1,24 @@
+{
+ "doc_id": "188472",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICALJ\nLOTTEChemical Pakistan Ltd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n10 June2022\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nMATERIALINFORMATION\nDear Sir,\nInaccordancewithSection96and131oftheSecuritiesAct,2015andclause5.6.1of\nPSXRegulations,weherebyconvey thefollowinginformation:\n\"LOTTE Chemical Corporation, South Korea (\"LCC Korea\") the majority (75%)\nshareholder of LOTTE Chemical Pakistan Ltd (\"the Company\")has notified that as part\nof its long-term strategy,LCC Korea is optimizing portfolios over many assets,with the\nstrategic divestment optionsfor the Company also under consideration.\"\nA disclosure form as required underS.R.O.143(1)/ 2012 dated December 5,2012read\nwithsection131oftheSecuritiesAct,2015isenclosedasAnnexureA.\nYours sincerely,\nFaisal Abid\nCompany Secretary\nCC:\nDirector/HOD\nSurveillance,SupervisionandEnforcementDepartment\nSecuritiesandExchangeCommissionofPakistan\nNICBuilding,63JinnahAvenue\nBlueArea,Islamabad",
+   "ocr_conf_mean": 0.97,
+   "ocr_conf_min": 0.9065,
+   "n_lines": 30
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Annexure-`A'\nDISCLOSUREFORM\nINTERMSOFSECTIONS96AND131OFTHESECURITIESACT,2015\nName of Company:\nLotteChemicalPakistanLimited\nEZ//P-4.EasternIndustrialZone,Port\nQasim,Karachi.\nDateofReport:\n10 June2022\nContactInformation:\nFaisal Abid\nCompanySecretary\nEZ//P-4,EasternIndustrialZone,Port\nQasim,Karachi.TelephoneNumber:\n+9221-111-568-782(Ext-114)\nFaxNumber:+922134169119\n[V] Disclosure of price sensitive/inside information by listed company.\nPublic disclosure ofpricesensitive/insideinformation,whichdirectly concerns\nthe listed securities:\n\"LOTTE Chemical Corporation，South Korea (\"LCC Korea\")the majority (75%)\nshareholderof LOTTEChemicalPakistanLtd(theCompany\")hasnotified thataspart\nof its long-term strategy,LcCKorea is optimizingportfolios over many assets,with the\nstrategicdivestmentoptionsfortheCompanyalsounderconsideration.\"\nYours sincerely,\nFaisal Abid\nCompany Secretary\nLOTTECHEMICAL",
+   "ocr_conf_mean": 0.9699,
+   "ocr_conf_min": 0.882,
+   "n_lines": 27
+  }
+ ]
+}

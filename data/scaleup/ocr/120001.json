@@ -1,0 +1,16 @@
+{
+ "doc_id": "120001",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "engro fertilizers\nOctober 11,2018\nThe General Manager\nPakistanStockExchangeLtd.\nStockExchangeBuilding\nStock Exchange Road\nKarachi.\nFaxNo.111-573-329\nDISPATCHOFINTERIMDIVIDEND-2018.\nDear Sirs:\nWewouldliketoadviseyou thatthedividendwarrantsfortheInterimdividendfor2018\naredispatchonOctober 11,2018tothoseShareholderswhohaveprovidede-mandate\nwith24-digitcompleteIBANnumbers.Inaccordance with the provisions of the\nCompanies Act,2017,the Company has however withheld the dividends of those\nShareholders who havenot yet provided their IBAN numbers and copy of their CNICs to\nthe Company.\nPlease circulate this information amongst your members.\nVery truly yours\nSAMIRAKAMIL\nSenior Shares Officer\nEngroFertilizers Limited\n7th&8thFloor,TheHarborFrontBuilding,HC-3,MarineDrive,Block4,Clifton,Karachi75600,Pakistan.\nT0092(21)35297501-10F0092(21)35810669\nengrofertilizers.com",
+   "ocr_conf_mean": 0.9751,
+   "ocr_conf_min": 0.8838,
+   "n_lines": 24
+  }
+ ]
+}

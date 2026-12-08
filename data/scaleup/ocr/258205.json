@@ -1,0 +1,32 @@
+{
+ "doc_id": "258205",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/CA/D-31\n25th August 2025\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi\nDear Sir,\nNewspaperClippings-CreditofSecondInterimCashDividendfortheHalfyearended\n30thJune2025\nWe enclose newspaper clippings in respect of the subject matter, published today i.e. 25th\nAugust 2025,in daily“Business Recorder” and “Express\", in their Karachi, Lahore and\nIslamabad editions.\nThis is for your information.\nYours truly,\nWasimAkhtar\nHead,CorporateAffairs\nEncl.: as above\nBankAlfalahLimited,Legal and Corporate Affairs Group\nB.A.Building,1.1.ChundrigarRoad,Karachi-74000,Pakistan.\nT:+92(21) 3241 4030-10 UAN: +92 (21) 111 777 786 F:+92 (21) 32413945 P.0.Box 6773 bankalfalah.com",
+   "ocr_conf_mean": 0.9816,
+   "ocr_conf_min": 0.9435,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "SMJ\n-BAD\nBUSINESS\nRECORDER\nFounded by M.A.Zaber\nKarachi louday 2s August 2025\nto Safar1447\nVuene LXLNo.232ReyirionNa MC-27\nwww.brecorder.com|urdu.brecorder.com\nBankAlfalah Limited\nCreditofSecond Interim CashDividend\nforthehalfyearended30thJune,2025\nTheshareholdersofBankAlfalahLimited(TheBank\")arehereby\ninformedthattheSecondInterimCashDividendattherateofRs.\n2.5/-pershare(i.e.25%o)forthehalfyearended30thJune,2025\nasdeclaredbytheBoardofDirectorsoftheBankatitsmeeting\nheldon31stJuly,2025,hasbeendirectlycreditedthroughelectronic\nmodeintothedesignatedbankaccountsoftheentitledshareholders\nwhosenameswereappearingintheregisterofmembersatthe\ncloseofbusinesson11thAugust,2025，andwhohaveprovided\ntheirvalidNational IdentityCardNumber(CNiC)alongwithcomplete\nbankaccount/IBANdetails.\nTherespectiveshareholdersmayaccesstheCentralisedCash\nDividendRegister(CCDR)developed byCDCviahttps://eservices.\ncdcaccess.com.pk toretrievedetailsof theircashdividendsfrom\nCCDRfortheirrecordpurposes.\nInaccordancewiththeCompanies(DistributionofDividends)\nRegulations,2017(theRegulations\"),paymentofcashdividendis\nwithheldbytheBankforthoseshareholderswhoseCNiCand/or\nIBANarenotavailablewiththeBank.Inthisregard,letterand\nmultipleremindersforprovidingcopyofCNiCand/orIBANhave\nalsobeensenttosuchshareholdersattheirregisteredaddresses.\nFor thepurposeofrelease/creditofwithheldcashdividend,such\nshareholdersareonceagainrequestedtosubmittherequired\ninformationalongwithalegiblecopyofvalidCNic.\nKarachi\nMianEjazAhmad\nAugust25,2025\nCompanySecretary\nBankAlfalah\nTheWayForward",
+   "ocr_conf_mean": 0.9552,
+   "ocr_conf_min": 0.6942,
+   "n_lines": 41
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "om.pk\nSC(NC)9\nAILY\nEXPRESS\nMONDAY,AUGUST252025\n40\n202530\n20253\n2.520253\n5\n20251\n5\nShtpp:l/eservices.cdcaccess.com.pk\n（（）20\naljlel4\n2025125\nBankAlfalah\nTheWayForward",
+   "ocr_conf_mean": 0.7819,
+   "ocr_conf_min": 0.5085,
+   "n_lines": 18
+  }
+ ]
+}

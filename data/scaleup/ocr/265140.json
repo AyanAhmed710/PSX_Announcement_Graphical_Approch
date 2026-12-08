@@ -1,0 +1,52 @@
+{
+ "doc_id": "265140",
+ "ocr_version": 2,
+ "n_pages_total": 16,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Corporate Briefing 2025\n1",
+   "ocr_text": "P2\nLJO\nSOLID\nMAPLELEAFCEMENT\nCorporate Briefing 2025",
+   "ocr_conf_mean": 0.8251,
+   "ocr_conf_min": 0.5329,
+   "n_lines": 5
+  },
+  {
+   "page": 2,
+   "embedded_text": "Who We Are\n“SAIGOLS” - pioneers of industrial and commercial \ndevelopment in Pakistan, having 90 years of management \nexperience.\nThe Groups Textile & Cement Operations Rank among the top\nfive in both industries.\nAnnual net revenues in\nexcess of US$ 451 million.\nMarket capitalization\nworth of US$ 739 million.\n2\nMarket\nCapitalization\nSep 30, 2025\nNet \nRevenue\nFY 2025\nUS$ in Millions\n332\n209\nKohinoor Textile Mills \nLtd.\n407\n242\nMaple Leaf Cement \nFactory Ltd.\n739\n451\nTotal\nKTML Holds 61 M US$ of MLCF and 15 \nM US$ of MLCL",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "KMLG - Current Structure \n(Saigol Family)\nKohinoor Maple Leaf Group\nKTML\nKohinoor Textile Mills Limited\nKTML\nKohinoor Textile Mills Limited\nKTML\n(Gujar Khan)\nKTML\n(Rawalpindi)\nKTML\n(Raiwind \nDivision)\n3\nFamily holds 80.93% of KTML\nMLCL\nMaple Leaf Capital \nLimited\nMLCL\nMaple Leaf Capital \nLimited\nKTML holds 82.92% of MLCL \nMLCFL\nMaple Leaf Cement \nFactory Limited\nMLCFL\nMaple Leaf Cement \nFactory Limited\nKTML holds 57.90% MLCFL\nMLPL\nMaple Leaf Power \nLimited\nMLPL\nMaple Leaf Power \nLimited\nMLCFL holds \n100% MLPL\nMLCL holds \n1.15% of \nMLCF \nNovacare\nHospitals (Pvt.) \nLimited\nNovacare\nHospitals (Pvt.) \nLimited\nMLCFL holds \n99.99% NHPL\nMLCFL & MLCL \nholds 40.12% AGL\nMLCFL & MLCL \nholds 40.12% AGL\nAgritech\nLimited (AGL)",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "Novacare Hospitals (Pvt.) Limited\n4\n•\nSubsidiary of Maple Leaf Cement \nFactory Limited (MLCF).\n•\nMLCF owns 99.99% equity at present.\n•\nForeign equity partner intends to \nacquire 20% stake in Novacare.\n•\nThe\nfirst\nflagship\nhospital\nis\nunder\nconstruction\nat\nDHA\nphase\n5,\nIslamabad having project cost of USD\n100 million.\n•\nTotal Project’s debt / equity will be\n50:50\n•\n250 beds Hospital extendable to 450 \nbeds.",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 5,
+   "embedded_text": "Novacare Hospitals (Pvt.) Limited\n5\n•\nHKS Inc., a globally acclaimed American healthcare architecture firm, is leading the\nhospital’s design.\n•\nCivil work in process and project expected to complete by end of year 2026.\n•\nThe hospital has secured a clinical affiliation with Imperial College Healthcare NHS\nTrust, London (IPH), one of the UK’s most prestigious and research-driven health\nsystems.\n•\nIPH will ensure integrated support for the facility planning and design, including\nclinical services, architecture, equipment, technology and staffing, along with access\nto IPH’s standard protocols, guidelines, and SOPs.\n•\nIPH services will also include seamless patient care via virtual consultations, second\nopinions, and a coordinated referral pathway to London with pre- and post-operative\ncare in Pakistan.",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "doc_id": "250217",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "1 \n \n \n \n \n27 March 2025 \n \n \nThe General Manager  \nPakistan Stock Exchange Limited,  \nStock Exchange Building,  \nStock Exchange Road,  \nKarachi.  \n \n \nSubject:  \nNotice of Credit of Final Cash Dividend  \n \n \nDear Sir / Madam,  \n \nThis is to inform that the Company has credited the final cash dividend @ Rs. 15.00 per share, \ni.e. 150% for the year ended 31 December 2024, as approved and declared by the members in \nthe 10th Annual General Meeting of the Company, into the designated bank accounts of the \nmembers of the Company on 27 March 2025.  \n \nPlease find enclosed, as published in The News (English) and Nawa-i-Waqt (Urdu) newspapers, \ncopies of the notice of credit of final cash dividend. \n \nYou may please inform the TRE Certificate holders of the Exchange accordingly. \n \nThank you. \nFor and on behalf of Haleon Pakistan Limited \n                              \n \n \n \nMs. Mashal Mohammad       \nCompany Secretary  \n \n \nEnclosed: As above",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 2,
+   "embedded_text": "3\nNational\ne \nrs \nn \ns \ne \nd \nat \nn \nil \nof \no \ne \nal \nr \not \nd \no \ns­\ns",
+   "ocr_text": "Haleon Pakistan Limited\nCredit of Final Cash Dividend\nHaleon Pakistan Limited (\"Company\") is pleased to announce that the final cash dividend for\nthe year ended 31December2024 of Rs.15.00per share(150%),as approved and declared\nby the members in the 1othAnnual General meeting of theCompany,hasbeencredited\nelectronically on 27 March 2025 into the designated bank accounts of those members who\nn\nhave provided their copies of valid Computerised National Identity Cards (CNiC) and\nInternational Bank Account Numbers (IBAN), along with complete details.\nIn case of non-provision of valid IBAN / CNIC of member(s), the Company has withheld\nd\ndividend in compliance with the requirements of the Companies Act, 2017 and the Companies\n(DistributionofDividends)Regulations,2017(asamended).\nt\nMembers who have not received their dividendsmay contact the Company's Share Registrar\nand/orCDCtoupdatetheirbankaccountdetailsinordertoreceivetheirdividend.\nThe contact details of the Company's Share Registrar are: CDC Share Registrar Services\nLimited,CDC House,99-B,Block B, S.M.C.H.S.,Main Shahrah-e-Faisal,Karachi -74000.\nTollFree No.0800-23275/ UAN 021-111-111-500, email:info@cdcsrsl.com / website:\nwww.cdcsrsl.com.\nBytheOrderoftheBoard\nKarachi\nMs.Mashal Mohammad\n27March 2025\nCompanySecretary",
+   "ocr_conf_mean": 0.951,
+   "ocr_conf_min": 0.5338,
+   "n_lines": 25
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "Haleon Pakistan\nLimited\n（）Haleon PakistanLimited\n（150%）15.002024531\n202527\nV（IBAN)CNIC)\nNC/BAN\n（）2017）2017\nDC\n7400099B\n021-111-111-500:/0800-23275:\nwww.cdcsrsl.com:V/info@cdcsrsl.com\n2025八27",
+   "ocr_conf_mean": 0.8127,
+   "ocr_conf_min": 0.531,
+   "n_lines": 13
+  }
+ ]
+}

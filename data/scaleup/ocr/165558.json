@@ -1,0 +1,24 @@
+{
+ "doc_id": "165558",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PACKAGESLIMITED\nFINALNOTICE\nNotice is herebygiven to such shareholders\nwhose shares/dividends issued byPackages\nLimited, (details whereof are appearing on the\nCompany's website:www.packages.com.pk\nunder\"InvestorDesk-StockInformation')have\nremainedunclaimed orunpaid foraperiod of\nthreeyearsormorefromthedatethesehave\nbecomedueandpayabletofileclaimfor\nreceiving\nshares\nany\nunclaimed\nor\nunpaid/outstanding dividend.\nThata noticewassentbyregistered poston\nthelastknownaddressesoftheshareholders\nto submit their claims within three months to\ntheCompanyinrespectofunclaimed shares\nandunclaimed dividend No.54.\nTHEREFOREincomplianceofSection244of\ntheCompaniesAct,2017theCompanyhereby\ninvitesclaimsfromtheshareholderstobe\nlodgedwithin90daysfromthedateofthis\nNotice,and in case no claim is received within\nthesaidperiod,the Companyshall proceed to\ndeposit theunclaimed/unpaid amountswith the\nFederalGovernment,pursuanttotheprovisions\nof sub-section (2) Section 244of the Companies\nAct,2017.\nKarachi\n(Arjumand Ahmed Shah)\nCompanySecretary\n26April2021",
+   "ocr_conf_mean": 0.9795,
+   "ocr_conf_min": 0.9376,
+   "n_lines": 35
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "PACKAGES LIMITED\n“-jwww.packages.com.pk\n244207\n90\n2442017\n152\n#\n(1)\n202126",
+   "ocr_conf_mean": 0.7385,
+   "ocr_conf_min": 0.5098,
+   "n_lines": 9
+  }
+ ]
+}

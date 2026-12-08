@@ -1,0 +1,16 @@
+{
+ "doc_id": "111383",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "BankAlfalah\nLDN/MEA/1150\n6March2018\nThe General Manager\nPakistan Stock Exchange Limited\nStock Exchange Building\nStock Exchange Road\nKarachi\nDear Sir,\nRESIGNATIONOFMR.KHALIDQURASHI\nASDIRECTOROFBANKALFALAHLIMITED\nWewrite to informyou that Mr.Khalid Qurashi has resigned as a Director of BankAlfalah\nLimited (the Bank\").The Board of Directors of the Bank has accepted his resignation.\nThe casualvacancy created upon resignation of Mr. Qurashi will be filled within stipulated\ntime asperrequirements ofprevailing laws and regulations and subject to clearance ofState\nBank of Pakistan.\nYou may please inform theTRE Certificate Holders of the Exchange accordingly.\nYours truly,\nMIANEJAZAHMAD\nCompany Secretary\nc.c.\nDirector/HOD,\nSurveillance,Supervision and EnforcementDepartment\nSecuritiesand Exchange Commission of Pakistan\nNIC Building,\n63 Jinnah Avenue,\nBlue Area,Islamabad.\nB.A.Building,1. 1.Chundrigar Road,Karachi-74000,Pakistan.\nT: +92(21) 3241 4030-10 UAN: +92(21) 111777786 F: +92 (21) 3246 1275 P.0.Box 6773 bankalfalah.com",
+   "ocr_conf_mean": 0.9586,
+   "ocr_conf_min": 0.7461,
+   "n_lines": 29
+  }
+ ]
+}

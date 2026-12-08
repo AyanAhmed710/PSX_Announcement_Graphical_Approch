@@ -1,0 +1,16 @@
+{
+ "doc_id": "123330",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "The Hub Power Company Ltd.\nT+92 21 3587 4677-86\n11th Floor,Ocean Tower\nHUBCO\nBlock-9.Main Clifton Road\n+92 21 3583 9018\nKarachi, Pakistan\nF+9221 3587 0397\nPSX-3178\nDecember 11, 2018\nThe General Manager\nPakistan Stock Exchange Limited\nStock Exchange Building\nStock Exchange Road\nKarachi\nDear Sir,\nPotential Purchase of Shares of ThalNova Power Thar (Private) Limited\nIn accordance with Section 96 and 131 of the Securities Act, 2015 and Regulations 5.6.1(a) of the\nPakistan Stock Exchange Regulations, we would like to inform you that Hub Power Holdings\nLimited (the “Company\") a wholly owned subsidiary of The Hub Power Company Limited (the\n\"Hubco\") has acquired 37% of the total shareholding of ThalNova Power Thar (Private) Limited\n(\"ThalNova\") on December 10, 2018. We further confirm that the requisite Corporate and\nRegulatory approvals have been obtained in connection with the said transaction.\nYou are requested to disseminate the information to the Members of the Exchange accordingly.\nYours Sincerely,\nShaharyarNashat\nCompany Secretary\nCC:The Director Enforcement\nSecurities&Exchange Commission ofPakistan\nGovernmentofPakistan\nNIC Building, Jinnah Avenue\nIslamabad.\nhubpower.com",
+   "ocr_conf_mean": 0.9808,
+   "ocr_conf_min": 0.9349,
+   "n_lines": 33
+  }
+ ]
+}

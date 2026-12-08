@@ -1,0 +1,16 @@
+{
+ "doc_id": "190460",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "GSK\npk.gsk.com\nGlaxoSmithKline\nPakistan Limited\n35-Dockyard Road,\nWestWharf,\nKarachi-74000,\n10August2022\nPakistan\nT+9221111475725\nThe General Manager\nPakistanStockExchange\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nMaterialInformation\nResignationofMr.DmytroOlinykfromtheBoardofGlaxoSmithklinePakistanLimited\nDear Sir,\nMr.DmytroOlinyk,ChairmanandNon-ExecutiveDirectorontheBoardofDirectorsof\nGlaxoSmithklinePakistanLimitedhasresignedfromtheBoardonaccountofhisnew\nbusiness engagements.\nTheBoardofDirectorsofGlaxoSmithklinePakistanLimitedhasacceptedtheresignation\nofMr.DmytroOlinyk.\nYourssincerely,\nForandonbehalfofGlaxoSmithklinePakistanLimited\nMehar-e-darakshaAmeer\nCompanySecretary\nCc:\nSecuritiesandExchangeCommissionofPakistan\nNICBuilding,63JinnahAvenue,BlueArea\nIslamabad-44000,Pakistan\nRegisteredinPakistan,registrationno.K-304of1948-49.",
+   "ocr_conf_mean": 0.9804,
+   "ocr_conf_min": 0.9426,
+   "n_lines": 32
+  }
+ ]
+}

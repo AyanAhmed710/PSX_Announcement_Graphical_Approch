@@ -1,0 +1,33 @@
+{
+ "doc_id": "249814",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "TheHubPower Company Ltd\ngthFloorOceanTower\nT+922135874677-86\nHUBCO\nBlock-9,MainCliftonRoad\n+922135839018\nKarachi Pakistan\nF+922135870397\nPSX-8280\nMarch20,2025\nThe General Manager\nPakistan StockExchangeLimited\nStockExchange Building\nStockExchangeRoad\nKarachi.\nSubject:\nNewspaper Advertisementof theAmendmentinNotice dated February 28,\n2025regardingWithholdingofTaxonDividend.\nDear Sir,\nReference ismade to theAmendment in theNotice datedFebruary28,2025regardingwithholding\nofTaxonDividend(the“Notice\")ofTheHubPower CompanyLimited.\nIn thisconnection,pleasefind enclosedcopiesoftheNoticepublishedintwonewspapers,namely\n“BusinessRecorder”(English) and“Nawa-i-Waqt”(Urdu) dated March 20,2025.\nYoumaypleaseinform theTRECertificateHoldersof theExchangeaccordingly.\nYours sincerely,\nForand onbehalfof\nTheHubPowerCompany Limited\nFaiza Kapadia Raffay\nCompany Secretary\nCc:\nDirector/HOD\nSurveillance,Supervision andEnforcementDepartment\nSecurities andExchange CommissionofPakistan\nNICBuilding,63JinnahAvenue,\nBlue Area, Islamabad.\nhubpower.com",
+   "ocr_conf_mean": 0.9765,
+   "ocr_conf_min": 0.9277,
+   "n_lines": 36
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "BusinessRecorderMar20,2025\nAMENDMENT IN NOTICEDATED FEBRUARY 282025\nHUBCO\nWerefer to the Noticedated February282025(\"Notice\")publishedondividend andbookclosure.\nPleasenote thatthesectionintheNotice titled\"Withholding of taxondividend\"isrevised and shall\nnowreadasfollows:\n\"Withholding of Tax on Dividend\nTax Rates\nWithholdingoftaxondividendwouldbemadeinaccordancewiththeprovisionsoftheIncome\nTaxOrdinance,2001(ITO).CurrentlyHubco isrequired towithhold taxfromtheshareholderu/s150\nreadwiththeprovisionsofRule1oftheTenthScheduleandclause111AofPartIVoftheSecond\nScheduletotheITOasfollows:\nRate\nConditions\n15%\nWheretheshareholderisafilerasdefined undertheprovisionsof ITO\n30%\nWheretheshareholderisNOTafilerasdefinedundertheprovisionsof ITO\nFollowing the termination of Hub Plant Power Purchase Agreement,the withholding tax on\ndividendwill bededucted at 15%and30%insteadofearlier 7.5%and 15%whentheCompany's\nPPAwasinforce.TheCompanywill ascertain thetaxstatusofmembersas at thefirstdayofbook\nclosure andwill deductwithholding taxaccordingly\"\nTheremaining sectionsofthesaid Noticeremain the same.\nFaiza Kapadia Raffay\nCompanySecretary\n20thMarch2025",
+   "ocr_conf_mean": 0.9717,
+   "ocr_conf_min": 0.9267,
+   "n_lines": 26
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "202520\n202528\nHUBCO\n2228\n5\n2\n15%\n30 %\n.\n-5\nSA\n202520",
+   "ocr_conf_mean": 0.7715,
+   "ocr_conf_min": 0.5081,
+   "n_lines": 12,
+   "used_cls": true
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "116600",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCB\nBankforLife\nSE-100(5F)2018/74\nAugust03,2018\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nSub:\nAPPOINTMENTOFCHIEFFINANCIALOFFICER\nMCBBANKLIMITED\nDearSir,\nWehavetoinformyouthatMr.HammadKhalidhasbeenappointedasChiefFinancial\nOfficerofMCBBankLimitedwitheffectfromAugust01,2018inplaceofMr.SalmanZafar\nSiddiqi.\nYoumaypleaseinformtheTRECertificateHoldersoftheExchangeaccordingly.\nYourstruly,\nFidaAliMirza\nCompanySecretary\nymy\nMCBBankLimited\nRegistered Office:MCB Building,15-Main Gulberg,Lahore -Pakistan,UAN:+92-42-111-000-111,Website:www.mcb.com.pk\nCompanySecretaryOffice:6thFloor,MCBBuilding,15-MainGulberg,Lahore-Pakistan.Ph:+92-42-36041621Fax:+92-42-35776616\nAMETD",
+   "ocr_conf_mean": 0.9514,
+   "ocr_conf_min": 0.526,
+   "n_lines": 25
+  }
+ ]
+}

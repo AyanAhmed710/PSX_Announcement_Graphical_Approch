@@ -1,0 +1,32 @@
+{
+ "doc_id": "269041",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICAL.\nLOTTEChemicalPakistanLtd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\n22 January 2026\nUAN: +92 (0) 21111568782PABX: +92(0)2134169101-4\nTheGeneralManager\nPakistanStockExchange Limited\nStockExchangeBuilding\nStock Exchange Road\nKarachi.\nNoticeof InterimCashDividendandBook Closure-Prior toPublication.\nDear Sir,\nPlease find enclosed a copy of the notice for Interim Cash Dividend and Book\nClosure prior to its publication in newspapers. The notice is scheduled to be\npublished in the newspapers on 23 January 2026.\nYours sincerely,\nFaisal Abid\nCompany Secretary\nEncl (s): As above\nCC:\nThe Chairman,\nSecurities&ExchangeCommissionofPakistan",
+   "ocr_conf_mean": 0.9837,
+   "ocr_conf_min": 0.9523,
+   "n_lines": 23
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "LOTTECHEMICALPAKISTAN LTD\nINTERIMCASHDIVIDEND\nANDBOOKCLOSURE\nWe arepleased toinform that theBoard of Directorsof our\nCompanyintheirmeetingheldon21January2026has\nrecommendedandapprovedaninterimcashdividendfor\ntheyearended31December2025@Rs.5/persharei.e.\n50%.\nTheShareTransferBooksoftheCompanywillremain\nclosed from4February2026 to6 February2026(bothdays\ninclusive).Transferreceivedatthe Company'sShare\nRegistraroffice,M/sFAMCOShareRegistrationServices\n（Pvt)Limited,8-F,NearHotelFaran,NurseryBlock-6,\nPECHS,Shahrah-e-Faisal,Karachiatthecloseofbusiness\nonFebruary3,2026willbetreatedintimeforthepurpose\nofpaymentof interimdividendtothetransferees.\nShareholders are requested to fill in“Electronic Credit Bank\nMandateForm”availableon Company's website\nwww.lottechem.pk/standard-request-forms/andsend\nitdulysignedalongwithacopyofvalidCNIC/NTNtotheir\nrespective CDCparticipant/CDCInvestoraccountservices\n（incaseofshareholdinginBookEntryForm)ortothe\nCompany'sShareRegistrarM/s.FAMCOShareRegistration\nServices (Pvt) Limited, (in case of shareholding in Physical\nForm).\nIn caseofnon-receiptofvalidCNIC/NTN and completeand\nvalid detailsofdesignatedbankaccount,including24digits\nIBAN,of entitled shareholder, the Company will be\nconstrainedtowithholdpaymentofdividendunder the\nCompanies (Distribution of Dividends) Regulations, 2017.\nKarachi\nFaisal Abid\n21 January 2026\nCompany Secretary",
+   "ocr_conf_mean": 0.9748,
+   "ocr_conf_min": 0.9246,
+   "n_lines": 34
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICALJ PAKISTAN LTD\n202531202621\ne50\n202662026\nFAMCO（\n8F（\n20266\n,www.lottechem.pk/standard-request-forms/\nFAMCO\nUIBAN\nU24\n2017\n》\nMlUei\n202621",
+   "ocr_conf_mean": 0.7889,
+   "ocr_conf_min": 0.5663,
+   "n_lines": 15
+  }
+ ]
+}

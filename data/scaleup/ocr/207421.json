@@ -1,0 +1,24 @@
+{
+ "doc_id": "207421",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "standard\nPUBLIC\nchartered\nSCBPL/CS/045/2023\n28April2023\nTheGeneral Manager\nPakistanStockExchange Limited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir,\nStandard Chartered Bank （Pakistan) Limited -Placement of Quarterly Accounts on\nWebsite\nPleasefindenciosed thenoticeofplacementofQuarterlyAccountsfor theperiodendedon31\nMarch2023onBank'swebsite.\nThe notice will be published in English newspaper “Business Recorder”(Karachi-Lahore-\nIslamabad)onSaturday,29April2023.\nYours truly,\nAsif lqbalAlam\nCompany Secretary\nEnclose:as above\nStandard Chartered Bank(Pakistan) Limited\nMainBranch,P.O.BoxNo.5556,1..ChundrigarRoad,\nTel(021)32450000\nKarachi74000,Pakistan\nUAN(021)111002002\nsc.com",
+   "ocr_conf_mean": 0.9725,
+   "ocr_conf_min": 0.9325,
+   "n_lines": 27
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "standard\nchartered\nPlacementof Quarterly Accounts\non Bank's Website\nAsper the termsofStateBankofPakistan'sBPRD\nCircularNo.10 of 2018,we are pleased to inform\nour stakeholders that the Financial Statementsfor\nthefirstquarter,ended31March2023,havebeen\nplaced\nontheBank'swebsiteatURL:\nhttps://www.sc.com/pk/help/financials/\nAny shareholder wishing tohave a printed copy of\nthe said accounts,may send the request to us at\nour-registered office address:Standard Chartered\nBank （Pakistan) Limited,P.O.Box No.5556,I.l.\nChundrigarRoad,Karachi740o0,Pakistan.\nFor and onbehalfof theBank,\nAsif lqbal Alam\nKarachi\nCompanySecretary\n8x2column",
+   "ocr_conf_mean": 0.9579,
+   "ocr_conf_min": 0.9256,
+   "n_lines": 21
+  }
+ ]
+}

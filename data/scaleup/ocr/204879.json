@@ -1,0 +1,24 @@
+{
+ "doc_id": "204879",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nELECTIONOFDIRECTORS\nThe31stAnnual General Meeting(AGM)ofAskari BankLimited （theBank)\nwasheldonWednesday,March29,2023at11:00am,wherethefollowing\nDirectorsstandelected:\n1.Mr.WaqarAhmed Malik\n2.Mr.SarfarazAhmedRehman\n3.\nMr.Arif UrRehman\n4.\nDr.Nadeem Inayat\n5.\n6.Mr.ManzoorAhmed,NITNominee\nSyedBakhtiyarKazmi\n7.Mr.Kamran Yousuf Mirza\n8.Ms.ZoyaMohsinNathani\n9.Ms.Samina Rizwan\n10.RajaMuhammad Abbas\nThe abovenamedDirectorsareelectedforatermof threeyearscommencing\nfromMarch29,2023,subject totheclearanceof theStateBankofPakistan.\nFurther,Mr.AtifR.Bokhari,President&CEOoftheBankshallcontinuetobe\nadeemeddirectorintermsofArticle131oftheArticlesofAssociationofthe\nBankreadwithSection188(3)of theCompaniesAct,2017\nRawalpindi\nSyedAli SafdarNaqvi\nMarch30,2023\nCompanySecretary\n6x2clm",
+   "ocr_conf_mean": 0.9734,
+   "ocr_conf_min": 0.9076,
+   "n_lines": 29
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\n11202329（AG31\n-1\n-2\nU6.-7\n-3\n-8\n-4\n-9\n56Cx-5\n-10\n2029\n6b5\n188③2017\nS\n202330\n6x2clm",
+   "ocr_conf_mean": 0.7893,
+   "ocr_conf_min": 0.507,
+   "n_lines": 18
+  }
+ ]
+}

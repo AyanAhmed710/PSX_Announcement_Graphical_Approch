@@ -1,0 +1,24 @@
+{
+ "doc_id": "207697",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTECHEMICAL\nLOTTEChemicalPakistanLtd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n2 May 2023\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nMaterialInformation-ResumptionofPlantOperations\nSubject:\nDearSir,\nInaccordancewithSection96and131oftheSecuritiesAct,2015andclause5.6.1of\nPSXRegulations,weherebyconveythefollowinginformation:\nThis iswithreference toourearliercommunicationdated 14March2023wherein itwas\ninformed thattheCompanyhasdecided totemporarilysuspenditsPlantoperationsfrom\n15March2023tillfurthernotice.\nIn this regard,we are pleased to inform that we haveresumed our Plant operations from\n1May2023.\nA disclosureform is attached herewith asAnnexure-A.\nYou may please inform the TRE Certificate Holders of the Exchange,accordingly.\nYours sincerely,\nFaisal Abid\nCompanySecretary\nCC:\nDirector/HOD\nSurveillance,SupervisionandEnforcementDepartment\nSecuritiesandExchangeCommissionofPakistan\nNICBuilding,63JinnahAvenue\nBlueArea,Islamabad",
+   "ocr_conf_mean": 0.9764,
+   "ocr_conf_min": 0.9052,
+   "n_lines": 32
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "DISCLOSUREFORM\nAnnexure-'A'\n(SecuritiesAct,2015)\n2May2023\nLotteChemical PakistanLimited\nNameoftheCompany\nDateof Report(Dateof\n14March2023\nearliesteventreported\nifapplicable)\nExactName\nofthe\nLotteChemicalPakistanLimited\nCompany as specified\ninitsMemorandum\nRegistered address of\nEZ//P-4.EasternIndustrialZone,PortQasim,Karachi\ntheCompany\nContact Information\nFaisalAbid\nCompanySecretary\nTelephoneNumber:+9221-111-568-782(Ext-114)\nFaxNumber:+922134169119\nof\nprice\n\"This iswithreference toourearlier communicationdated 14\nDisclosure\ninside\nMarch2023whereinitwasinformedthattheCompanyhas\nsensitive\nby\nthe\ndecidedto temporarilysuspend itsPlantoperationsfrom15\ninformation\nMarch2023tillfurthernotice.\nCompany in terms\nof\nSecuritiesAct,2015\nInthisregard,wearepleasedtoinformthatwehaveresumed\nourPlantoperationsfrom1May2023.\"\nFaisal Abid\nCompanySecretary\nLOTTE CHEMICAL",
+   "ocr_conf_mean": 0.9834,
+   "ocr_conf_min": 0.8984,
+   "n_lines": 43
+  }
+ ]
+}

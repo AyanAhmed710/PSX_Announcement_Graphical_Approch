@@ -1,0 +1,24 @@
+{
+ "doc_id": "133870",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "gsk\nGlaxoSmithKlinePakistanLimited\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nAugust28,2019\nPakistan\nUAN+9221111475725\nFax +922132314898\nwww.pk.gsk.com\nTheSecretary\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi-74000\nDisclosureofMaterialInformation\nResignationofMrAndrewAristidoufromtheBoardofGlaxoSmithklinePakistanLimited\nDear Sir,\nMr.AndrewAristidou,aNon-ExecutiveDirectorontheBoardofDirectorsofGlaxoSmithklinePakistan\nLimitedhasresignedfromtheBoardonaccountofhisnewbusinessengagements.\nTheBoardofDirectorsofGlaxoSmithklinePakistanLimited hasaccepted theresignationofMr.Andrew\nAristidou.\nYours sincerely,\nForandonbehalfofGlaxoSmithKlinePakistanLimited\nSyed Azeem Abbas Naqvi\nCompany Secretary\nCc:\nSecuritiesandExchangeCommissionofPakistan\nNICBuilding,63JinnahAvenue\nBlueArea,Islamabad-44000,Pakistan\nCentralDepositoryCompanyofPakistanLimited\nCDCHouse,99-B,Block“B”\nS.M.C.H.S,Main Shahra-e-Faisal,\nKarachi-74000",
+   "ocr_conf_mean": 0.9815,
+   "ocr_conf_min": 0.9467,
+   "n_lines": 34
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "gsk\nGlaxoSmithklinePakistanLimited\n35-Dockyard Road,\nWest Wharf,\nKarachi-74000,\nPakistan\nUAN+9221111475725\nAugust28,2019\nFax +922132314898\nwww.pk.gsk.com\nTheGeneral Manager\nPakistanStockExchange\nStock Exchange Building\nStockExchangeRoad\nKarachi\nRe:\nMaterial Information\nDearSir,\nPleasebeinformed thatinordertofillintheCasual VacancyduetoresignationofMr.AndrewAristidou\nfromtheBoardofDirectorsofGlaxoSmithklinePakistanLimited,itisdecidedbytheMembersofthe\nBoard to appoint Mr.Dmytro Olinyk, Vice President Finance for Emerging Market Central Unit,of\nGlaxoSmithklineplc,asNon-ExecutiveDirectorofGSKPakistanLimited.\nThisisforyourinformation and record.\nYourssincerely,\nGlaxdSmithKlinePakistanLimited\nSyedAzeemAbbasNaqvi\nCompanySecretary",
+   "ocr_conf_mean": 0.9825,
+   "ocr_conf_min": 0.9444,
+   "n_lines": 27
+  }
+ ]
+}

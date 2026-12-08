@@ -1,0 +1,49 @@
+{
+ "doc_id": "198195",
+ "ocr_version": 2,
+ "n_pages_total": 10,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Kohinoor \nTextile Mills \nLimited\nCorporate Briefing Session (CBS)\nFinancial Year 2022\n23rd Nov 2022",
+   "ocr_text": "Kohinoor\nTextile Mills\nLimited\nCorporate Briefing Session (CBS)\nKTV\nFinancialYear2022\nKohincorTextleMilsUmited\n23rd Nov 2022\n/ktml",
+   "ocr_conf_mean": 0.9576,
+   "ocr_conf_min": 0.7713,
+   "n_lines": 9
+  },
+  {
+   "page": 2,
+   "embedded_text": "KMLG - Current Structure \n(Saigol Family)\nKohinoor Maple Leaf Group\nKTML\nKohinoor Textile Mills Limited\nKohinoor Spinning\n(Gujar Khan)\nKTML\n(Rawalpindi)\nKTML\n(Raiwind Division)\nFamily holds 72.82% of KTML\nSpindles: 72,864\nAnnual Prod Capacity: 41 Million Kg Yarn \nSpindles: 85,680\nAnnual Prod Capacity: 42 Million meter fabric \nprocessing & 46.2 Million Kg of yarn at 3 shift per \nday per annum \nLooms: 288\nAnnual Production Capacity: 105 Million square \nmeters @ 60 picks/inch\nMLCL\nMaple Leaf Capital Limited\nKTML holds 82.92% of MLCL \nMLCFL\nMaple Leaf Cement Factory \nLimited\nKTML holds 56.51% MLCFL\nMLPL\nMaple Leaf Power \nLimited\nMLCFL holds 100% \nMLPL\nMLCL holds \n1.12% of \nMLCF",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "COMPANYPROFILE &\nPRINCIPAL\nBUSINESSACTNVTIES\nKohinoor Textile Mills Limited (\"The Company\") commenced Textile Operations in 1953 as a Private\nLimited Company and became a Public Limited Company in 1968.\nSPINNING\nWEAVING\nDIVISION\nDIVISION\nTV\nKohinoor Textile Mills Limited\nHOME\nPOWER\nPROCESSING\nDIVISION\nTEXTILES\nDIVISION\nDIVISION\nThe Company's spinning production facilities now comprise 158,544 ring spindles, 384 MvS spindles,\n2.712 open end rotors capable of spinning a wide range of yarn counts using cotton and Man-made\nfibers at Rawalpindi,Gujjar khan and 288 looms at Raiwind capable of weaving a wide range of greige\nfabrics. The processing facilities at the Rawalpindi unit are capable of dyeing and printing fabrics for the\nhome textile market. The stitching facilities produce a diversified range of home textiles for the export\nmarket. Both the dyeing and stitching facilities are being augmented to take advantage of greater\nmarket access. Fully equipped laboratory facilities for quality control and process optimization have\nbeen setup at all three sites.",
+   "ocr_conf_mean": 0.9567,
+   "ocr_conf_min": 0.6399,
+   "n_lines": 26
+  },
+  {
+   "page": 4,
+   "embedded_text": "Financial Review\nFinancials for the Year Ended \n30 June 2022",
+   "ocr_text": "Financial Review\nFinancials for the Year Ended\n30June 2022",
+   "ocr_conf_mean": 0.9752,
+   "ocr_conf_min": 0.9459,
+   "n_lines": 3
+  },
+  {
+   "page": 5,
+   "embedded_text": "",
+   "ocr_text": "Profit & L0ss - 2022 Vs. 2021\n45,000\n32%\n40,000\n35,000\n30,000\n25,000\n20,000\n15,000\n66%\n10,000\n82%\n62%\n69100\n94%\n186%\n72%\n21%\n868\n5,000\n90\nt08\n+99\nRevenue\nGP\nOP\nFinancecost\nPBT\nTaxation\nPAT\nCash Profit\nJun-22\nJun-21",
+   "ocr_conf_mean": 0.9597,
+   "ocr_conf_min": 0.5715,
+   "n_lines": 33
+  }
+ ]
+}

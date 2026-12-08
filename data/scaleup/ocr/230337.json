@@ -1,0 +1,16 @@
+{
+ "doc_id": "230337",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTECHEMICAL\nLOTTEChemical PakistanLtd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\n29 April 2024\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nCreditofFinalCashDividend(D-13)\nDear Sir,\nWe arepleased to informyou that thefinalcash dividend@Rs.1/-per share,i.e.10%\nfortheyearended31December2023hasbeencreditedelectronicallyintothe\ndesignatedbankaccountsoftheshareholdersoftheCompanyon29April2024.\nYours sincerely,\nIcuise\nFaisal Abid\nCompanySecretary",
+   "ocr_conf_mean": 0.9638,
+   "ocr_conf_min": 0.6831,
+   "n_lines": 20
+  }
+ ]
+}

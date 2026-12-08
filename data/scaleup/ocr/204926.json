@@ -1,0 +1,34 @@
+{
+ "doc_id": "204926",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCBBankLimited\nCompanySecretaryOffice\n6thFlor,MCBHouse\nMCB\n15MainGuberg,JailRoad\nLahore,Pakistan\nT:+924236041998-9\nE:corporate.affairs@mcb.com.pk\nPSX-100(5F)2023/20\nMarch30,2023\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchange Road\nKarachi\nDear Sir,\nSub:\nTextofAdvertisementPriortoPublication-CreditofFinalCashDividend(D-80)2022\nIn compliance with Rule No.5.6.9 (b)of Psx Rule Book,please find enclosed herewith the text of\nadvertisement that McBBank Limited(the“Bank\")intends topublish in respectof“CreditofFinal\nCash Dividend(D-80)2022\"of the Bank in the Daily“Business Recorderand the Daily“Jang”on\nMarch31,2023.\nYours sincerely,\nMuhammad Imran\nDepartmentHead\nCorporateAffairsDivision\nEncl:Asabove\nRegisteredOffice:MCBHouse,15MainGulberg,JailRoad,Lahore,Pakistan\nU:+9242111000 622 T:+924236041998-9 E: info@mcb.com.pk www.mcb.com.pk",
+   "ocr_conf_mean": 0.9716,
+   "ocr_conf_min": 0.9005,
+   "n_lines": 29
+  },
+  {
+   "page": 2,
+   "embedded_text": "The shareholders are informed that Final Cash Dividend (D-80) @ 60% \ni.e., PKR 6.00 per share as declared by MCB Bank Limited (the “Bank”) \nfor the year ended December 31, 2022, has been credited directly into \nthe respective bank accounts designated by shareholders who have \nprovided copies of their valid CNIC/ NICOP/ NTN/ Passport as well as \ncomplete details of IBAN (International Bank Account Number) \n(requisite information). \nAs per SECP regulations, the Bank has withheld the above mentioned \nFinal Cash Dividend (D-80) of shareholders who have not yet provided \nthe above mentioned requisite information. \n  \nFurther, Central Depository Company of Pakistan Limited (“CDC”) has \ndeveloped Centralized Cash Dividend Register (“CCDR”), as \neServices web portal which incorporates details pertaining to cash \ndividends; either paid, unpaid or withheld; by the listed companies. The \nCCDR helps to maintain history of dividends paid to shareholders by \nthe listed companies and provides access of all such information to the \nrespective shareholders. The web portal facilitates the shareholders of \nthe listed companies in retrieving details of cash dividends from \ncentralized register and using the same for their record purposes.\nShareholders may access CCDR via https://eservices.cdcaccess.com.pk. \nIn addition, the Dividend/Zakat & Tax Deduction Report can also be \nobtained directly from your Participant (Stock Broker) which has been \nprovided to them on their CDS terminals. Moreover, you will also receive \na copy of this report on your provided/registered email addresses.    \nIn case of non-receipt of dividend(s), the shareholder(s) may contact \nthe Share Registrar and Transfer Agent of the Bank through written \nrequest containing his/her Folio/CDC Account Number. The payment of \nwithheld dividend(s) will be made electronically within 15 days of \nreceiving the above mentioned requisite information.\nFarid Ahmad\nActing Company Secretary\nLahore \nMarch 31, 2023\nMCB Bank Limited\nCREDIT OF FINAL CASH \nDIVIDEND (D-80) 2022",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "MCB Bank Limited",
+   "ocr_text": "2022(D-80)/\nMCBBankLimited\n2022A315a\n800\n6CNIC/NICOP/NTN/GUKP\nBAN\n-URUSAI3\nK(D-80)/SECP\nSCCDR\nCR\n-UE CCDR  https:/leservices.cdcaccess.com.pkcil, >\n5\nSA\nMCB\nBankfor Life\n202331",
+   "ocr_conf_mean": 0.7366,
+   "ocr_conf_min": 0.5057,
+   "n_lines": 16,
+   "used_cls": true
+  }
+ ]
+}

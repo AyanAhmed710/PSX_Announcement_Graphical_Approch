@@ -1,0 +1,16 @@
+{
+ "doc_id": "123813",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "The Hub Power Company Ltd.\n11thFloor,OceanTower\nT+922135874677-86\nHUBCO\nBlock-9,Main Clifton Road\n+92 213583 9018\nF+92213587 0397\nKarachi, Pakistan\n27December2018\nPSX3191\nThe General Manager\nPakistanStockExchange Limited\nStockExchangeBuilding\nStockExchange Road\nKarachi.\nDear Sir,\nSubject:\nDisclosureofMaterial Information\nPursuanttoRegulation5.19.13(c)of theRuleBookofPakistanStockExchange Limited andSection96 of\nthe Securities Act, 2015, we would like toinform theStock Exchange that The Hub Power Company Limited\n(HUBcO)and ChinaPower InternationalPakistan Investment Ltd(CPIPIL)have agreed thevaluation and\nHUBCOnowintendstoincreaseitsshareholdinginChinaPower HubPower GenerationCompany(Private)\nLimited (CPHGC), through its wholly owned subsidiary, Hub Power Holdings Limited, from 26% to 47.5%.\nThe increase in shareholding will be subject to corporate and regulatory approvals in China and Pakistan.\nCPHGCis ajoint-venturebetweenHUBCOandCPIPiLtoset-upa2x660MWimportedcoal-basedPower\nPlant atHub,Balochistan.\nYouarerequested todisseminate theinformation to theMembers oftheExchangeaccordingly.\nYours sincerely,\nShaharyarNashat\nCompanySecretary\ncc:TheDirectorEnforcement,Securities and Exchange Commission ofPakistan,NiC Building,Islamabad\nhubpower.com\ntwenty years",
+   "ocr_conf_mean": 0.9828,
+   "ocr_conf_min": 0.9555,
+   "n_lines": 33
+  }
+ ]
+}

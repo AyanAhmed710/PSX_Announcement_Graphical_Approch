@@ -1,0 +1,16 @@
+{
+ "doc_id": "149001",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/200/2020\nJune 17,2020\nThe General Manager\nPakistan Stock Exchange Limited\nStock Exchange Building\nStock Exchange Road\nKarachi\nDear Sir\nSubject:\nAppointment of the Chairman\nWe have to inform you that Mr. Waqar Ahmed Malik has appointed as Chairman of the Board of\nDirectors w.e.f. June 17, 2020.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours truly\nUmar Shahzad\nActing CompanySecretary&\nHead of Legal Affairs\nCompany Secretary Office:\n4thFloor,Plot #18,NPT Building,F-8Markaz,Islamabad-Pakistan.\nPABX:+92512857424-39FaX:+92512857448SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9792,
+   "ocr_conf_min": 0.9527,
+   "n_lines": 22
+  }
+ ]
+}

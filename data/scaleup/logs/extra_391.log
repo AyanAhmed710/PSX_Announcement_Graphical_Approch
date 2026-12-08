@@ -1,0 +1,26 @@
+pool 6071 -> D:\PSX_Document_Description\data\scaleup\pool.csv
+file_type             image   pdf
+routed_by                        
+BARE_MATERIAL_INFO       12  1312
+DIVIDEND                246  1626
+EXEC_CHANGE             280  2074
+GENERIC_BOOK_CLOSURE      6   104
+MERGER_ACQUISITION        0   130
+OTHER_MATERIAL_INFO       6   275
+reused 0 OCR files and 0 labels
+copied 0, 381 files to fetch with 4 threads
+--- 100/381 files | failed 0 | ~9 min left
+--- 200/381 files | failed 0 | ~6 min left
+--- 300/381 files | failed 0 | ~2 min left
+download done: fetched 381, failed 0 []
+5525 already done, 381 to OCR with 6 workers
+--- 20/381 docs, ~44 min left
+--- 40/381 docs, ~42 min left
+--- 60/381 docs, ~45 min left
+--- 80/381 docs, ~46 min left
+--- 100/381 docs, ~49 min left
+--- 120/381 docs, ~47 min left
+--- 140/381 docs, ~44 min left
+--- 160/381 docs, ~46 min left
+--- 180/381 docs, ~42 min left
+--- 200/381 docs, ~36 min left

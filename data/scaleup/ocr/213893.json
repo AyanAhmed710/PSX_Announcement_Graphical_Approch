@@ -1,0 +1,24 @@
+{
+ "doc_id": "213893",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "BESTWAYCEMENTLIMITED\nBESTWAY\nELECTION OF DIRECTORS\nPursuanttothesection159(4)oftheCompaniesAct,2017,themembers\noftheCompanyareherebynotified thatthefollowingpersonshavefiled\nwith the Company,noticesof their intention to offer themselvesfor\nelection asDirectorsattheAnnual GeneralMeeting oftheCompany\nscheduledtobeheldonSeptember1,2023:\nSirMohammedAnwarPervez\n2.\nMr.ZameerMohammedChoudrey\n3.\nMr.DawoodPervez\nMuhammadIrfanAnwarSheikh\n4.\n5.\nMr.MohammedYounusSheikh\n6.\nMs.FauziaAhmad\nMr.HaiderZameerChoudrey\n8.M\n7.\nMr.Tariq Rashid\n9.\nSyedAsifShah\nSincethenumberofpersonswhohaveofferedthemselvestobeelected\narenotmorethanthenumberofdirectorsfixedunderSection159(1)of\ntheCompaniesAct,2017,theabovenamedpersonsshallbedeemedto\nhavebeenelectedattheforthcomingAnnual GeneralMeeting\nByOrderoftheBoard\nIslamabad\nHassan Niazi\nCompanySecretary\nAugust25,2023",
+   "ocr_conf_mean": 0.9731,
+   "ocr_conf_min": 0.8266,
+   "n_lines": 34
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "B\nBESTWAY\n2023459207\nS2\n-1\n3\n4\n-5\n-6\n8\n7\n-9\n1592017\n202325",
+   "ocr_conf_mean": 0.8281,
+   "ocr_conf_min": 0.5444,
+   "n_lines": 14
+  }
+ ]
+}

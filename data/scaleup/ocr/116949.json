@@ -1,0 +1,16 @@
+{
+ "doc_id": "116949",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "HBL\nHABIB BANK\nL\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nAugust 17,2018\nDear Sir,\nCompliance of Listing Regulation 5.6.1(d) of the Pakistan Stock Exchange Rule Book-Trading\nbyExecutive\nIncompliancewiththeRegulation5.6.1(d)ofthePakistanStockExchangeRuleBook,pleasenotethat\nMr.SunaibBarkat,SeniorManager,CorporateSecretariat hasinformed the CompanySecretarythat he\nhaspurchased sharesoftheBank.The detailsof thetransactionaregivenbelow:\nTransaction Date\nNo.of Shares\nRate\nNature\nFormofShares\nAugust16,2018\n500\n151.89\nPurchase\nElectronic\nTheinformationisbeingforwarded to thePakistanStockExchangefor dissemination to all concerned.\nYours faithfully,\nNeelofarHameed\nCompanySecretary\nHabib Bank Limited\nCorporateSecretariat\n(Registered Office)\n9thFloor,\nHabib Bank Tower,\nJinnah Avenue,Blue\nArea,Islamabad\nPhone 051-2270856\n051-2821183\nFax051-2872205\nwww.hbl.com",
+   "ocr_conf_mean": 0.9726,
+   "ocr_conf_min": 0.85,
+   "n_lines": 40
+  }
+ ]
+}

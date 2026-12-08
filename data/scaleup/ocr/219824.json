@@ -1,0 +1,16 @@
+{
+ "doc_id": "219824",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "fauji foods\nFFL/HO/CS/\nOctober 30,2023\nThe General Manager\nPakistan StockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad,\nKarachi.\nRESIGNATIONBYADIRECTOR\nDear Sir,\nWehavetoinformyou thatMs.TaniaShahidAidrushasresignedfrom theBoard\nofDirectorsofFaujiFoodsLimitedwitheffectfromOctober23,2023.\nYou may please inform TRE Certificate Holders of the Exchange accordingly.\nYours Sincerely,\nBrig Hamid Mahmood Dar (Retd)\nCompanySecretary\n+92-42-37136315\nHeadOffice:42CCA,ExParkView,DHAPhase-VIl,Lahore.\n+92-42-37136316\nwww.faujifoods.com\n+92-42-37136317",
+   "ocr_conf_mean": 0.9801,
+   "ocr_conf_min": 0.8452,
+   "n_lines": 21
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "123266",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "gsk\nGlaxoSmithKlinePakistanLimited\n35-Dockyard Road,\nWestWharf,\nKarachi-74000,\nPakistan\n7 December 2018\nUAN +92 21 111 475 725\nFax+922132314898\nwww.gsk.com.pk\nTheGeneral Manager\nPakistanStock Exchange\nStock Exchange Building\nStockExchangeRoad\nKarachi\nRe:\nMaterial Information\nDear Sir,\nPlease be informed that in order to fill up the Casual Vacancy, it is decided by the Members of the\nBoard to appoint Ms. Maheen Rahman, Chief Executive Officer, of Alfalah GHP Investment\nManagement,asIndependent Directorof GSKPakistanLimited.\nThisisforyourinformation andrecord.\nYours sincerely,\nGlaxoSmithKlinePakistanLimited\nSyedAzeemAbbasNaqvi\nCompany Secretary",
+   "ocr_conf_mean": 0.9789,
+   "ocr_conf_min": 0.9468,
+   "n_lines": 26
+  }
+ ]
+}

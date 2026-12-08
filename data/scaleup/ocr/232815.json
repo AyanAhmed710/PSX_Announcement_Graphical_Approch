@@ -1,0 +1,16 @@
+{
+ "doc_id": "232815",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": " pk.gsk.com\nGSK\nGlaxoSmithKline\nPakistanLimited\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nPakistan\nJune 10,2024\nT+9221111475725\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStock Exchange Road,\nKarachi\nDear Sir/Madam,\nRESIGNATIONOFCOMPANYSECRETARY\nWewould Like toinform you thatMr.Agha SalmanTaimur has resigned as the CompanySecretary\nof GlaxoSmithKline Pakistan Limited w.e.f. June 06,2024.We will intimate the new appointment\nin due course.\nYou may please inform the TREC Holders of the Exchange accordingly.\nYours sincerely,\nGlaxoSmithKlinePakistanLimited\nErumShakirRahim\nChiefExecutiveOfficer\nRegistered inPakistan,registrationno.K-304of 1948-49.",
+   "ocr_conf_mean": 0.9833,
+   "ocr_conf_min": 0.9571,
+   "n_lines": 26
+  }
+ ]
+}

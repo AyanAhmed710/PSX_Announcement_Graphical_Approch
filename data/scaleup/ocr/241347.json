@@ -1,0 +1,33 @@
+{
+ "doc_id": "241347",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCBBankLimited\nCompanySecretaryOffice\n6thFloor,MCBBuilding，\nMCB\n15-Main Gulberg,JailRoad\nLahore,Pakistan\nT:+924236041998-9\nE:corporate.affairs@mcb.com.pk\nPSX-100(5F)2024/57\nOctober29,2024\nGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nSub:\nTextofAdvertisementPriortoPublication-PlacementofThirdQuarterlyFinancial\nStatementsonWebsiteoftheBank\nIn compliancewithRuleNo.5.6.9(b)ofPSXRuleBook,please findenclosed herewiththe textof\nadvertisementthatMCBBankLimited intendstopublishinrespectof\"PlacementofThirdQuarterly\nFinancial Statements onWebsiteof the Bank”in theDaily“Business Recorder”and theDaily“Jang”\non0ctober30,2024.\nYours sincerely,\nMuhammadImran\nSVP/DepartmentHead\nCorporateAffairsGroup\nEncl:Asabove\nRegisteredOffice:MCBBuilding,15-MainGulberg,JailRoad,Lahore,Pakistan\nU:+9242111000622T:+924236041998-9E:info@mcb.com.pkwww.mcb.com.pk",
+   "ocr_conf_mean": 0.9779,
+   "ocr_conf_min": 0.9318,
+   "n_lines": 30
+  },
+  {
+   "page": 2,
+   "embedded_text": "Placement of Third Quarterly Financial \nStatements on Website of the Bank\nThird Quarterly Financial Statements of MCB Bank Limited (the “Bank”) \nfor the period ended September 30, 2024, have been placed on Bank’s \nwebsite and are accessible from the link i.e.\nhttps://www.mcb.com.pk/assets/documents/Third-Quarter-Report-2024.pdf\nShareholders are requested to kindly visit Bank’s website for reviewing \nthe Third Quarterly Financial Statements.\nIf a shareholder wishes to have a printed copy of the said Financial \nStatements, he/she can obtain it through a written request to the \nundersigned at Registered Office, MCB Building, 6th Floor, 15-Main Gulberg, \nJail Road, Lahore. The requested printed copy will be sent to his/her \nregistered address free of cost within one week of the receipt of request.\nMCB Bank Limited\nLahore \nOctober 30, 2024\nFarid Ahmad                                                         \nCompany Secretary",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "MCB Bank Limited\nhttps://www.mcb.com.pk/assets/documents/Third-Quarter-Report-2024.pdf",
+   "ocr_text": "V202430\nhttps://www.mcb.com.pk/assets/documents/Third-Quarter-Report-2024.pdf\n15\nMCB\nBankforLife\n2024130",
+   "ocr_conf_mean": 0.8756,
+   "ocr_conf_min": 0.6306,
+   "n_lines": 6
+  }
+ ]
+}

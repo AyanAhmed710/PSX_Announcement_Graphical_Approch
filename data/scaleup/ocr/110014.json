@@ -1,0 +1,16 @@
+{
+ "doc_id": "110014",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/MEA/0544\n15February2018\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchange Road\nKarachi\nCOMPLIANCEWITHREGULATIONS5.6.1.(d)and5.19.15\nDear Sir,\nIn accordancewith the aboveRegulationsof thePakistanStockExchangeLimited,wewould like to\ninform you the following transaction(s)in the shares of Bank Alfalah Limited(\"the Bank\")as\nnotifiedtousbytheExecutiveoftheBank:\nDetailofTransaction(s)\nNature\nName\nNo.of\nRate\nFormof\nDate\n(Sale/\nRemarks\nshares\n(Rs.)\nshares\nPurchase)\nThrough stock\nMr.FakharAhmad\n14/02/2018\nSale\n25,000\n49.00\nCDC\nbroker\nYours truly,\nMian EjazAhmad\nCompanySecretary\nB.A.Building,1.1.ChundrigarRoad,Karachi-74000,Pakistan.\nT:+92(21)32414030-10UAN:+92(21)111777786F:+92(21)32461275P.0.Box6773bankalfalah.com",
+   "ocr_conf_mean": 0.9814,
+   "ocr_conf_min": 0.9195,
+   "n_lines": 39
+  }
+ ]
+}

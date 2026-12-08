@@ -1,0 +1,34 @@
+{
+ "doc_id": "114502",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE\nLOTTE CHEMICAL)\nJPAKISTAN LTD\n14 May 2018\nTheGeneralManager\nPakistan Stock Exchange Limited\nStockExchangeBuilding\nStock Exchange Road\nKarachi.\nPrior Intimation of Notice to Members for Credit of Final Cash Dividend\nDear Sir,\nIn accordance with the clause 5.6.4 (b) of the Rule Book of the Exchange, please find\nenclosed herewith notice to the members of Lotte Chemical Pakistan Limited in respect\nof \" Credit of Final Cash Dividend\", to be published in newspapers on 15 May 2018.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours sincerely,\nlCuseX\nFaisal Abid\nCompany Secretary\nEncls:as above\nAl-Tijarah Centre,14th Floor,32/1-A,Main Shahrah-e-Faisal Block 6,P.E.C.H.S.,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4",
+   "ocr_conf_mean": 0.9604,
+   "ocr_conf_min": 0.7141,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "CREDITOFFINALCASH DIVIDEND\nThe shareholdersof LotteChemicalPakistan\ndividendfortheyearended31\nprovidedtheirvalidCNiCsandcompletebank\nAccordingly,shareholdersarerequestedtocontact\nAssociates (Pvt)Ltd or their respective CDC\nIBANbyfillingtheformavailableattheCompany's\nhasbeencreditedthroughelectronicmodedirectly\nintothedesignatedbankaccountofthe\nshareholderswhohavesubmittedtheirvalid\nComputerized National IdentityCard(CNiC)and\nIncompliancewiththerequirementsofCompanies\ntheCompany'sShareRegistrarM/sFamco\nInvestoraccountservices(as\nalongwithcopyoftheirvalid\nCompanySecretary\nLOTTECHEMICALJPAKISTANLTD\nInternational BankAccountNumber(iBAN).\nFaisal Abid\nwebsitewww.lottechem.pk\ndetails,includingIBAN.\nthecasemaybe)\nparticipant/CDC\n15May2018\nfinalcash\nKarachi",
+   "ocr_conf_mean": 0.9788,
+   "ocr_conf_min": 0.9288,
+   "n_lines": 26,
+   "used_cls": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "otte\n201815\n6\n5\nLOTTECHEMICALJPAKISTANLTD\n2017\n了证\nwww.lottechem.pk\nU2017\n？",
+   "ocr_conf_mean": 0.7924,
+   "ocr_conf_min": 0.5113,
+   "n_lines": 10,
+   "used_cls": true
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "192909",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": " pk.gsk.com\nGSK\nGlaxoSmithKline\nPakistanLimited\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nSeptember28,2022\nPakistan\nT+9221111475725\nTheGeneralManager\nPakistanStockExchange\nStockExchangeBuilding\nStockExchange Road\nKarachi\nRe:\nMaterialInformation\nDear Sir,\nPleasebeinformed thatinordertofill inthecasual vacancyduetoresignationof Mr.MarkDawson\nfromtheBoardofDirectorsofGlaxoSmithklinePakistanLimited,itisdecidedbytheMembersofthe\nBoard to appoint Mr. Simon Foster, MEA Cluster Lead, Primary and Small Molecules Manufacturing,\nofGlaxoSmithkline,as Non-Executive Director of GSK PakistanLimited,with effect from 28\nSeptember2022.\nThisisforyourinformationandrecord.\nYours sincerely,\nGlaxoSmithklinePakistanLimited\nMehar-e-darakshalAmeer\nCompany Secretary\nCc:\nSecuritiesandExchangeCommissionofPakistan\nNICBuilding,63JinnahAvenue\nBlueArea,Islamabad-44000,Pakistan\nRegistered inPakistan,registrationno.K-304of1948-49.",
+   "ocr_conf_mean": 0.9803,
+   "ocr_conf_min": 0.9406,
+   "n_lines": 33
+  }
+ ]
+}

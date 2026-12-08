@@ -1,0 +1,16 @@
+{
+ "doc_id": "190116",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "UBL\nwhereyou come first\nSecretary'sDepartment\nUBL/ChangeofCFO-AAS/PSX/22\n29 July 2022\nTheGeneralManager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi.\nDear Sir,\nAppointmentofChiefFinancialOfficer(CFO)\nThisis toinformyou thatMr.ArifAkmal Saifie hasbeen appointed as ChiefFinancial Officer(CFO)\nofUnitedBankLimitedw.e.f.1stAugust2022inplaceofMr.AameerKarachiwalla.\nYours faithfully\nAqeelAhmedNasir\nCompanySecretary&\nChief Legal Counsel\nC.C to:\nTheCommissioner,Enforcement&MonitoringDivision,SECP,Islamabad\nUnited BankLimited\nUBLHeadOffice,l.l.ChundrigarRoad,KarachiPakistan.\n111-825-888www.ubidigital.comUBLUnitedBankLtd/",
+   "ocr_conf_mean": 0.9691,
+   "ocr_conf_min": 0.8508,
+   "n_lines": 23
+  }
+ ]
+}

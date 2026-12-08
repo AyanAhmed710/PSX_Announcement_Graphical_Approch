@@ -1,0 +1,32 @@
+{
+ "doc_id": "274795",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "@ pk.gsk.com\nGSK\nApril 22, 2026\nGlaxoSmithkline\nThe General Manager\nPakistanLimited\n35-DockyardRoad,\nPakistanStockExchangeLimited\nWestWharf,\nKarachi-74000,\nPakistan StockExchangeBuilding\nPakistan\nStock Exchange Road\nT+9221111475725\nKarachi.\nSubject:Newspaper Clippings RegardingNotice of Change of BookClosureDate\nDear Sir,\nWe enclose herewith copies (English & Urdu) of theNotice of Change in Company's book\nClosure dates thatwaspublished in the newspaper onApril 22,2026.\nKindly share this information with TRE Certificate holders of the Exchange.\nThanking you,\nForandonbehalfof\nGlaxoSmithKlinePakistanLimited\ne\nHinaMir\nCompany Secretary\nRegisteredinPakistan，registrationno.K-304of1948-49",
+   "ocr_conf_mean": 0.9811,
+   "ocr_conf_min": 0.9462,
+   "n_lines": 27
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "BR-EPAPER\nAPR22,2026\nGSK\nGlaxoSmithklinePakistan Limited\nChange inClosureofShareTransferBooks\nThis is to inform you that the share transfer books of the\nCompanywillremainclosedfromApril25,2026toApril30,2026\n(bothdays inclusive).Transfersreceived inorderattheofficeof\nCompany's Registrar,M/s.CDCShare RegistrarServices Limited\nsituated atCDCHouse,99-B,BlockBS.M.C.H.S.MainShahrahe\nFaisal,Karachi-74400bythecloseofbusinessonApril24,2026,\nwillbetreatedasbeingintimeforthepurposesofentitlementof\ntransfers.\nKarachi\nMs.Hina Mir\nDated:April22,2026\nCompanySecretary",
+   "ocr_conf_mean": 0.9738,
+   "ocr_conf_min": 0.9393,
+   "n_lines": 17
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "GSK\n3020225\nA（）F2026\nB\n20262474400\nUAE\n2026222",
+   "ocr_conf_mean": 0.7273,
+   "ocr_conf_min": 0.5395,
+   "n_lines": 7
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "doc_id": "239752",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Ghani Glass Limited\n39-L,ModelTownExt.Lahore,\nPakistan,54700.\n+92-42-111-949949,\nwww.ghaniglass.com\nNo.GGL/PSX/2024/14\nOctober16,2024\nThe General Manager\nPakistanStockExchangeLimited\nFax:021-111-573-329\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nMaterialInformation\nAsrequiredunderSection96and131oftheSecuritiesAct,2015and Clause5.6.1ofthe\nRule Bookof thePsx(disclosureofmaterial information to theexchange),thisis to\ninform thatfor thereasonsofrepair andmaintenance,oneof thefurnaceofPharma\nGlassatourKarachiplanthasbeenshutdown.\nYoumayplease inform theTRE Certificateholdersof the Exchange accordingly.\nYours Sincerely,\nH\nHafizMuhammad Imran Sabir\nCompanySecretary\nCc:TheDirectorEnforcementDivision,SECP,Islamabad",
+   "ocr_conf_mean": 0.9764,
+   "ocr_conf_min": 0.9227,
+   "n_lines": 25
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "DISCLOSUREFORMINTERMSOFSECTION96AND131OFTHESECURITIESACT,2015\nNameoftheCompany:GhaniGlassLimited\nDateofReport:October16,2024\nNameoftheCompanyasspecifiedinMemorandum:GhaniGlassLimited\nCompany'sregistered office:40-L,ModelTownExtension,Lahore\nContactInformation:042111949949\n\"This is to inform that for the reasons of repair and maintenance, one of the furnace of\nPharmaGlassatourKarachiplanthasbeenshutdown\"\nForandonbehalfofGhaniGlassLimited\nH\nHafizMuhammadImranSabir\nCompanySecretary",
+   "ocr_conf_mean": 0.9532,
+   "ocr_conf_min": 0.7138,
+   "n_lines": 12
+  }
+ ]
+}

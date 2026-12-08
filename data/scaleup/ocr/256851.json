@@ -1,0 +1,16 @@
+{
+ "doc_id": "256851",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "HBL\nASSETMANAGEMENTLTD.\nJuly 23,2025\nThe General Manager\nPakistanStockExchangeLimited,\nStockExchangeBuilding,\nStockExchange Road,\nKarachi-74000\nDear Sir,\nSubject:CreditofInterimCashDividend\nHBLGROWTHFUNDCLASSA(HBLGF'A)\nWearepleasedtoinformyouthattheinterimcashdividendfortheyearendedJune\n30,2025hasbeencreditedelectronicallyintothedesignatedbankaccountsofthe\nunitholdersofthefundonJuly21,2025.Thefundhashoweverwithheld the\ndividendsofthoseunitholderswhohavenotyetprovidedIBANnumbersand/or\nvalid copy of CNICs to theCompany.\nYoumaypleaseinform theTRECertificateHoldersof the exchange accordingly.\nYours sincerely,\nNoman Qurban\nCFO&CompanySecretary\nHBL Asset Management Linited\nHead Office\n7th Floor\nEmeraldTower\nC-19 Block-5,\nMain Clifton Road\nClifton,Karachi\nUAN (021) 111-425-262\nFax(021)35168455\nwww.hblasset.com",
+   "ocr_conf_mean": 0.9639,
+   "ocr_conf_min": 0.9038,
+   "n_lines": 30
+  }
+ ]
+}

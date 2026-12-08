@@ -1,0 +1,25 @@
+{
+ "doc_id": "123142",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "淘\nUnilewer\nUnileverPakistanFoodsLimited\nAvariPlaza,FatimaJinnahRoad,Karachi-75530\nCREDITOFTHIRDINTERIMDIVIDEND\nShareholdersoftheCompanyareherebyinformedthatThirdInterimDividend\nfortheyearending31December2018@Rs.55pershare(550%)hasbeen\ncreditedthroughelectronicmodedirectlyintothedesignatedbankaccountsof\ntheshareholderswhohavesubmittedtheirInternationalBankAccount\nNumbers.\nInordertocomplywiththerequirementofSection242oftheCompaniesAct\n2017andsubsequentnotificationthroughSRO1145(1)2017ofSecurities&\nExchangeCommissionofPakistan,theCompanyhaswithhelddividendofthose\nshareholderswhostillhaven'tprovidedtheircompletebankdetailsincluding\nIBAN.\nAccordingly,shareholdersareadvisedtocontacttheCompany'sShare\nRegistrars,M/sCentralDepositoryCompanyofPakistanLimited,ShareRegistrar\nDepartment,CDCHouse,99-B,Block\"B\",S.M.C.H.S.,Main Shahra-e-Faisal,\nKarachi-74400alongwithcopyoftheirvalidCNiCandcompletebankdetails\nincludingIBANforreleaseoftheirentitlement.\nKarachi\nAMANGHANCHI\nNovember30,2018\nCompanySecretary\nPROMETHEUS",
+   "ocr_conf_mean": 0.9813,
+   "ocr_conf_min": 0.8389,
+   "n_lines": 25
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Unilever\n75530\n5520\n(550%)\n2422017\nU1145（1)2017\n1\n-U744005B\"99-B\n201830\nPROMETHEUS",
+   "ocr_conf_mean": 0.801,
+   "ocr_conf_min": 0.5262,
+   "n_lines": 10,
+   "used_cls": true
+  }
+ ]
+}

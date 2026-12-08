@@ -1,0 +1,32 @@
+{
+ "doc_id": "227705",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "UKAS\nUKAS\nSGS\nASSTEMENT\nSGS\nMASASTMNT\n0005\n0005\nNational Clearing Company\nISO27001Certified\nISO22301Certified\nNCCPL/OPS/MAR-24/18\nMarch 19,2024\nMr.FarrukhHussainKhan\nChiefExecutiveOfficer\nPakistan StockExchangeLimited(\"PSX\")\nStock ExchangeBuilding,\nStock Exchange Road,\nKarachi.\nNOTICEFORDECLARATIONOFUNPAIDRIGHTSECURITY\nELIGIBLEFORCLEARING,SETTLEMENT&RISKMANAGEMENTTHROUGHNCSS\nDear Sir,\nPlease find attachedNotice on theabove subject.Werequestyou to circulate a copy oftheNotice toall\nTRECHoldersofthePakistanStockExchange atyourearliest.\nWithkind regards\nMuhammadAsif\nGM/HeadofOperations\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8thFloor,StockExchangeBuilding,StockExchangeRoadKarachi74000Pakistan.\nTel:(92-21)32460811-19Fax:(92-21)32460827Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9483,
+   "ocr_conf_min": 0.5053,
+   "n_lines": 30
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "UKAS\nUKAS\nSGS\nASSGEANT\nSSEMEN\nSGS\n0005\n0005\nNational Clearing Company\nISO 27001 Certified\nISO 22301Certified\nNCCPL/OPS/MAR-24/17\nMarch19,2024\nToAll ClearingMembers\nNOTICEFORDECLARATION'OFUNPAIDRIGHTSECURITY\nELIGIBLEFORCLEARING,SETTLEMENT&RISKMANAGEMENTTHROUGHNCSS\nNotice is hereby given thatNational Clearing Company of Pakistan Limited declares Unpaid Right as\nspecifiedin the appendedtable(annexure attached),eligibleforthe clearing,settlement andriskmanagement\nthroughNational Clearing&SettlementSystem(NCSS\").Please ensure theprovisionof trade feedfor the\nsaidsecurityeffectivefrom the date specifiedin theappended table:\nDate of\nLast date of\nSecurity Name\nLast date of\ncommencement of\nTrading\nSettlement\nTradingat Exchange\nIMAGEPAKISTANLIMITED\n25-03-2024\n16-04-2024\n18-04-2024\nWithkind regards,\nMuhammad Asif\nGM/HeadofOperations\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\ngthFloor,StockExchangeBuilding,StockExchangeRoad,Karachi-74000Pakistan.\nTel:(92-21)32460811-19Fax:(92-21)32460827Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9562,
+   "ocr_conf_min": 0.5121,
+   "n_lines": 38
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "E\nBN\nNISI\n'ON'S",
+   "ocr_conf_mean": 0.8734,
+   "ocr_conf_min": 0.7374,
+   "n_lines": 4
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "doc_id": "281695",
+ "ocr_version": 2,
+ "n_pages_total": 218,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "BORN\nPIONEER\nTO\nA N N U A L R E P O R T 2 0 2 6",
+   "ocr_text": "BORN\nTO\nPIONEER\nANNUAL REPORT 2026\nPIONEER\nCEMENT",
+   "ocr_conf_mean": 0.9676,
+   "ocr_conf_min": 0.8578,
+   "n_lines": 6
+  },
+  {
+   "page": 2,
+   "embedded_text": "1\nAnnual Report 2026\nAt Pioneer Cement, progress is never static. It is a continuous journey of \nrising above challenges, evolving with change and building with purpose. \n“Born to Pioneer” represents this enduring spirit, the determination to \nmove forward, embrace new possibilities and create a stronger foundation \nfor the future. \nThe cover captures this journey through its dynamic cement-inspired \nform. Emerging from a single strong foundation, the textured lines rise \nand expand towards new horizons, symbolizing growth, resilience and \ncontinuous evolution. Each line contributes to a larger structure, reflecting \nhow collective strength, experience and ambition come together to drive \nprogress. The distinctive red line traces a clear upward path - a symbol of \ndirection, confidence and the courage to move beyond convention. \nThis Annual Report reflects a period of renewed momentum and purposeful \nadvancement. Evolution does not mean leaving behind the foundations \nthat shaped us. It means building upon them, combining experience \nwith fresh thinking, strength with agility and ambition with responsibility. \nReflecting renewed momentum and purposeful advancement, this Annual \nReport reinforces Pioneer Cement’s commitment to operational excellence, \nresponsible growth and transforming possibilities into lasting progress.\nBORN TO \nPIONEER",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "2\nPioneer Cement Limited (PIOC) Annual Report 2026 covers the reporting period from \nJuly 1, 2025, to June 30, 2026. All performance-related data and operational disclosures \npertain strictly to PIOC and do not include information for its holding or associated \ncompanies, except where explicitly mandated by legal and corporate regulations. The \nreport is structured to present a comprehensive overview of the Company’s operations, \nbeginning with core business activities, risk management frameworks, and corporate \ngovernance structures, followed by the Board of Directors’ Report and the Chairman’s \nReview outlining performance and strategic direction. Performance and future outlook \nare reported across economic, social, and environmental dimensions to capture \nboth financial and non-financial operations. All economic, social, and environmental \ninformation presented in this report relates exclusively to the activities and operations \nof Pioneer Cement Limited.\nABOUT THE \nREPORT",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "3\nAnnual Report 2026",
+   "ocr_text": "ab",
+   "ocr_conf_mean": 0.5571,
+   "ocr_conf_min": 0.5571,
+   "n_lines": 1
+  },
+  {
+   "page": 5,
+   "embedded_text": "4\n17\n113\nORGANIZATIONAL \nOVERVIEW AND EXTERNAL \nENVIRONMENT\nANALYSIS OF THE FINANCIAL \nINFORMATION \n54\nRISKS AND \nOPPORTUNITIES\n59\nCORPORATE SOCIAL \nRESPONSIBILITY \n44\nSTRATEGY AND \nRESOURCE  ALLOCATION\n68\nGOVERNANCE",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

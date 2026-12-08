@@ -1,0 +1,24 @@
+{
+ "doc_id": "116710",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Ghani\nGhani GlassLimited\n39-L,ModelTownExt.,Lahore,\nPakistan,54700.\n+92-42-111949949,\nwww.ghaniglass.com\nNo.GGL/PSX/2018/15\nAugust 9, 2018\nThe General Manager\nPakistanStockExchangeLimited\nFax:021-111-573-329\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nMaterial Information\nAsrequiredunderSection96and 131of theSecuritiesAct,2015and Clause5.6.1of the\nRuleBook of thePsx(disclosure ofmaterial information totheexchange),we are\npleased toinformthatwiththeblessingsofALLAHSubhanaho-wa-taala,Furnaceoffloat\nline1oftheCompanyhavingproductioncapacityof450tonsperday(extendableupto\n500tonsperday)atourPlantsituatedat29-KMLahoreSheikhupuraRoadhasbeen\nsuccessfullyfired.\nYou may please inform theTRE Certificate holders of the Exchange accordingly.\nYours Sincerely,\nHafizMuhammadImranSabir\nCompany $ecretary\nCc:TheDirectorEnforcementDivision,SECP,Islamabad",
+   "ocr_conf_mean": 0.9782,
+   "ocr_conf_min": 0.9405,
+   "n_lines": 27
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "DISCLOSUREFORMINTERMSOFSECTION96AND131OFTHESECURITIESACT,2015\nNameoftheCompany:GhaniGlassLimited\nDateof Report:August9,2018\nName of the Company as specified in Memorandum:Ghani Glass Limited\nCompany'sregisteredoffice:40-L,ModelTown,Lahore\nContactInformation:042111949949\n\"we are pleased to inform that with the blessings of ALLAH Subhanaho-wa-\ntaala,Furnaceoffloatline1of theCompanyhavingproductioncapacityof450 tonsper\nday(extendableupto500tonsperday)atourPlantsituatedat29-KMLahore\nSheikhupura Road has been successfully fired\"\nForandonbehalfofGhaniGlassLimited\nMa\nH\nHafizMuhammadImranSabir\nCompany/Secretary",
+   "ocr_conf_mean": 0.9478,
+   "ocr_conf_min": 0.7026,
+   "n_lines": 15
+  }
+ ]
+}

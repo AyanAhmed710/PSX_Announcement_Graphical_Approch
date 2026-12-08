@@ -1,0 +1,16 @@
+{
+ "doc_id": "158236",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "fauji foods\nFFL/HO/CS/\nDecember07,2020\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nSubjeCt:RESIGNATIONBYTHECOMPANYSECRETARY\nDear Sir,\nWe have to inform you that Lt Col Ishrat Ullah Khan Niazi (Retd) has resigned as\nCompanySecretary of theCompany onNovember 27,2020.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours Sincerely,\nATIFALMAS\nCorporate Officer\n+92-42-37136315\nwww.faujifoods.com\nHeadOffice:42CCA,ExParkView,DHAPhaseVI,Lahre.\n+92-42-37136316\n+92-42-37136317",
+   "ocr_conf_mean": 0.9834,
+   "ocr_conf_min": 0.8554,
+   "n_lines": 21
+  }
+ ]
+}

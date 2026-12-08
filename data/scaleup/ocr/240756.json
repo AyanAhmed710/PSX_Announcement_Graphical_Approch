@@ -1,0 +1,50 @@
+{
+ "doc_id": "240756",
+ "ocr_version": 2,
+ "n_pages_total": 26,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "1\nwww.systemsltd.com\nINVESTOR’S\nBRIEFING\n9M 2024\nDated: 25th October 2024",
+   "ocr_text": "systems\nINVESTOR'S\nBRIEFING\n9M2024\nDated: 25th October 2024\nwww.systemsltd.com",
+   "ocr_conf_mean": 0.9808,
+   "ocr_conf_min": 0.9669,
+   "n_lines": 6
+  },
+  {
+   "page": 2,
+   "embedded_text": "2\nAgenda\n2\n4\n5\nSystems Limited -\nAt a glance\nKey Facts & \nMarket Overview\nStrategic Plan \n& Way Forward\nFinancial \nPerformance\nESG\nQ&A",
+   "ocr_text": "systems\nAgenda\n2\n3\n4\nKey Facts &\nStrategic Plan\nFinancial\nSystems Limited -\nAt a glance\nMarket Overview\n&WayForward\nPerformance\n5\nESG\nQ&A",
+   "ocr_conf_mean": 0.9948,
+   "ocr_conf_min": 0.9856,
+   "n_lines": 16
+  },
+  {
+   "page": 3,
+   "embedded_text": "3\nAt a glance\nSystems Limited is a leading global \ndigital transformation IT consulting and \nservices provider, boasting a global \nteam of over 7000 innovative \nminds. We pioneer the creation of \ncutting-edge enterprise solutions, \nshaping our clients' digital footprint for \nenduring growth and profitability. Our \nardor lies in tailoring scalable, efficient \nproducts and services to surmount \ncustomer challenges. Our people stand \nas both our pledge and strategy for \nsteering worldwide digital engagement. \nAs tech service experts, we foster open \nidea exchange, fueling our \nadvancement and proficiency through \nstrategic investments in\nour team.\nSpecialization\nDigital\nData & AI\nCloud\nIndustry Focus\nTelco\nBFSI\nPharma\nRetail & CPG\nGovernment",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "4\n4\nKey Stats & Market \nOverview",
+   "ocr_text": "systems\nKey Stats & Market\nOverview",
+   "ocr_conf_mean": 0.9808,
+   "ocr_conf_min": 0.9526,
+   "n_lines": 3
+  },
+  {
+   "page": 5,
+   "embedded_text": "5\n5\nStrong QoQ Performance\nQ2-24\nQ3-24\nQ3-23\nAmount\n%age\nAmount\n%age\n15,829\n17,286\n14,145\n1,457\n9%\n3,142\n22%\n12,230\n12,907\n10,149\n677\n6%\n2,758\n27%\nAmount\n3,599\n4,379\n3,995\n%age\n23%\n25%\n28%\nAmount\n1,874\n2,360\n2,108\n%age\n12%\n14%\n15%\n171\n186\n179\n15\n9%\n7\n4%\n18\n18\n61\n0\n0%\n-43\n-70%\nAmount\n2,323\n2,728\n2,616\n%age\n13%\n16%\n18%\nAmount\n1,889\n2,430\n1,980\n%age\n12%\n14%\n14%\nAmount\n1,672\n2,189\n1,853\n%age\n11%\n13%\n13%\n5.73\n7.49\n6.36\n1.76\n31%\n1.13\n18%\nQ2-24\nQ3-24\nQ3-23\nAmount\n%age\nAmount\n%age\n56.9\n62.1\n48.6\n5.2\n9%\n13.5\n28%\n44.0\n46.4\n34.9\n2.4\n5%\n11.5\n33%\n12.9\n15.7\n13.7\n2.8\n22%\n2.0\n15%\n6.7\n8.5\n7.2\n1.7\n26%\n1.2\n17%\n8.4\n9.8\n9.0\n1.4\n17%\n0.8\n9%\n6.8\n8.7\n6.8\n1.9\n29%\n1.9\n28%\n6.0\n7.9\n6.4\n1.8\n31%\n1.5\n23%\n$ Rate (Avg.)\n278.03\n278.31\n290.96\n EBITDA\n Profit before tax\n Profit after tax\nVariance\nVs. SPLY\n Revenue\n Cost of Revenue\n Gross Profit\n Operating Profit\n EPS \nUS $ (Millions)\n Description\nActual\nActual\nActual\nVs. Q2 - 2024\n18%\n Profit after tax\n516\n31%\n336\n112\n4%\n Profit before tax\n542\n29%\n450\n23%\n Other Income\n Share of loss from associate\n EBITDA\n404\n17%\n384\n10%\n Operating Profit\n485\n26%\n252\n12%\n Revenue\n Cost of sales\n Gross Profit\n781\n22%\nPKR (Millions)\n Description\nVariance\nActual\nActual\nActual\nVs. Q2 - 2024\nVs. SPLY",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

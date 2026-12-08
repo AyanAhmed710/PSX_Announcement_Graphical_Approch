@@ -1,0 +1,16 @@
+{
+ "doc_id": "280711",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "FFL/HO/CS/\nfauji foods\nAugust 04, 2026\nThe General Manager\nPakistan Stock Exchange Limited\nStock Exchange Building\nStock Exchange Road,\nKarachi.\nRESIGNATIONBYADIRECTOR\nDear Sir,\nWe hereby inform you that Lt Gen Ali Amir Awan, Hl(M) (Retd) has resigned from the Board of\nDirectors of Fauji Foods Limited with effect from August 03, 2026.\nYou may please inform TRE Certificate Holders of the Exchange accordingly.\nYours Sincerely,\nBrig Naveed Azam Cheema (Retd)\nCompany Secretary\n Head Office: 42 CCA, Ex Park View DHA Phase VIll, Lahore\n+92-42-37136315-17\nwww.faujifoods.com",
+   "ocr_conf_mean": 0.9847,
+   "ocr_conf_min": 0.9566,
+   "n_lines": 19
+  }
+ ]
+}

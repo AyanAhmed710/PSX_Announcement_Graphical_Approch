@@ -1,0 +1,32 @@
+{
+ "doc_id": "277520",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/CA/D-34\n20thMay2026\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir,\nNewspaperclippings-Creditofinterimcashdividendforthequarterended31stMarch2026\nWe enclose newspaper clippings in respect of the subject matter,published todayi.e.2othMay\n2026,in daily“BusinessRecorder”and“Express”,in theirKarachi,Lahore and Islamabadeditions.\nThisisforyourinformation.\nYours truly,\nWasimAkhtar\nHead,CorporateAffairs\nEncl.:as above\nBankAlfalahLimited,LegalandCorporateAffairsGroup\nB.A.Building,1.1.ChundrigarRoad,Karachi-74000,Pakistan.\nT:+92(21)32414030-10UAN:+92(21)111777786F:+92(21)32413945P.0.Box6773 bankalfalah.com",
+   "ocr_conf_mean": 0.9741,
+   "ocr_conf_min": 0.9281,
+   "n_lines": 20
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "BUSINESS\nRECORDER\nFounded by MA.Zaberi \nKarmchlWednoday oMtxy 2azk\n32167\nwww.brecuruer.romIurdu.hrrcorder.com\nVahas LXI1. Noa 13x Legibtraliae Na AC-7\nBank Alfalah Limited\nCredit of Interim Cash Dividend for the\nQuarter Ended March 31, 2026\nThe shareholders of Bank Alfalah Limited (\"the Bank\") are hereby\nInformed that the Interim Cash Dividend at the rate of Rs. 1.5/- per\nshare (i.e. 30%o) for the quarter ended March 31, 2026, as declared\nby the Board of Directors of the Bank in its meeting held on April\n23, 2026, has been directly credited through electronic mode to\ndesignated bank accounts of the entitled shareholders whose names\nappeared in the Register of Members at the close of business on\nMay 5, 2026, and who have provided their valid National Identity\nCard Number (CNIC), along with complete bank account/IBAN details.\nThe respective shareholders may access Centralised Cash Dividend\nRegister (CCDR) developed by CDC via https://eservices.cdcaccess.\ncom.pk to retrieve details of their cash dividends from CCDR for\ntheir record.\nIn accordance with the Companies (Distribution of Dividends)\nRegulations, 2017 (\"the Regulatlons\"), payment of cash dividend\nis withheld by the Bank for those shareholders whose CNiC and/or\nIBAN are not available with the Bank. In this regard, letters and\nmultiple reminders for providing copy of CNIC and/or IBAN have\nalso been sent to such shareholders at their registered addresses.\nFor the purpose of release/credit of withheld cash dividend, such\nshareholders are once again requested to submit the required\ninformation, along with a legible copy of their valid CNiC.\nMian Ejaz Ahmad\nKarachi\nMay 20, 2026\nCompany Secretary\nBank Alfalah\nThe Way Forward",
+   "ocr_conf_mean": 0.9552,
+   "ocr_conf_min": 0.6227,
+   "n_lines": 38
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "www.express.com.pk\nSC(MC)989.\nDAILY EXPRESS\nEDNESDAY, MAY 20, 2026\n 40-*18=.- 202620-1447****3..251 *29\n22026g31\n202632\nbu1.6 bsa5s+ 2026123\n20285\nctewryru\nUh 2u , J ly htpp://eservicas.cdcaicces.com.pk \n201tl\nMft\nsts\n2026,20\nBank Alfalah\nThe Wry Forward",
+   "ocr_conf_mean": 0.7799,
+   "ocr_conf_min": 0.5048,
+   "n_lines": 17
+  }
+ ]
+}

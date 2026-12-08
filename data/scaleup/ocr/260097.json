@@ -1,0 +1,32 @@
+{
+ "doc_id": "260097",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "KAPCO\nKotAdduPowerCompany Limited\n5B/3,Gulberg III\nLahore54660,Pakistan\nRef:KAPCO/2025/PSX/L-015\nUAN+9242111152726\nPABX+924235772912-16\nSeptember26,2025\nFax+924235772922\nThe General Manager\nPakistan StockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi\nDISCLOSUREOFMATERIALINFORMATION\nDear Sirs,\nPursuant to Section96 of the SecuritiesAct,2015read with theRule Bookof the\nPakistan Stock Exchange,we write to disclose that the Kot Addu Power Company\nLimited (the“Company\") submitted an Addendum to the Tariff Petition dated February\n12,2025before the National ElectricPowerRegulatoryAuthority(\"NEPRA\").NEPRA has\napproved final generation tariff for 495 MW (gas/RLNG) and 478 MW (LSFO) for Energy\nBlockIand Block Ilunder Rule 4(7) under NEPRA Tariff (Standardsand Procedure)Rules,\n1998,through its tariff determination dated September 23,2025,the terms and\nconditionsof thefinal tariffare attachedherewithasAnnexA.The tariffapprovedwill\nsupersedetheinterim tariffgrantedvideorderdatedApril9,2025(disclosed toPSXon\nApril10videPost-ID:250865)and allpaymentsshallbeadjusted accordingly.\nTheCompanywill accordinglyproceedwithobtaininginternal corporate approvals.\nYou arerequested to disseminate the information to the Membersof theExchange\naccordingly.\nYoursfaithfully,\nforKotAdduPowerCompanyLimited\nA.AnthonyRath\nCompany Secretary\nEnclosure:As stated\nCopy to:\nExecutiveDirector/HOD,Offsite-IlIDepartment,SupervisionDivision,SECP,\nIslamabad\nPage-1\nPowerProject\nRegistered Office\nKotAdduPower Complex\nOfficeNo.309,3Floor\nKotAddu,DistrictMuzaffargarh\nEvacueeTrust Complex\nPunjab-Pakistan\nAghaKhanRoad,F5/1\nPABX+92662301041-49\nIslamabad,Pakistan\nFax+92662301025\ninfo@kapco.com.pk\nwww.kapco.com.pk",
+   "ocr_conf_mean": 0.9704,
+   "ocr_conf_min": 0.9044,
+   "n_lines": 51
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "KAPCO\nAnnexA\nTheFinalGenerationTariffshallbeasunder:\nComponents\nBlock\nGas/RLNG\nLSFO\nEnergy Purchase Price(Rs./kWh):\nFuel Costcomponents\n28.0173\n29.3071\n1I\n30.5644\n31.7398\nVO&M\n0.9431\n1.0841\nII\nCapacityPurchasePrice(Rs./kW/h):\nFixedO&M\n1,11\n0.5419\n0.5612\nCostofWorkingCapital\n1,1I\n0.1090\n0.1129\nROE\n1,11\n0.2721\n0.2818\nInsurance\n0.0587\n0.0608\nTotalCPP\n0.9818\n1.0167\nTotalCPP@87.2%(Rs/KWh)\n1.1259\n1.1659\nTotal Tariff (Rs/KWh)\n30.0863\n31.5572\n32.6333\n33.9899\nHeatRateTest(OneTimeAdjsutment).\nThe energy chargepart of tariff relating to fuel costcomponent shall be subject\n1.\ntoheatratetestlowerofbenchmarkoractual\nIl.\nOperationonsimple/opencycleisbeingallowed\nIndexations/Adjsutments\n1.\nTheFuel CostComponent\nThefuel cost component shall be adjsuted on account of fuelpricevariations.The\nreference HHV RLNGprice is 3442.78/MMBtu and reference LSFO priceis\nRs.150,817.50/Ton.The inventory cost ofLSFOstockprocuredunder outgoing/ expired\nPPAshall beconsideredaslowerofactualaveragepriceormarketpriceormeritorder\npriceifapplicable\nPage-2",
+   "ocr_conf_mean": 0.9473,
+   "ocr_conf_min": 0.5449,
+   "n_lines": 60
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "KAPCO\nIl.\nFixed/VariableO&M\nTheFixedandVariableO&Mcomponentsshallbeindexedonquaterelybasisupto the\n5%oraverageannual NcPIvaluewhichevershallbelower\nI1l.\nCostofWorkingCapital\nTheCostofWorkingCapitalshall beindexedonquarterlybasison accountof 3-Months\nKIBORandactual LSFOinventory\nIV.\nInsurance\nThe insurancecomponentshallbe adjusted asperactualinsurancecostof495MW\nsubjecttomaxmuminsurancelimitof0.9%ofEPCcost\nV.\nROEComponent\nKAPCOwillbeentitledtoreceive25%ofROEasfixedpaymentbasedonavailability.\nKAPCOwill alsobeentitledtoreceiveROEonactual NEOexceeding25%.\nVI.\nIncomeTax,WWFandWPPFhasbeenallowedaspassthroughitems\nVIl.\n50% of aggregate savings in fuel, Variable and Fixed O&M shall be shared with\nPowerPurchaserannually\nVIl.\nInlinewithapprovedIGCEPandPAP,NEPRAhasdecidedtoallowtarifffor495\nMW(gas/RLNG)and478MW(LSFO)tillSeptember2025whichshallbesubject\ntoextensiononthebasisofapprovedIGCEP/PAP.Themaxmumtermoftariff\nshall be three(3)years inlinewith the TripartitePowerPurcahse Agreement\nsigned between the Company,the Central Power Purchaing Agency(Guranatee)\nLimited andNational Grid CompanyofPakistanLimited datedJune3,2025.\nPage-3",
+   "ocr_conf_mean": 0.9363,
+   "ocr_conf_min": 0.6173,
+   "n_lines": 30
+  }
+ ]
+}

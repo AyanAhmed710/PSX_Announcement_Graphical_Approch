@@ -1,0 +1,16 @@
+{
+ "doc_id": "237305",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "A\nadamjee\ninsurance\nRef:Al-1B/13/2021/730\nSeptember23,2024\nTheGeneralManager\nPakistanStockExchangeLtd.\nStockExchangeBuilding\nStockExchange Road\nKarachi\nSubject:\nCreditofInterimCashDividend\nDear Sir,\nWe arepleased toinformyou thattheinterimcashdividend @Rs.1.50per share,i.e.15%forthehalf year\nended30June2024hasbeencreditedelectronicallyintothedesignatedbankaccountsoftheshareholders\noftheCompanyonSeptember23,2024.\nYours Sincerely,\nTameeZ-ul-Haque\nSecretary\nAdamjee Insurance Company Limited\nSharesDepartment\n9thFloor,AdamjeeHouse,l.l.ChundrigarRoad,PostBoxNo.4850,Karachi-74000,Pakistan\nUAN:92-21-111-242-111|Tel:92-21-32412623\nEmail:info@adamjeeinsurance.com|Web:www.adamjeeinsurance.com",
+   "ocr_conf_mean": 0.9694,
+   "ocr_conf_min": 0.7335,
+   "n_lines": 24
+  }
+ ]
+}

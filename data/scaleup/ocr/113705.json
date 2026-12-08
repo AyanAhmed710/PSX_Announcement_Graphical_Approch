@@ -1,0 +1,32 @@
+{
+ "doc_id": "113705",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Service Industries Limited\nServis House,2-Main Gulberg\nSewis\nLahore-54662(Pakistan)\nPhone:(42)5751990-96\nFax:(42)5710593\nSIL/PSX/CS/51\nApril26,2018\nThe General Manager\nPakistanStockExchangeLimited,\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nSUBJECT:FINANCIALRESULTSFORTHE1STQUARTERENDEDMARCH31,2018\nDear Sir,\nWehave to informyou that theBoardofDirectors ofourcompany intheirmeetingheldon\nApril26,2018at11:30a.m.,at theregisteredofficeof theCompany,ServisHouse,2-MainGulberg,\nLahore,has approved the accounts for the first quarter ended March 31,2018 and has not\nrecommendedcashdividend,bonussharesorrightshares.\nThefinancialresultsofthecompanyareenclosedherewith.\nWewillbesendingyou2o0copiesoftheprintedquarterlyaccountsfordistributionamongstthe\nmembersoftheExchangeinduecourseoftime.\nThanking you.\nYoursfaithfully,\nFORSERVICEINDUSTRIESLIMITED\nLiv\nWaheedAshraf\nCompany Secretary",
+   "ocr_conf_mean": 0.9619,
+   "ocr_conf_min": 0.674,
+   "n_lines": 28
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "ServiceIndustriesLimited\nCondensed Interim Profit and Loss Account (Unaudited)\nFortheperiodendedMarch31,2018\nMarch31,2018\nMarch31,2017\n(Rupees in thousand)\n5,103,296\nSales\n5,525,719\nCost of sales\n4,524,211\n4,142,140\nGrossprofit\n1,001,508\n961,156\nOperatingexpenses\nDistributioncost\n352,903\n293,422\nAdministrativeexpenses\n282,702\n271,209\nOtheroperatingexpenses\n49,485\n67,033\n685,090\n631,664\nOperatingprofitbeforeotherincome\n316,418\n329,492\nOtheroperatingincome\n80,841\n86,495\nOperating profit\n397,259\n415,987\nFinancecost\n111,694\n53,008\nProfitbeforetaxation\n285,565\n362,979\nTaxation\n26,874\n82,166\nProfitaftertaxation\n258,691\n280,813\nEarningspershare-Basicand diluted (Rupees)\n21.51\n23.35\nwalunlu\nPage 1of 2",
+   "ocr_conf_mean": 0.9813,
+   "ocr_conf_min": 0.6719,
+   "n_lines": 53
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "ServiceIndustriesLimited\nCondensed Consolidated Interim Profit and LossAccount(Unaudited)\nFortheperiodendedMarch31,2018\nMarch31,2017\nMarch31,2018\n(Rupeesinthousand)\nSales\n5,586,661\n5,103,296\nCost of sales\n4,583,700\n4,142,140\nGross profit\n1,002,961\n961,156\nOperatingexpenses\n293,422\nDistribution cost\n354,179\n271,259\nAdministrativeexpenses\n291,243\nOtheroperatingexpenses\n49,478\n67,143\n694,900\n631,824\nOperatingprofitbeforeotherincome\n308,061\n329,332\n86,552\nOtheroperatingincome\n92,031\nOperating profit\n400,092\n415,884\nFinancecost\n113,059\n53,008\nProfitbeforetaxation\n287,033\n362,876\nTaxation\n45,982\n82,166\nProfitaftertaxation\n241,051\n280,710\nAttributableto:\nOwnersoftheholdingcompany\n280,710\n244,812\nNon-controllinginterest\n(3,761)\n241,051\n280,710\nEarningspershare-Basicand diluted(Rupees)\nattributabletoownerofholdingcompany\n20.04\n23.34\nwalw\nLv\nPage 2 of 2",
+   "ocr_conf_mean": 0.976,
+   "ocr_conf_min": 0.5674,
+   "n_lines": 63
+  }
+ ]
+}

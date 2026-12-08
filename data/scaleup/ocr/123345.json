@@ -1,0 +1,16 @@
+{
+ "doc_id": "123345",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "THE BANK OF PUNJAB\nBOPTower,10-B,Block-E-2MainBoulevard,Gulberg-llLahorePAKISTAN\nTel:5783843-5783700-10,111-265-265Fax:35783713-35783975\nEmail:ceo@bop.com.pk Website:bop.com.pk\nPost-ID:123345\nDecember 11,2018,14:55:39\nTheGeneralManager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi\nSubject:APPOINTMENTOFACTINGPRESIDENT-THEBANKOFPUNJAB\nDear Sir,\nWe have to inform you that the competent authority hasbeen pleased to designate Mr.Khalid Siddiq Tirmizey,Deputy\nChief Executive Officer,The Bank ofPunjabas the ActingPresident,TheBank of Punjabw.e.f.07.12.2018 till the\nappointment of new President. You may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours Sincerely,\nEmail:ceo@bop.com.pkWebsite:bop.com.pk",
+   "ocr_conf_mean": 0.9827,
+   "ocr_conf_min": 0.9482,
+   "n_lines": 18
+  }
+ ]
+}

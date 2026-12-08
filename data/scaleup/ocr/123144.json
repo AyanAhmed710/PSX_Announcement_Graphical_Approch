@@ -1,0 +1,16 @@
+{
+ "doc_id": "123144",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICAL PAKISTAN LTD\nLOTTE\n4 December 2018\nThe General Manager\nPakistanStockExchange Limited\nStock Exchange Building\nStock Exchange Road\nKarachi.\nCreditof Interim Cash Dividend\nDear Sir,\nWe are pleased to inform you that the interim cash dividend @ Rs. 1.50 per share, i.e.\n15% for the year ending 31 December 2018 has been credited electronically into the\ndesignated bank accounts of the shareholders of the Company on 29 November 2018.\nYours sincerely,\nleusc\nFaisal Abid\nCompany Secretary\nAl-Tijarah Centre, 14th Floor, 32/1-A, Main Shahrah-e-Faisal, Block 6, PE.C.H.S, Karachi-75400, Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4",
+   "ocr_conf_mean": 0.9511,
+   "ocr_conf_min": 0.5548,
+   "n_lines": 19
+  }
+ ]
+}

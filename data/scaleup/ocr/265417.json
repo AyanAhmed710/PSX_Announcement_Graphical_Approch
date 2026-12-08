@@ -1,0 +1,16 @@
+{
+ "doc_id": "265417",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Ghani\nGhani Glass Limited\n39-L,ModelTownExt.Lahore,\nPakistan,54700.\n+92-42-111-949949,\nwww.ghaniglass.com\nNovember10,2025\nNo.GGL/PSX/2025/17\nTheGeneralManager\nFax:021-111-573-329\nPakistanStockExchangeLimited\nStockExchange Building\nStock Exchange Road\nKarachi.\nCreditofE-PaymentofFinalCashDividend\nDear Sir,\nWe are pleased to inform you that the dividend amount in respect of Final cash\ndividenddeclaredbytheBoardofDirectorsofGhaniGlassLimitedinitsmeetingheld\non September 30,2025 @Rs.1.5per share i.e.15%for theyear ended June 30,2025has\nbeentransferredelectronicallyintothedesignatedbankaccountsofshareholders.\nDividend payment to shareholders who have not provided their valid IBAN and CNIC,\nhasbeenwithheldandthesedividendswillbedealtwithinaccordancewiththe\napplicable laws and regulations.\nYours truly,\nHafizMuhammadImranSabir\nCompany Secretary",
+   "ocr_conf_mean": 0.9821,
+   "ocr_conf_min": 0.9437,
+   "n_lines": 26
+  }
+ ]
+}

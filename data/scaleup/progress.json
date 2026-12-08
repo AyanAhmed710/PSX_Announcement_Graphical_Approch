@@ -1,0 +1,76 @@
+{
+ "updated": "2026-12-08T01:09:03",
+ "pool": 6364,
+ "downloaded": 6176,
+ "ocr_done": 6364,
+ "labelled": 6364,
+ "labelled_new_this_scaleup": 6196,
+ "ready_to_label": 0,
+ "by_routed_by": {
+  "BARE_MATERIAL_INFO": {
+   "pool": 1324,
+   "downloaded": 1247,
+   "ocr_done": 1324,
+   "labelled": 1324
+  },
+  "DIVIDEND": {
+   "pool": 1872,
+   "downloaded": 1833,
+   "ocr_done": 1872,
+   "labelled": 1872
+  },
+  "EXEC_CHANGE": {
+   "pool": 2354,
+   "downloaded": 2334,
+   "ocr_done": 2354,
+   "labelled": 2354
+  },
+  "GENERIC_BOOK_CLOSURE": {
+   "pool": 110,
+   "downloaded": 103,
+   "ocr_done": 110,
+   "labelled": 110
+  },
+  "MERGER_ACQUISITION": {
+   "pool": 130,
+   "downloaded": 111,
+   "ocr_done": 130,
+   "labelled": 130
+  },
+  "OTHER_MATERIAL_INFO": {
+   "pool": 281,
+   "downloaded": 278,
+   "ocr_done": 281,
+   "labelled": 281
+  },
+  "RANDOM_CHECK": {
+   "pool": 293,
+   "downloaded": 270,
+   "ocr_done": 293,
+   "labelled": 293
+  },
+  "TOTAL": {
+   "pool": 6364,
+   "downloaded": 6176,
+   "ocr_done": 6364,
+   "labelled": 6364
+  }
+ },
+ "llm_event_types": {
+  "EXEC_CHANGE": 1853,
+  "DIVIDEND": 1838,
+  "MATERIAL_INFO": 1017,
+  "MERGER_ACQUISITION": 455,
+  "BOARD_MEETING": 367,
+  "OTHER": 232,
+  "AGM_EGM": 229,
+  "DISCLOSURE_INTEREST": 126,
+  "BOOK_CLOSURE": 54,
+  "RIGHTS_ISSUE": 50,
+  "BUYBACK": 35,
+  "TRANSMISSION_REPORT": 31,
+  "CREDIT_RATING": 28,
+  "CORP_BRIEFING": 25,
+  "FINANCIAL_RESULT": 24
+ }
+}

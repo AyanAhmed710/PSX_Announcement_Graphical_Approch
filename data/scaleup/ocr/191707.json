@@ -1,0 +1,16 @@
+{
+ "doc_id": "191707",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "fauji foods\nFFL/HO/CS/\nSeptember 06,2022\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi\nSubject:AppointmentofDirector\nDear Sir,\nWe have toinformyou that Ms.TaniaShahidAidrushas been appointedas\nDirector of the Company with effect from September 05, 2022 in place of Ms.\nSamia Iram who has resigned from her directorship w.e.f. September 05, 2022.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours Sincerely,\nBrig Hamid Mahmood Dar (Retd)\nCompany Secretary\n+92-42-37136315\nHeadOffice:42CCA,ExParkView,DHAPhase-VIl,Lahre.\nwww.faujifoods.com\n+92-42-37136316\n+92-42-37136317",
+   "ocr_conf_mean": 0.9798,
+   "ocr_conf_min": 0.868,
+   "n_lines": 22
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "131505",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCBBankLimited\nCompany Secretary Office\n6thFloor,MCB House,\n15-MainGulberg,JailRoad,\nMCB\nLahorePakistan\nBankfor Life\nT:+92-42-36041621\nE:cat@mcb.com.pk\nSE-100(5F)2019/29\nJune 03,2019\nTheGeneral Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi\nSub:\nAPPOINTMENTOFDIRECTOR\nMCBBANKLIMITED\nDear Sir,\nWehavetoinformyouthatMr.ShahzadHussainhasbeenappointed asDirectorofMCB\nBankLimitedwitheffectfromMay31,2019inplaceofMr.SamirlqbalSaigolasapproved\nbytheBoardofDirectorsthroughitsresolutiondatedMay31,2019.\nYou maypleaseinform theTRECertificateHoldersof theExchangeaccordingly.\nYours truly,\nFidaAliMirza\nCompany Secretary\nRegisteredOffice:MCBHouse,15MainGulberg,JailRoad,Lahore,Pakistan\nE:info@mcb.com.pk\nU:+9242111 000622\nT:+92 4236041998-9\nwww.mcb.com.pk",
+   "ocr_conf_mean": 0.9817,
+   "ocr_conf_min": 0.9452,
+   "n_lines": 32
+  }
+ ]
+}

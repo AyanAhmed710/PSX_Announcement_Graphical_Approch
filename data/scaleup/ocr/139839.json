@@ -1,0 +1,24 @@
+{
+ "doc_id": "139839",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "BESTWAYCEMENTLIMITED\nBESTWAY\nELECTIONOFDIRECTORS\nPursuanttothesection159(4)oftheCompaniesAct,2017,themembersoftheCompanyare\nherebynotified that thefollowingpersonshavefiledwith theCompany,noticesof their\nintentiontoofferthemselvesforelectionasDirectorsattheExtraordinaryGeneralMeeting\nof theCompanyscheduledtobeheld onDecember5,2019:\n1.\nSirMohammedAnwarPervez\nMr.ZameerMohammedChoudrey\n3.\nMuhammadlrfanAnwarSheikh\n4.\nMr.DawoodPervez\n5.\nMr.MohammedYounusSheikh\n6.\nMs.Najma NaheedPirzada\nMr.HaiderZameerChoudrey\n8.Ms.Nazia Nazir\n7.\nSincethenumberofpersonswhohaveofferedthemselvestobeelectedarenotmorethan\nthenumberofdirectorsfixedunderSection159(1)oftheCompaniesAct,2017,theabove\nnamedpersonsshallbedeemedtohavebeenelected attheforthcomingExtraordinary\nGeneral Meeting.\nByOrderoftheBoard\nIslamabad\nSeharHusain\nNovember28,2019\nCompany Secretary",
+   "ocr_conf_mean": 0.99,
+   "ocr_conf_min": 0.9704,
+   "n_lines": 30
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "BESTWAY\n201905 3159(4)2017\n-2\n-1\n-4\n-3\n-5\n-6\nS\n-8\n-7\n1591)2017\n;2019 28",
+   "ocr_conf_mean": 0.912,
+   "ocr_conf_min": 0.5147,
+   "n_lines": 13
+  }
+ ]
+}

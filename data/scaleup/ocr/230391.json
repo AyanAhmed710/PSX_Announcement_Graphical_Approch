@@ -1,0 +1,32 @@
+{
+ "doc_id": "230391",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTECHEMICAL\nLOTTEChemicalPakistanLtd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah--Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n29 April 2024\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nNoticeforCreditofFinalCashDividend(D-13)-PriortoPublication.\nDear Sir,\nIn accordancewith theclause5.6.9(b)of theRuleBookof theExchange,pleasefind\nenclosed a copy of the notice for“Credit of Final Cash Dividend(D-13)\",prior to its\npublication innewspapers.The notice is scheduled to be published in the newspapers\non30April 2024.\nYours sincerely,\nFcuisn\nFaisalAbid\nCompany Secretary\nEncls:as above",
+   "ocr_conf_mean": 0.9495,
+   "ocr_conf_min": 0.5593,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "12x2\nLOTTE CHEMICALJPAKISTAN LTD\nCREDIT OF FINAL\nCASH DIVIDEND (D-13)\nThe shareholders of Lotte Chemical Pakistan Limited are\nhereby informed that final cash dividend for the year ended\n31 December 2023 @ Rs 1 per share i.e. 10%has been\ncredited through electronic mode directly into the\ndesignated bank account of thie shareholderswhohave\nsubmitted their valid Computerized National ldentity Card\n(CNIC) and International Bank Account Number (IBAN).\nIn compliance with the requirements of Companies Act,\n2017 and Companies (Distribution of Dividend)\nRegulations, 2017, the Company has withheld dividend\nof those shareholders who have still not provided their\nvalid CNlCs and complete bank details, including IBAN.\nAccordingly, shareholders are requested to fill in “Electronic\nCredit Bank Mandate Form” available on Company's\nwebsitewww.lottechem.pk/standard-request-forms/\nand send it duly signed along with a copy of valid\nCNIC/NTN to their respective CDC participant / CDC\nInvestor account services or to the Company's Share\nRegistrar M/s. FAMCO Share Registration Services (Pvt)\nLtd, 8-F, Near Hotel Faran, Nursery Block-6, PECHS,\nShahrah-e-Faisal,Karachi.\nKarachi\nFaisal Abid\nCompany Secretary\n30th April 2024\nBOND",
+   "ocr_conf_mean": 0.9661,
+   "ocr_conf_min": 0.9012,
+   "n_lines": 30
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "12x2\nLOTTE CHEMICALJPAKISTAN LTD\notte\n202331\n10\nCNIC\n(IBAN)\n2017（2017\nIBAN\n(/ www.lottechem.pk/standard-request-forms/\n8F\n6\n2024  30\nBOND",
+   "ocr_conf_mean": 0.8071,
+   "ocr_conf_min": 0.5876,
+   "n_lines": 14
+  }
+ ]
+}

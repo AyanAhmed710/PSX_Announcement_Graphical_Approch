@@ -1,0 +1,16 @@
+{
+ "doc_id": "199140",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/CA/Buy-Back\n15tDecember2022\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir,\nReporting of Shares purchased (Buy-Back) by BankAlfalah Limited in\nCompliancewith Regulation 6(e)oftheListed Companies(Buy-Backof Shares)Regulations,2019\nIncompliancewiththeaboveRegulation,wewouldliketoinformyou thatBankAlfalahLimitedhas\npurchaseditsownshares,throughthePakistanStockExchangeLimited,asperdetailsgivenbelow:\nDateof\nNumberofShares\nAveragePrice\nPurchase\nPurchased (Buy-Back)\nperShare (PKR)\nDecember14,2022\n1,467,548\n31.10\nYoumaypleaseinformtheTRECertificateholdersaccordingly.\nYours truly,\nMuhammadAkramSawleh\nCompany Secretary\nBankAlfalahLimited,LegalandCorporateAffairsGroup\nB.A.Building,1.1.ChundrigarRoad,Karachi-74000,Pakistan.\nT:+92(21)32414030-10UAN:+92(21)111777786F:+92(21)32413945P.0.Box6773bankalfalah.com\nBAF-Protected",
+   "ocr_conf_mean": 0.9802,
+   "ocr_conf_min": 0.9368,
+   "n_lines": 30
+  }
+ ]
+}

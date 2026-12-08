@@ -1,0 +1,17 @@
+{
+ "doc_id": "176329",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Marketing & Business Development – 111-00-11-22, 32428954 | WWW.PSX.COM.PK \n1 | P a g e\nPRESS RELEASE \nPSX’s Migration to New Trading & Surveillance System \n \nKarachi, October 30, 2021 –  Pakistan Stock Exchange had implemented the new trading system (NTS), \nwhich was procured from the Shenzhen Stock Exchange (SZSE), China, and went live on Monday, October \n25, 2021. The system is a state-of-the-art, robust, advanced trading & surveillance system having readiness \nfor new products and additions. The SZSE NTS is working exactly as per specifications and is delivering in \nterms of its trading engine performance in a live environment. During the week, the average order processing \nlatency was seen at about 1.74 ms, the actual peak order speed after going-live was 387 orders per second and \nthe total trades achieved were about 600,000 per trading day on the NTS. The designed capacity far outweighs \nthe peak actual value after going-live. \n \nSome material issues have been encountered in the Jade Trading Terminal (JTT), which is the front-end Order \nManagement System (OMS) developed by a local vendor upon brokers’ demand. It is important to note that \nmost brokers also have other OMS’ and KITS terminals to trade on the NTS as well. Hence, during this week \n1.98 bn shares have traded on PSX’s NTS.  \n \nImplementation of such  a complex new system is a monumental task to ensure that there is no interruption \nof service to all market participants. It is pertinent to mention that 18 mock sessions were held before go-live. \nThe live environment, however, presents its own unique set of challenges.  \n \nIn order to address the concerns with JTT, PSX, in consultation with brokers and SECP, is reverting to the \nprevious system (KATS) as a short term measure to provide unintruppted trading for all TREC-Holders. \n  \nPSX IT team and the SZSE technical teams are working with local vendor to address the issues in JTT. PSX \nrecognizes the commitment, devotion, selfless effort and support extended by the SZSE technical team. PSX \nmay opt to adopt SZSE’s trading terminal for TREC-Holders and end users at switchover as a part of NTS. \nPSX will initiate and organize marketwide testing before go-live. \n \nOnce the matters concerning the front-end system are fully resolved, we expect to implement the NTS in a \nfew weeks.",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

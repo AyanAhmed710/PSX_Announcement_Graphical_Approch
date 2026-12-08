@@ -1,0 +1,50 @@
+{
+ "doc_id": "250900",
+ "ocr_version": 2,
+ "n_pages_total": 24,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "1\nINVESTOR’S\nBRIEFING\nFY 2024\nwww.systemsltd.com\nDated: 10th April 2025",
+   "ocr_text": "systems\nINVESTOR'S\nBRIEFING\nFY2024\nDated: 10th April 2025\nwww.systemsltd.com",
+   "ocr_conf_mean": 0.9878,
+   "ocr_conf_min": 0.971,
+   "n_lines": 6
+  },
+  {
+   "page": 2,
+   "embedded_text": "2\nAgenda\n01\nSystems Limited -\nAt a glance\nOpportunities & \nDelivery Model\nKey Stats &\nMarket Overview\nFinancial \nPerformance\nESG\n04\n05\n02\n03\n06\nQ&A",
+   "ocr_text": "systems\n03\n01\n02\nSystems Limited -\nKey Stats &\nFinancial\nAt a glance\nMarketOverview\nPerformance\n04\n05\n06\nQ&A\nOpportunities &\nESG\nDelivery Model",
+   "ocr_conf_mean": 0.9901,
+   "ocr_conf_min": 0.9332,
+   "n_lines": 17
+  },
+  {
+   "page": 3,
+   "embedded_text": "3\nIntroducing Systems Limited\nSystems Limited is a leading global digital transformation IT \nconsulting and services provider. We pioneer the creation of \ncutting-edge enterprise solutions, shaping our clients' digital \nfootprint for enduring growth and profitability. Our ardor lies in \ntailoring scalable, efficient products and services to surmount \ncustomer challenges. \nCanada\nUSA\nUK\nGermany\nEgypt\nSouth Africa\nKenya\nOman\nPakistan\nMalaysia\nSingapore\nAustralia\nSaudi \nArabia\nUAE\nQatar\nBahrain\n~$650M\nMarket Capitalization **\n48+\nYears in Business\n7500+\nEmployees Globally\n250+\nGlobal Active Clients\nOur Forte \nPublic Sector\nIndustry Focus \nOur Delivery Hubs\n•\nPakistan\n•\nEgypt\nAI\nDigital\nCloud\nOur Major Markets\n•\nUAE\n•\nKSA\n•\nUSA\n•\nEurope\nGlobal Accolades\nOnly Pakistan's IT \ncompany to win five \ntimes in a row And the \nFastest Growing \nCompany in Asia\nMost Outstanding \nCompany\nthree times in a row\nAmong top global \ntechnology partners four \ntimes in a row\nBanking, \nFinancial \nServices\nRetail\nIndustrial\nCommunications\nHealth\nData\n** As of 31 Dec 2024",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "4\n4\nKey Stats & \nMarket \nOverview",
+   "ocr_text": "systems\nKey Stats &\nMarket\nOverview",
+   "ocr_conf_mean": 0.994,
+   "ocr_conf_min": 0.9904,
+   "n_lines": 4
+  },
+  {
+   "page": 5,
+   "embedded_text": "5\n5\n$650 M+\nMarket Capitalization**\n48+\nYears in Business\n7500+\nEmployees Globally\n250+\nGlobal Active Clients\nAwards & Recognitions\nTechnology Partners\n*One off trading transaction (CLOS) has been excluded in 2022\n*EBITDA Adjusted for one-off impairment loss in 2023\n61.01 \n93.85 \n140.25 \n190.79 \n242.35 \n2020\n2021\n2022\n2023\n2024\nRev \nUSD ‘M\n14.86 \n21.72 \n30.19 \n35.13 \n35.94 \n2020\n2021\n2022\n2023\n2024\nEBITDA\nUSD ‘M\n8.08\n16.21\n23.61\n29.86 \n25.55 \n2020\n2021\n2022\n2023\n2024\nEPS - Basic\n(Rupee)\n436 \n696 \n1,455 \n1,749 \n1,758 \n2020\n2021\n2022\n2023\n2024\nConsistent Dividends Distribution\n(Rupee)\n -\n 100\n 200\n 300\n 400\n 500\n 600\n 700\n2020\n2021\n2022\n2023\n2024\nShare Price (Normalized for Bonus issue impact)\nMEA Delivery partner of \nthe year\nFact Sheet\n** As of 31 Dec 2024\n31 Dec 2024 \n621.45",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

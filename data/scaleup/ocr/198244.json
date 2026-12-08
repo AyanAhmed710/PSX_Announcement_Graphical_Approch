@@ -1,0 +1,32 @@
+{
+ "doc_id": "198244",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCB BankLimited\nCompanySecretary Office\n6thfloor,MCBHouse\nMCB\n15MainGulberg,JailRoad\nLahore,Pakistan\nBankforLife\nT:+924236041998-9\nPSX-100(5F)2022/60\nE:cat@mcb.com.pk\nNovember22,2022\nTheGeneralManager\nPakistanStockExchangeLimited\nStock ExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir,\nSub:\nNewspaperCuttings-CreditofThirdInterimCashDividend(D-79)2022\nThisisincontinuationtoourletterNo.PSX-100(5F)2022/59datedNovember21,2022,on\ntheabovecaptionedsubject.\nPlease find enclosed herewith newspaper cuttings in respect of \"Credit of Third Interim Cash\nDividend(D-79)2022\"，published in theDaily“BusinessRecorder”and theDaily“Jang”on\nNovember 22,2022 having nation-wide circulation,for yourinformation,perusal and\nrecord.\nYourssincerely,\nMuhammad Imran\nDepartmentHead\nCorporateAffairsDivision\nEncl:Asabove\nRegisteredOffice:MCBHouse,15MainGulberg,JailRoad,Lahore,Pakistan\nU:+9242111000622T:+924236041998-9E:info@mcb.com.pk\nwww.mcb.com.pk",
+   "ocr_conf_mean": 0.9759,
+   "ocr_conf_min": 0.8976,
+   "n_lines": 33
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "BUSINESS\nRECORDER\nBusinessRecorder,Lahore\n5\nTuesday,November22,2022\nCREDIT OF THIRD INTERIM\nCASH DIVIDEND (D-79) 2022\nTheshareholdersareinformed that ThirdInterimCashDividend(D-79)\n@50%i.e.,PKR5.00per share as declaredbyMCB BankLimited\n（the“Bank)fortheyearendingDecember31,2022,hasbeencredited\ndirectly intotherespectivebankaccountsdesignatedbyshareholders\nwhohaveprovidedcopiesof theirvalid CNIC/NICOP/NTN/Passportas\nwell as complete detailsof IBAN(Intermational BankAccountNumber)\n(requisite information).\nAsperSECPregulations,the Bank haswithheld the above mentioned\nThird InterimCashDividend(D-79)ofshareholderswhohave notyet\nprovidedtheabovementionedrequisiteinformation.\nFurther,Central Depository Companyof PakistanLimited(CDO\")has\ndeveloped CentralizedCash Dividend Register (CCDR\"),as\neServiceswebportalwhich incorporates detailspertaining to cash\ndividends;eitherpaid,unpaid orwithheld;bythelisted companies.The\nCCDRhelpsto maintainhistoryofdividendspaidto shareholdersby\nthe listedcompaniesandprovidesaccessofall such information to the\nrespectiveshareholders.Thewebportal facilitates theshareholdersof\nthe listedcompaniesinretrieving details ofcash dividends from\ncentralizedregister andusing thesamefortheirrecordpurposes.\nYou may access CCDR via https://eservices.cdcaccess.com.pk. In\naddition,the Dividend/Zakat&Tax Deduction Report can alsobe\nobtaineddirectly from yourParticipant(StockBroker)which-hasbeen\nprovided tothemontheirCDS terminals.Moreover,youwillalsoreceive\nacopyof thisreportonyourprovided/registeredemail addresses.\nIn case ofnon-receipt of dividend(s),the shareholder(s) may contact\nthe Share Registrar and TransferAgent of the Bank through written\nrequest containing his/herFolio/CDCAccountNumber.Thepayment\nof withhelddividend（s）will bemade electronicallywithin 15daysof\nreceiving theabovementionedrequisiteinformation.\nFarid Ahmad\nActing CompanySecretary\nMCB\nLahore\nNovember22,2022\nBankforLife",
+   "ocr_conf_mean": 0.9598,
+   "ocr_conf_min": 0.8899,
+   "n_lines": 42
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "20798202222143／26\n44从\n400\n2022（7\n2022\n（-79）550\nNICNICOPINTN\nBAN\n（-79）ECP\n（D\n05\n-FccDRhtps://eservices.cdcaccess.com.ki\n#\n-uE\n56565#5\nMCB\nBankforLife\n202222",
+   "ocr_conf_mean": 0.7053,
+   "ocr_conf_min": 0.5116,
+   "n_lines": 18
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "doc_id": "150503",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICAL\nLOTTE Chemical Pakistan Ltd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111782111PABX:+92(0)2134169101-4\n30th July 2020\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi.\nMATERIALINFORMATION\nDear Sir,\nIn accordancewithSection96of theSecuritiesAct,2015andclause5.6.1of PSX\nRegulations,weherebyconvey thefollowing information:\nWearepleased toannouncecommencementofsaleofsurpluselectricity toK-Electric\nLimited from today.\nYou may please inform the members of the Exchange accordingly.\nA disclosure formas required under S.R.O.143 (1)/ 2012 dated December5,2012 read\nwithsection131oftheSecuritiesAct,2015isenclosedasAnnexureA.\nYours sincerely,\nICuse\nFaisal Abid\nCompany Secretary\nCC:\nDirector / HOD\nSurveillance,SupervisionandEnforcementDepartment\nSecuritiesandExchangeCommissionofPakistan\nNIC Building,63JinnahAvenue\nBlueArea,Islamabad",
+   "ocr_conf_mean": 0.9628,
+   "ocr_conf_min": 0.7182,
+   "n_lines": 30
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Annexure-'A'\nDISCLOSUREFORM\nINTERMSOFSECTIONS96AND131OFTHESECURITIESACT,2015\nName of Company:\nLotteChemicalPakistanLimited\nEZ/l/P-4. Eastern Industrial Zone, Port\nQasim, Karachi.\nDate of Report:\nJuly 30, 2020\nFaisal Abid\nContact Information:\nCompany Secretary\nEZ//P-4.EasternIndustrialZone,Port\nQasim,Karachi.TelephoneNumber:\n+9221-111-568-782 (Ext-114)\nFaxNumber:+922134169119\n[V] Disclosure of price sensitive/inside information by listed company.\nPublic disclosureofprice sensitive/inside information,whichdirectly concerns\nthelistedsecurities:\nWe arepleased to announce commencement of sale of surplus electricity toK-Electric\nLimited from today.\nYours sincerely,\nHausx\nFaisal Abid\nCompany Secretary\nLOTTE CHEMICAL",
+   "ocr_conf_mean": 0.9665,
+   "ocr_conf_min": 0.6607,
+   "n_lines": 26
+  }
+ ]
+}

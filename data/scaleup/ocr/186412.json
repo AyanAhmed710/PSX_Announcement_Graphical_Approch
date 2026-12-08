@@ -1,0 +1,24 @@
+{
+ "doc_id": "186412",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "AGP\nAGP-Sec./245\nApril 28, 2022\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi\nSUBJECT:\nPAYMENTOFFINALCASHDIVIDEND\nDear Sir,\nIn accordance with PSX Rule Book 5.6.4(b), we enclosed a copy of the notice of payment of final cash dividend\nto be published in newspapers on April 29,2022 informing that a final cash dividend of Rs. 2.5 per share i.e 25%\nhas been credited electronically into the designated bank accounts of those shareholders who have provided their\nvalid International BankAccount Numbers(IBAN).\nYours Sincerely\nUmair Mukhtar\nCompany Secretary\nEncl: As above\nAGP Limited B-23-C, S.1.T.E.,Karachi-75700, Pakistan\nTel: +9221 111 247 247, Fax: +9221 32570678 E-mail: info@agp.com.pk, URL: www.agp.com.pk N.T.N. 4281954-7",
+   "ocr_conf_mean": 0.9855,
+   "ocr_conf_min": 0.9622,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "AGP Limited\nAGP\nwevaluelife\nPAYMENTOFFINALCASHDIVIDEND\nWe are pleased to inform our shareholders that the final cash dividend at the rate of\n25% (PKR 2.5 per share) has been electronically credited on April 28, 2022 into the\ndesignated bank account of those entitled Shareholders who have submitted their\nComputerized National Identity Card (CNIC)/ Smart National Identity Card (SNIC)\nand bank details, including the International BankAccount Number (IBAN).\nThe dividend of those entitled Shareholders who have not provided their valid\nCNIC / SNIC and complete bank account details, including IBAN has been with\nwith held, in accordance with the requirements of Section 242 of the Companies\nAct, 2017 and Regulation 6 of the Companies (Distribution of Dividends)\nRegulations, 2017.\nFor the release of withheld dividend, shareholders holding physical shares are\nadvised to provide requisite details to the Company's Shares Registrar at CDC\nShare Registrar Services Limited, CDC House, 99-B, Block-B, S.M.C.H.S., Main\nShahra-e-Faisal, Karachi along with a legible and valid copy of their CNIC / SNIC\nand provide complete bank details including 24-digit IBAN by filing the form\navailable at the Company's website i.e. http://www.agp.com.pk. In the case of\nshares held in CDC, shareholders should provide requisite details to CDC Investor\nAccount Services/CDSparticipants/Broker.\nBy the Order of the Board\nUmair Mukhtar\nKarachi: April 29, 2022\nCompany Secretary",
+   "ocr_conf_mean": 0.9857,
+   "ocr_conf_min": 0.9575,
+   "n_lines": 26
+  }
+ ]
+}

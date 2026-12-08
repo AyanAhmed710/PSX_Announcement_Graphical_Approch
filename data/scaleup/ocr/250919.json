@@ -1,0 +1,16 @@
+{
+ "doc_id": "250919",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "NBP\nNational Bank ofPakistan\nHO/SBoD/303\nApril10,2025\nGeneral Manager\nPakistanStockExchange\nStockExchangeBuilding\nStockExchange Road\nKarachi\nDear Sir,\nCREDITOFCASHDIVIDEND(D-2024)\nWe are pleased to inform you that the Cash Dividend (D-2024) of PKR 8.00 per share,which\nis 80% for theyear endedDecember 31,2024,has been credited electronically to the\ndesignatedbankaccountsoftheBank'sshareholdersonApril 09,2025.\nYoumaypleaseinform theTRECertificateholders accordingly.\nYours truly,\nZawi\n(S.M.Ali Zamin)\nEVP / Secretary (Board)\nNational BankofPakistan\nHead Office,1.1.ChundrigarRoad,Karachi.Ph:99220100（50 lines)\nWebsite:www.nbp.com.pk",
+   "ocr_conf_mean": 0.9528,
+   "ocr_conf_min": 0.5417,
+   "n_lines": 22
+  }
+ ]
+}

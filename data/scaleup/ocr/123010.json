@@ -1,0 +1,32 @@
+{
+ "doc_id": "123010",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "UBL\nwhereyou comefirst\nSecretary's Department\nUBL/3rdInterim/DW/Credited/18\nNovember29,2018\nThe General Manager\nPakistan StockExchange Limited\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nDear Sir,\nForm-9\nCredit of3rd Interim Cash Dividend\nWe are pleased to inform you that the interim Cash Dividend (D-37) at Rs.2/-per share i.e.20%for the\nyear ending December 31, 2018 has been credited electronically into the designated bank accounts of\ntheshareholdersofUBLon27-November-2018.\nIn thisregards,for theinformationof the shareholders,weintend topublish aNoticein dailyBusiness\nRecorder and Nawa-e-Waqt(Combined EditionsKarachi,Lahore and Islamabad)on30-November-\n2018.A copy of theNotice isprior toPublicationis attached for information.\nYours Sincerely,\nAqeel Ahmed Nasir\nCompany Secretary&\nChiefLegal Counsel\nCC:\nThe Commissioner\nEnforcement&MonitoringDivision,\nSecurities&ExchangeCommissionofPakistan\nNICBuilding,JinnahAvenue\nIslamabad\nUnitedBankLimited\nUBLHeadOffice,l.l.ChundrigarRoad,Karachi,Pakistan.\n111-825-888www.ubldirect.comUBLUnitedBankLtd/",
+   "ocr_conf_mean": 0.9773,
+   "ocr_conf_min": 0.9425,
+   "n_lines": 32
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "UBL\nwhere you come first\nCREDIT OF3RD INTERIM CASH DIVIDEND (D-37)\nFORTHEYEARENDINGDECEMBER31,2018\nWearepleasedtoinformourshareholdersthat\n20%InterimCashDividendi.e.Rs2.00pershare\nfortheyearendingDecember31,2018,approved\nbytheBoardofDirectorsinits217thmeetingheld\nonOctober 18,2018hasbeencredited through\nelectronicmodedirectlyintothedesignatedbank\naccountsoftheshareholderswhohavesubmitted\ntheirvalidComputerizedNational IdentityCards\n(CNiC)and valid International Bank Account\nNumbers(IBAN)with complete details.\nwiththe\nof\nIn\ncompliance\nrequirements\nCompanies\nCompanies\nAct,\n2017\nand\n(Distribution of Dividends) Regulations2017,the\nBankhaswithhelddividendofthoseshareholders\nwhohaveprovided incorrectbankaccountdetails\norhavenotprovidedcompletebankdetails\nincludingvalid IBAN,of theirownbankaccounts.\nInordertoreceivecashdividendwithheldby the\nBank,asstatedabove,shareholders are\nrequestedto contact theBank's ShareRegistrar at\nthebelowgivenaddressorParticipant/ Investor\nAccountServicesofCentral DepositoryCompany\nofPakistan(as thecasemaybe)along withlegible\ncopyof theirrespective valid CNiCandprovide\ntheircompletebankdetailsincludingvalid IBAN\nbyfilling theformavailableattheBank'swebsite\nlink:\nhttps://www.ubldirect.com/corporate/pdf/BankMandateForm.pdf\nM/s.THK Associates (Pvt.) Limited\n1stFloor,40-C,Block-6,PE.C.H.S,Karachi75400\nUAN:(021) 111-000-322,Fax:(021)34168271\nCentral\nDepositary\nCompany\n(CDC)\nhas\ndevelopedCentralized CashDividendRegister\n(\"CCDR\"),on eServices webportal,which\ncontainsdetailspertaining tocashdividendspaid,\nunpaidor withheldbylistedcompanies.The\nCCDRwill help to maintain history ofdividends\npaid to shareholdersby listed companies and\naccessof all such informationwill beprovided to\ntherespective shareholders including detailsof\nIncome Tax/ Zakat Deduction etc. (if any) and the\nnetamountcredited into theiraccounts.\nTheShareholders\narerequestedto\nregister\nPortal\nthemselves\nto\nCDC's\neServices\nhttps://eservices.cdcaccess.com.pk to get above\nmentioned facilities.\nAqeel Ahmed Nasir\nKarachi,\nCompanySecretary&\nChiefLegal Counsel\nNovember30,2018",
+   "ocr_conf_mean": 0.9759,
+   "ocr_conf_min": 0.9129,
+   "n_lines": 73
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "UBL\nwhere you come first\n(D-37\n201831\n201831(2.00)\n0188217\nU/&UU(IBAN))\n2017（）12017\n-UALEBAN\n/\nA1BANU\nhttps://www.ubldirect.com/corporate/pdf/BankMandateForm.pdf\n754003640-C\n(021)34168271(021)111-000-322:\n（\nUe-Services2(CCDR)\nUUe-Services cDC\nhttp://eservices.cdcaccess.com.pk\n31\nJBL\nJCEL器\n201830",
+   "ocr_conf_mean": 0.8126,
+   "ocr_conf_min": 0.5229,
+   "n_lines": 22
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "doc_id": "174081",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICAL\nLOTTEChemicalPakistan Ltd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n11October2021\nTheGeneralManager\nPakistanStockExchange Limited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nPRESSNOTICEFORUNCLAIMEDDIVIDEND/SHARESUNDERSECTION244OF\nTHECOMPANIESACT,2017\nPleasefindenclosedacopyof thefinal noticeforUnclaimedDividend/Sharesunder\nsection244of theCompaniesAct,2017whichisbeingissuedforpublicationinthe\nnewspaperson12October2021.\nYours sincerely,\nCuse\nFaisal Abid\nCompanySecretary\nEncl (s): As above\nThe Chairman,\nCC:\nSecurities&ExchangeCommissionofPakistan",
+   "ocr_conf_mean": 0.9652,
+   "ocr_conf_min": 0.7354,
+   "n_lines": 25
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "12x2\nLOTTECHEMICALJPAKISTANLTD\nFINAL NOTICE\nToFileClaiminRespectofUnclaimed\nDividend/SharesUnderSection244\noftheCompaniesAct,2017.\nNoticeisherebygivento theShareholders\noftheLotteChemicalPakistanLimited(\"the\nCompany\")thatthesharesissued/dividend\ndeclaredbytheCompany;detailswhereof\nareappearingontheCompany'swebsite\nwww.lottechem.pkhaveremainedunclaimed\norunpaidforaperiodofthreeyearsfromthe\ndatethesehavebecomedueandpayable.\nThatanoticewassenton8July2021in\nrespectofdividendD-5byregisteredpost\nacknowledgmentdueonthelastknown\naddressesoftheshareholderstosubmittheir\nclaimswithinthreemonthstotheCompany's\nShareRegistrar,butnoreplythereagainst\nhasbeenreceived.\nThattheCompanyherebyinvitesclaimsfrom\ntheShareholderstobelodgedwithin90days,\nandincasenoclaimisreceivedwithinthe\ngivenperiodfrom thisNotice,theCompany\nshallproceedtodeposittheunclaimed/unpaid\namountwiththeFederalGovernment\npursuant to theprovisionsofsub-section(2)\nofsection244oftheCompaniesAct,2017.\n12October2021\nFaisalAbid\nKarachi\nCompany Secretary",
+   "ocr_conf_mean": 0.9829,
+   "ocr_conf_min": 0.9554,
+   "n_lines": 33
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "12x2\nLOTTECHEMICAL PAKISTANLTD\n242017\nLotte\nxwww.lottechem.pk\nD-520218\n90\n244201\n202112\nShE",
+   "ocr_conf_mean": 0.8535,
+   "ocr_conf_min": 0.5071,
+   "n_lines": 10
+  }
+ ]
+}

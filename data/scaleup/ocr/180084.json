@@ -1,0 +1,48 @@
+{
+ "doc_id": "180084",
+ "ocr_version": 2,
+ "n_pages_total": 11,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PROGRESSREPORT\nINTERLOOPLIMITED\nQUARTERLYPROGRESS\nREPORT\nFORQUARTERENDEDONDECEMBER31St,2021\nFaisalabad\nPage1of11",
+   "ocr_conf_mean": 0.9873,
+   "ocr_conf_min": 0.9587,
+   "n_lines": 7
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Table of Contents\nPROGRESSREPORT\nProjects...\nDenimDivision-ImplementationUpdate\nPhase 1:\nPhase 2:.\nHosieryDivisionV-ImplementationUpdate\nAnnexures.\nProgressrelatedtoDenimProjectAnnexurel.\nUtilizationofDenimProjectCostAnnexureIl(PKR).\nProgressrelatedtoPlantVAnnexure Il\n?\nUtilizationofProjectCostofPlantVAnnexureIV(PKR).\nFaisalabad\nm\nPage2of11",
+   "ocr_conf_mean": 0.9428,
+   "ocr_conf_min": 0.6694,
+   "n_lines": 16
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "PROGRESSREPORT\nProjects\nThisProgressreportisbeingsubmittedincompliancewiththerequirementofthePakistanStockExchange\nLetter#PSx/Gen-5311,DatedNovember20,2018andtheSecurities&ExchangeCommissionofPakistan's\nLetter#SMD/CIW/SA-88/06/2018datedDecember21,2018.\nInterloopLimitedcarriedoutasuccessful IpoinMarch2019tofinancethefollowingtwoprojects:\nDenimUnitinLahore;Denimstitchingunit\nHosieryDivisionVinFaisalabad,Khurrianwala;ASocksknittingunit\nWearepleased tosharetheimplementationreportoftheprojectsmentioned above.\nDenim Division -Implementation Update\nThedenimdivisionislocatedat8kmMangaRaiwindRoad,LahoreandhasbeenfunctionalsinceNovember\n2019asoriginallyplanned.Building&Infrastructurefortheentireprojectisfullycompleted.\nPhase1:\nWehavesuccessfullycompletedfirstphaseoftheprojectbyinstallingcapacityof20,oo0unitsperday.The\nprojectstarteditscommercialoperationsinceSecondQuarterFY2020.However,theprojectisgradually\nmakingitsplaceinEuropeanandNorthAmericanmarkets.\nPhase 2:\nInsecondphase,itisplanned toenhancethecapacityto40,oo0unitsperday.Theprojectiscompleted in\ntermsofinfrastructuresincenearly83%ofthebudgethasalreadybeenconsumed.Themanagementisstriving\ntobringthefirstphaseintoprofitbeforegoingintosecondphaseoftheDenimProject.\n(ProgressrelatedtotheDenimprojectisreflectedinAnnexureI)\nUtilizationofprojectcostisgivenindetail inAnnexure ll.\nFaisalabad\nPage3of 11",
+   "ocr_conf_mean": 0.9815,
+   "ocr_conf_min": 0.948,
+   "n_lines": 24
+  },
+  {
+   "page": 4,
+   "embedded_text": "",
+   "ocr_text": "HosieryDivisionV-ImplementationUpdate\nWith the Grace of Almighty Allahplant is successfully commissioned and installed all 1,200 machines asper plan.\nInfrastructureandbuildingrelatedworks are alsocompleted.Nowplant V isfully operational.\nThemanagementisconfidentthatthisplantwillgraduallyachievefurtherefficienciesandcontributestowards\nprofitabilityofthecompany.\n(ProgressrelatedtotheCaptionedprojectisreflectedinAnnexureIll)\nUtilizationofprojectcostisgivenindetail inAnnexureIV.\nFaisalabad\nMuhammad Maqsood\nRanaAli Raza\nPresident/GroupCFO\nCompanySecretary\nPage 4 of 11",
+   "ocr_conf_mean": 0.9717,
+   "ocr_conf_min": 0.9094,
+   "n_lines": 13
+  },
+  {
+   "page": 5,
+   "embedded_text": "",
+   "ocr_text": "Annexures\nProgress related to DenimProject Annexure I\nWASHINGMACHINES&DRYERS\ninterlep\nLASERMACHINES\ninterlep\nPage5of11\nIM\nFaisalabad",
+   "ocr_conf_mean": 0.9611,
+   "ocr_conf_min": 0.8721,
+   "n_lines": 9
+  }
+ ]
+}

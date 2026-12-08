@@ -1,0 +1,211 @@
+pool 5680 -> D:\PSX_Document_Description\data\scaleup\pool.csv
+file_type           image   pdf
+routed_by                      
+BARE_MATERIAL_INFO     12  1312
+DIVIDEND              246  1626
+EXEC_CHANGE           280  2074
+MERGER_ACQUISITION      0   130
+reused 0 OCR files and 0 labels
+copied 155, 5512 files to fetch with 4 threads
+--- 100/5512 files | failed 0 | ~115 min left
+--- 200/5512 files | failed 0 | ~100 min left
+--- 300/5512 files | failed 0 | ~105 min left
+--- 400/5512 files | failed 0 | ~97 min left
+--- 500/5512 files | failed 0 | ~90 min left
+--- 600/5512 files | failed 0 | ~83 min left
+--- 700/5512 files | failed 0 | ~79 min left
+--- 800/5512 files | failed 0 | ~76 min left
+--- 900/5512 files | failed 0 | ~76 min left
+--- 1000/5512 files | failed 0 | ~76 min left
+--- 1100/5512 files | failed 0 | ~73 min left
+--- 1200/5512 files | failed 0 | ~71 min left
+--- 1300/5512 files | failed 0 | ~69 min left
+--- 1400/5512 files | failed 0 | ~70 min left
+--- 1500/5512 files | failed 0 | ~70 min left
+--- 1600/5512 files | failed 0 | ~67 min left
+--- 1700/5512 files | failed 0 | ~66 min left
+--- 1800/5512 files | failed 0 | ~66 min left
+--- 1900/5512 files | failed 0 | ~65 min left
+--- 2000/5512 files | failed 0 | ~63 min left
+--- 2100/5512 files | failed 0 | ~61 min left
+--- 2200/5512 files | failed 0 | ~59 min left
+--- 2300/5512 files | failed 0 | ~57 min left
+--- 2400/5512 files | failed 0 | ~54 min left
+--- 2500/5512 files | failed 0 | ~52 min left
+--- 2600/5512 files | failed 0 | ~51 min left
+--- 2700/5512 files | failed 0 | ~49 min left
+--- 2800/5512 files | failed 0 | ~47 min left
+280984: FAILED [Errno 28] No space left on device
+--- 2900/5512 files | failed 1 | ~45 min left
+210469: FAILED [Errno 28] No space left on device
+168624: FAILED [Errno 28] No space left on device
+111897: FAILED [Errno 28] No space left on device
+224624: FAILED [Errno 28] No space left on device
+184789: FAILED [Errno 28] No space left on device
+204988: FAILED [Errno 28] No space left on device
+285429: FAILED [Errno 28] No space left on device
+175010: FAILED [Errno 28] No space left on device
+110548: FAILED [Errno 28] No space left on device
+251495: FAILED [Errno 28] No space left on device
+213282: FAILED [Errno 28] No space left on device
+115600: FAILED [Errno 28] No space left on device
+259578: FAILED [Errno 28] No space left on device
+175055: FAILED [Errno 28] No space left on device
+144319: FAILED [Errno 28] No space left on device
+173086: FAILED [Errno 28] No space left on device
+114203: FAILED [Errno 28] No space left on device
+160588: FAILED [Errno 28] No space left on device
+205010: FAILED [Errno 28] No space left on device
+161558: FAILED [Errno 28] No space left on device
+156688: FAILED [Errno 28] No space left on device
+132279: FAILED [Errno 28] No space left on device
+222515: FAILED [Errno 28] No space left on device
+263794: FAILED [Errno 28] No space left on device
+118020: FAILED [Errno 28] No space left on device
+169607: FAILED [Errno 28] No space left on device
+263314: FAILED [Errno 28] No space left on device
+262350: FAILED [Errno 28] No space left on device
+176466: FAILED [Errno 28] No space left on device
+144992: FAILED [Errno 28] No space left on device
+273430: FAILED [Errno 28] No space left on device
+228839: FAILED [Errno 28] No space left on device
+230031: FAILED [Errno 28] No space left on device
+200062: FAILED [Errno 28] No space left on device
+263051: FAILED [Errno 28] No space left on device
+231492: FAILED [Errno 28] No space left on device
+146455: FAILED [Errno 28] No space left on device
+140205: FAILED [Errno 28] No space left on device
+262408: FAILED [Errno 28] No space left on device
+128898: FAILED [Errno 28] No space left on device
+112270: FAILED [Errno 28] No space left on device
+271311: FAILED [Errno 28] No space left on device
+255684: FAILED [Errno 28] No space left on device
+112171: FAILED [Errno 28] No space left on device
+236816: FAILED [Errno 28] No space left on device
+151235: FAILED [Errno 28] No space left on device
+233882: FAILED [Errno 28] No space left on device
+288445: FAILED [Errno 28] No space left on device
+128567: FAILED [Errno 28] No space left on device
+265868: FAILED [Errno 28] No space left on device
+212550: FAILED [Errno 28] No space left on device
+214435: FAILED [Errno 28] No space left on device
+255645: FAILED [Errno 28] No space left on device
+156972: FAILED [Errno 28] No space left on device
+242804: FAILED [Errno 28] No space left on device
+263434: FAILED [Errno 28] No space left on device
+179101: FAILED [Errno 28] No space left on device
+280271: FAILED [Errno 28] No space left on device
+201787: FAILED [Errno 28] No space left on device
+246215: FAILED [Errno 28] No space left on device
+115504: FAILED [Errno 28] No space left on device
+145140: FAILED [Errno 28] No space left on device
+235846: FAILED [Errno 28] No space left on device
+260930: FAILED [Errno 28] No space left on device
+135305: FAILED [Errno 28] No space left on device
+115728: FAILED [Errno 28] No space left on device
+141525: FAILED [Errno 28] No space left on device
+150819: FAILED [Errno 28] No space left on device
+167809: FAILED [Errno 28] No space left on device
+175092: FAILED [Errno 28] No space left on device
+236666: FAILED [Errno 28] No space left on device
+134744: FAILED [Errno 28] No space left on device
+191735: FAILED [Errno 28] No space left on device
+157678: FAILED [Errno 28] No space left on device
+198425: FAILED [Errno 28] No space left on device
+204304: FAILED [Errno 28] No space left on device
+227703: FAILED [Errno 28] No space left on device
+131493: FAILED [Errno 28] No space left on device
+252308: FAILED [Errno 28] No space left on device
+181526: FAILED [Errno 28] No space left on device
+254336: FAILED [Errno 28] No space left on device
+257019: FAILED [Errno 28] No space left on device
+273230: FAILED [Errno 28] No space left on device
+232624: FAILED [Errno 28] No space left on device
+204562: FAILED [Errno 28] No space left on device
+240861: FAILED [Errno 28] No space left on device
+282787: FAILED [Errno 28] No space left on device
+243371: FAILED [Errno 28] No space left on device
+121956: FAILED [Errno 28] No space left on device
+233168: FAILED [Errno 28] No space left on device
+127353: FAILED [Errno 28] No space left on device
+--- 3000/5512 files | failed 92 | ~43 min left
+175718: FAILED [Errno 28] No space left on device
+132729: FAILED [Errno 28] No space left on device
+140578: FAILED [Errno 28] No space left on device
+112107: FAILED [Errno 28] No space left on device
+243122: FAILED [Errno 28] No space left on device
+274965: FAILED [Errno 28] No space left on device
+259869: FAILED [Errno 28] No space left on device
+111885: FAILED [Errno 28] No space left on device
+262204: FAILED [Errno 28] No space left on device
+123653: FAILED [Errno 28] No space left on device
+133384: FAILED [Errno 28] No space left on device
+198086: FAILED [Errno 28] No space left on device
+134326: FAILED [Errno 28] No space left on device
+245562: FAILED [Errno 28] No space left on device
+197484: FAILED [Errno 28] No space left on device
+145334: FAILED [Errno 28] No space left on device
+147465: FAILED [Errno 28] No space left on device
+212838: FAILED [Errno 28] No space left on device
+229962: FAILED [Errno 28] No space left on device
+112680: FAILED [Errno 28] No space left on device
+176131: FAILED [Errno 28] No space left on device
+242480: FAILED [Errno 28] No space left on device
+159041: FAILED [Errno 28] No space left on device
+283286: FAILED [Errno 28] No space left on device
+286377: FAILED [Errno 28] No space left on device
+150212: FAILED [Errno 28] No space left on device
+123649: FAILED [Errno 28] No space left on device
+115566: FAILED [Errno 28] No space left on device
+250810: FAILED [Errno 28] No space left on device
+206612: FAILED [Errno 28] No space left on device
+217137: FAILED [Errno 28] No space left on device
+228511: FAILED [Errno 28] No space left on device
+159607: FAILED [Errno 28] No space left on device
+127936: FAILED [Errno 28] No space left on device
+
+=== restart 20:35:17
+pool 5680 -> D:\PSX_Document_Description\data\scaleup\pool.csv
+file_type           image   pdf
+routed_by                      
+BARE_MATERIAL_INFO     12  1312
+DIVIDEND              246  1626
+EXEC_CHANGE           280  2074
+MERGER_ACQUISITION      0   130
+reused 0 OCR files and 0 labels
+copied 0, 2604 files to fetch with 4 threads
+--- 100/2604 files | failed 0 | ~88 min left
+--- 200/2604 files | failed 0 | ~50 min left
+--- 300/2604 files | failed 0 | ~58 min left
+--- 400/2604 files | failed 0 | ~42 min left
+--- 500/2604 files | failed 0 | ~40 min left
+--- 600/2604 files | failed 0 | ~40 min left
+--- 700/2604 files | failed 0 | ~44 min left
+--- 800/2604 files | failed 0 | ~40 min left
+--- 900/2604 files | failed 0 | ~36 min left
+--- 1000/2604 files | failed 0 | ~33 min left
+--- 1100/2604 files | failed 0 | ~30 min left
+--- 1200/2604 files | failed 0 | ~28 min left
+--- 1300/2604 files | failed 0 | ~25 min left
+--- 1400/2604 files | failed 0 | ~23 min left
+--- 1500/2604 files | failed 0 | ~20 min left
+--- 1600/2604 files | failed 0 | ~18 min left
+--- 1700/2604 files | failed 0 | ~16 min left
+pool 5680 -> D:\PSX_Document_Description\data\scaleup\pool.csv
+file_type           image   pdf
+routed_by                      
+BARE_MATERIAL_INFO     12  1312
+DIVIDEND              246  1626
+EXEC_CHANGE           280  2074
+MERGER_ACQUISITION      0   130
+reused 0 OCR files and 0 labels
+copied 0, 845 files to fetch with 4 threads
+--- 100/845 files | failed 0 | ~28 min left
+--- 200/845 files | failed 0 | ~16 min left
+--- 300/845 files | failed 0 | ~13 min left
+--- 400/845 files | failed 0 | ~10 min left
+--- 500/845 files | failed 0 | ~8 min left
+--- 600/845 files | failed 0 | ~6 min left
+--- 700/845 files | failed 0 | ~4 min left
+--- 800/845 files | failed 0 | ~1 min left
+download done: fetched 845, failed 0 []

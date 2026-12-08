@@ -1,0 +1,32 @@
+{
+ "doc_id": "265027",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "JAC\nGHANDHARA\nMOTORS\nDONGFENG\nRENAULT\nAUTOMOBILES LIMITED\nTrucks\nTRUCKS\nNovember5,2025\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nSubject:Credit of Final CashDividend(D-7)\nDear Sir,\nWearepleasedtoinformyouthatthefinalcashdividend@Rs.10/-pershare,\ni.e.100%fortheyearendedJune30,2025hasbeencreditedelectronicallyinto\nthedesignated bankaccountsofthe shareholdersof theCompanyon\nNovember04,2025.\nThedividendhasbeencreditedtothoseshareholderswhohaveprovidedtheir\ne-mandatedetailswithavalidIBAN.\nInaccordancewiththerequirementsof theCompaniesAct,2017,thedividend\namountshavebeenwithheldforshareholderswhohavenotsubmitfedtheir\nIBANand/oravalidcopyoftheirCNIC.\nNoticesregarding thecreditof this dividendwerepublished nationwide today,\nWednesday,November 05,2025,in the Dawn （English)and Dunya {Urdu)\nnewspapers.Copiesofthepublishednoticesareenclosed foryourreference.\nThanking you,\nYoursfaithfully,\nforGhandharaAutomobilesLimited\nIftikharAhmed Khan\nCompany Secretary\nHeadOffice:F-3,HubChowkiRoad,S.1.T.E.,Karachi-75730,Pakistan|Phone:+92-21-32556901-10|UAN:+92-21-111-190-190\nLahoreOffice:FirstFloor,Luban’sArcade,AbparaHousingScheme,MainCanal Road,Lahore|Phone:+92-42-35451051-53\nRawalpindiOffice:GammonHouse,PlotNo.400/2,PeshawarRoad,Rawalpindi|Phone:+92-51-5465742,5166939\nWebsite:www.ghandharaautomobiles.com.pk",
+   "ocr_conf_mean": 0.9705,
+   "ocr_conf_min": 0.919,
+   "n_lines": 37
+  },
+  {
+   "page": 2,
+   "embedded_text": "Dawn November 5, 2025",
+   "ocr_text": "DawnNovember5，2025\nGHANDHARA\nAUTOMOBILESLIMITED\nNOTICEOFCREDITOFFINALCASHDIVIDEND（D-7)\nTheshareholdersofGhandharaAutomobilesLimited(the\n\"Company\")areherebyinformed thattheFinal CashDividend\nat therateofRs.10/-per share(i.e.100%)fortheyearended\nJune30,2025,hasbeendirectlycreditedthroughelectronic\nmodeonNovember4，2025intothedesignatedbank\naccountsofthoseentitledshareholderswhohaveprovided\ntheirvalidComputerizedNationalIdentityCards(CNiCs)\nandInternationalBankAccountNumber(IBANs).Dividend\npaymenttoshareholderswhohavenotprovidedtheirvalid\nIBANhasbeenwithheldincomplianceofRegulation6of\ntheCompanies(DistributionofDividends)Regulations,2017.\nShareholderswhohavenotyetsubmittedtheirCNlCand/or\nIBANdetailsare advisetodosoimmediatelybycompleting the\n\"ElectronicDividendMandateForm”availableontheCompany's\nwebsiteatwww.ghandharaautomobiles.com.pkandsendingit\nto theCompany'sShareRegistrar,M/s.CDCShareRegistrar\nServicesLimited,CDCHouse,99-BBlock-B,S.M.C.H.S.,Main\nShahrah-e-Faisal,Karachi(incaseofphysical shareholding),or\ntotheirrespectiveStockMarketBrokers/CDCParticipants(in\ncaseofbook-entryshares).\nKarachi:November5,2025\nIftikharAhmedKhan\nCompanySecretary",
+   "ocr_conf_mean": 0.983,
+   "ocr_conf_min": 0.943,
+   "n_lines": 27
+  },
+  {
+   "page": 3,
+   "embedded_text": "Dunya November 05, 2025",
+   "ocr_text": "Dunya November 05, 2025\n（D7）\n10\n202530（100%）\n2024\n(IBAN)（CNIC)\nN2017）\nBANU\nBANCNICU\nwww.ghandharautomobiles.com.pk\n-99\n（\n20255",
+   "ocr_conf_mean": 0.7461,
+   "ocr_conf_min": 0.5084,
+   "n_lines": 13
+  }
+ ]
+}

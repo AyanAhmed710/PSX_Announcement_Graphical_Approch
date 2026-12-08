@@ -1,0 +1,17 @@
+{
+ "doc_id": "116059",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "ENGRO  \nSHARES DECLARATION FORM \nFields marked with (*) are required Fields. \nName of listed Company \nwhose shares were \ntransacted: * \n \nEmployee’s Name: * \nEmployee CNIC: * \nName of Company in which \nemployee works: * \n \nTransaction By \n Himself \n Relative \nCNIC Share Holder: * \nTransaction Type: * \nSold  \nBought \nNumber of Shares \nSold/Bought: * \n \nPrice at which Shares \nSold/Bought: * \n \nDate of Transaction: * \nShares held on: * \nCDC  \nPaper Share Certificates  \nWhether the transactions \nwere done on: * \nStock Exchange  \nPrivately \nSubmitted By: \nDate: * \n  \n \nEngro Fertilizers \nFahd Khawaja \n35202-7562039-9 \nEngro Fertilizers \n-- \n2500 \n75.8 \n(MM/DD/YYYY) \n7/16/2018 \n2018-07-16 \nfkhawaja \n7/16/2018 \n \nfkhawaja has updated form on 2018-07-\n16T14:27:12. User set Transaction Type= Bought , No. of Shares = 2500 , Shares Price =75.8 , Transaction Date =2018-07-16",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

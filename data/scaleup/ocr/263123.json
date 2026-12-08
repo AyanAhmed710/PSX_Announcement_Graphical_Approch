@@ -1,0 +1,52 @@
+{
+ "doc_id": "263123",
+ "ocr_version": 2,
+ "n_pages_total": 10,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "S.S. OIL MILLS LIMITED\nCORPORATE BRIEFING SESSION\n28-10-2025",
+   "ocr_text": "S.S. OIL MILLS LIMITED\nCORPORATEBRIEFINGSESSION\n28-10-2025",
+   "ocr_conf_mean": 0.9895,
+   "ocr_conf_min": 0.975,
+   "n_lines": 3
+  },
+  {
+   "page": 2,
+   "embedded_text": "INDEX\n• Company in Brief \n2\n• Operational Performance\n•\nProduction of Oil and By Product (Quantity)\n3\n•\nSale of Oil and By Product (Quantity)\n4\n• Financial Performance\n•\nDetail of Net Sales (Amounts)\n5\n•\nSale of Oil and By Product (Amounts)\n6\n• Operational and Financial Data of Seven Years\n7\n• Future Outlook and Developments\n8\n• Question and Answers\n9\nPage-1",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "COMPANY IN BRIEF\n• S.S. Oil Mills Limited owns a modern Edible Oil Solvent Extraction Plant, situated at \nVehari. The project incorporates the latest techniques of processing, oilseed storage and \nquality control systems to ensure a consistently high standard in its products. The plant’s \ncapacity for processing of oilseeds exceeds 120,000 M. Tons per annum over 225 days \noperating season.\n• The Company was incorporated on August 21, 1990 as a Public Limited Company and \nits shares are quoted on the Pakistan Stock Exchange. The principal object of the \nCompany is to carry on the business of Extracting, Processing and sale of Edible Oil, \nMeal and bye products.\nPage-2",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "OPERATIONAL PERFORMANCE\nPRODUCTION OF OIL AND BY PRODUCT (QUANTITY)\nPage-3\n -\n 10,000\n 20,000\n 30,000\n 40,000\n 50,000\n 60,000\n 70,000\n 80,000\n 90,000\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\nOil & Meal\nBy Product.",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 5,
+   "embedded_text": "OPERATIONAL PERFORMANCE\nSALE OF OIL AND BY PRODUCT (QUANTITY)\nPage-4\n53,037 \n59,024 \n79,511 \n73,879 \n25,755 \n19,287 \n37,280\n558 \n620 \n944 \n967 \n529 \n263 \n363\n -\n 10,000\n 20,000\n 30,000\n 40,000\n 50,000\n 60,000\n 70,000\n 80,000\n 90,000\n2019\n2020\n2021\n2022\n2023\n2024\n2025\nOil & Meal\nBy Product",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "doc_id": "243177",
+ "ocr_version": 2,
+ "n_pages_total": 28,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "CORPORATE\nBRIEFING \nSESSION (FY 2024) \n(Thursday, 21st November 2024)",
+   "ocr_text": "PGL\nPak-Gulf Leasing\nCompany Limited\nCORPORATE\nBRIEFING\nSESSION (FY 2024)\n（Thursday,21st November 2024)",
+   "ocr_conf_mean": 0.971,
+   "ocr_conf_min": 0.918,
+   "n_lines": 7
+  },
+  {
+   "page": 2,
+   "embedded_text": "Company \nProfile\nGovernance\nOperations\nFinancial \nPerformance\nFuture \nProspects\nC OR POR ATE BR IEFIN G ( FY 2 0 2 4 )",
+   "ocr_text": "Pak-Gulf Leasing\nCORPORATE BRIEFING (FY 2024)\nCompanyLimited\nCompany\nFinancial\nFuture\nGovernance\nOperations\nProfile\nPerformance\nProspects",
+   "ocr_conf_mean": 0.9927,
+   "ocr_conf_min": 0.9578,
+   "n_lines": 11
+  },
+  {
+   "page": 3,
+   "embedded_text": "C OR POR ATE BR IEFIN G ( FY 2 0 2 4 )",
+   "ocr_text": "Pak-Gulf Leasing\nCORPORATE BRIEFING (FY 2024)\nCompanyLimited\nCompany\nProfile",
+   "ocr_conf_mean": 0.9752,
+   "ocr_conf_min": 0.9578,
+   "n_lines": 5
+  },
+  {
+   "page": 4,
+   "embedded_text": "C\nO\nM\nP\nA\nN\nY\nP\nR\nO\nF\nI\nL\nE\nDate Of Incorporation: 27 December 1994\nDate Of Commencement Of Business: 16 September 1996\nType Of Entity: Deposit Taking Leasing Company (NBFC)\nNature of Products: Conventional Lease Finance / Auto Loan\nSource of Fund: Equity, CoIs, Banks borrowings \nRegistered Office: Karachi, Sindh, Pakistan\nBranch Office: Lahore, Punjab, Pakistan\nNature of Business: Hard Core Leasing Company\nType of Company: Public Listed Company",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 5,
+   "embedded_text": "C\nO\nM\nP\nA\nN\nY\nP\nR\nO\nF\nI\nL\nE\nLegal Advisors\nM/S Mohsin Tayebally & Co.\nM/S Rasheed Razvi & Associates\nM/S Mansoob Ali Qureshi & Co.\nTax Advisors: \nMukhtar Law Associates\nShariah Advisor:\nM/S Alhamd Shariah Advisory Services (Private) \nLimited\nRegistrar / Share Transfer Office: \nM/S THK Associates (Pvt) Ltd.\nAuditors:\nM/S BDO Ebrahim & Company",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

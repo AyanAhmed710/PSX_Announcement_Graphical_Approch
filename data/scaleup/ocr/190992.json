@@ -1,0 +1,33 @@
+{
+ "doc_id": "190992",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCBBankLimited\nCompanySecretary Office\n6thfloor,MCBHouse\nMCB\n15MainGulberg,JailRoad\nLahore,Pakistan\nBankforLife\nT:+924236041998-9\nE:cat@mcb.com.pk\nPSX-100(5F)2022/37\nAugust 23,2022\nTheGeneralManager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi\nDear Sir,\nSub:\nTextofadvertisementpriortopublication-SecondInterimCashDividend,2022\nandMandatoryRequirementofValidCNiCandIBAN\nIn compliancewith Rule No.5.6.9(b)of PSXRuleBook,pleasefind enclosed herewith the\ntextofadvertisement that MCBBankLimited(the“Bank\")intendstopublish inrespectof\n\"Second Interim Cash Dividend, 2022 and Mandatory Requirement of Valid CNIC and IBAN\"\nof the Bank in the Daily“Business Recorder”and the Daily\"Jang”on August 24,2022.\nYourssincerely,\nMuhammadImran\nDepartmentHead\nCorporateAffairsDivision\nEncl:Asabove\nRegisteredOffice:MCBHouse,15MainGulberg,JailRoad,Lahore,Pakistan\nU:+9242111000622T:+924236041998-9\nE:info@mcb.com.pk\nwww.mcb.com.pk",
+   "ocr_conf_mean": 0.9765,
+   "ocr_conf_min": 0.8994,
+   "n_lines": 33
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Second Interim Cash Dividend,2022 and\nMandatoryRequirementofValidCNICand IBAN\nTheBoard ofDirectorsofMCB BankLimited（the“Bank\")，in itsmeeting\nheldonAugust17,2022,hasdeclaredSecondInterimCashDividend\n@40%i.e.,PKR4.00persharefortheyearendingDecember31,2022.The\nsaidCashDividendwillbepaid tothoseshareholderswhosenameswill\nappearontheRegisterofMembersoftheBankatcloseofbusinesshours\nonAugust31,2022.\nInordertodeterminetheentitlementofSecondInterimCashDividend,the\nShareTransferBooksoftheBankwillremainclosedfromSeptember01,\n2022toSeptember03,2022（bothdaysinclusive)andnotransferofshares\nwillbeacceptedforregistrationduringthisperiod.\nRequirementofValidCNICandIBAN:\nAsper theregulatoryrequirementsissuedby theSecurities&Exchange\nCommission of Pakistan(\"SECP\"),the payment of cash dividend shall only\nbemadetotheShareholderswhohaveprovidedcopiesof theirvalidCNIC/\nNICOP/Passport(in thecaseof Individuals)and NTN certificate(in thecase\nofcorporate entities)andvaliddetailsofdesignated InternationalBank\nAccountNumber(\"IBAN\").Incaseofnon-availability of the said information,\ntheBankwill hold thepaymentofabovementionedSecondInterimcash\ndividend.Therefore,shareholderswhohavenotyetprovided therequired\ninformation\narerequestedtoprovidecopiesoftheirvalid\nCNIC/NICOP/NTN/PassportanddetailsofvalidIBAN.\nUnclaimedDividendsandShareCertificates:\nThe shareholderswhohavenotyetclaimed their cash dividends,right and\nbonusshares,whichareeitherkeptwiththeShareholdersthemselvesor\nreturmedasundeliveredtotheShareRegistrarandTransferAgentof theBank,\narerequestedtomakeaclaimforsuchunpaid/unclaimeddividends,rightand\nbonusshareswiththeShareRegistrarandTransferAgentof theBank.\nDeductionofWithholdingTaxonJointAccountHolder(s):\nTheJoint shareholders arerequested tocommunicate theirpercentageof\nshareholdingtotheShareRegistrarandTransferAgentof theBankinorder\ntocalculatewithholdingtaxapplicabletoeachJointshareholderbasedon\nfiler/non-filerstatus.Kindlynotethatincaseofnon-receipt ofsuch\ninformation,eachjointshareholderwillbeassumedtoholdequalproportion\nofsharesand thedeductionwill bemadeaccordingly.\nRequirementofFBR'sApprovalorValidTaxExemptionCertificatefor\nClaimofExemptionunderSection150of theIncomeTaxOrdinance,2001:\nTheHonorableLahoreHighCourt,Lahore,initsdecisionhasadvised that\nthe Mutual Funds as approved by theFederal Boardof Revenue(FBR\"),\nwouldnotberequired toprovideexemptioncertificateunderSection159of\ntheIncomeTaxOrdinance,2001(Ordinance\")toclaimtaximmunityasper\nclause（47B)ofPart-IVoftheSecondScheduletotheOrdinance.Itis,\ntherefore,requestedtoprovideeitherapproval certificatefromFBRorinthe\nabsenceofsaidcertificate,avalidexemptioncertificateunderSection159(1)\nof theOrdinanceissuedbytheconcernedCommissionerof theIncomeTax,\nInlandRevenue,FBRlatestbySeptember07,2022.Incaseofnon-availability\nofapproval/exemptioncertificate(s),thedeductionofadvancetaxondividend\nshallbemadeaspertherelevantprovisionsoftheOrdinance.\nFarid Ahmad\nActingCompanySecretary\nMCB\nLahore\nAugust24,2022\nBankforLife",
+   "ocr_conf_mean": 0.9731,
+   "ocr_conf_min": 0.9326,
+   "n_lines": 56
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "2022\nMCB BankLimite\n20223x20227（\n.000\n20223\n20222022\n（1BA（\n1611/55\nUBAN\n/\n-505\n（FBR）150200\n（FBR\n（4)20\n51159\n159（\n(/202207\nMCB\nXU\nBankforLife",
+   "ocr_conf_mean": 0.722,
+   "ocr_conf_min": 0.5127,
+   "n_lines": 20,
+   "used_cls": true
+  }
+ ]
+}

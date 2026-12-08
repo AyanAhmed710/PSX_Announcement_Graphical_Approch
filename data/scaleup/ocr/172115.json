@@ -1,0 +1,16 @@
+{
+ "doc_id": "172115",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PakistanStateOilCompanyLimited\nPSO\nPSOHouse,Khayaban-e-lqbal,Clifton,Karachi-75600,Pakistan.\nUAN:111-111-PSO（776),Website:www.psopk.com\nRef.:CS/PSO/853\nTheGeneral Manager\nSeptember 21,2021\nPakistanStockExchangeLimited\nStockExchange Building\nStockExchangeRoad\nKarachi\nDear Sir,\nSubject:\nAppointmentof Member-Board of Management\nWe havetoinform you that Mr.Asim Iqbalhas beenappointedas Member,\nBoardofManagementoftheCompanywitheffectfromSeptember20,2021inplaceof\nMr.AliRazaBhutta.\nYoumaypleaseinform theTRECertificateHoldersof theExchange accordingly.\nYours sincerely\nforPakistanState Oil CompanyLimited\nRashid UmerSiddiqui\nCompanySecretary\nMCS-001",
+   "ocr_conf_mean": 0.9769,
+   "ocr_conf_min": 0.9418,
+   "n_lines": 23
+  }
+ ]
+}

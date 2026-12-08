@@ -1,0 +1,16 @@
+{
+ "doc_id": "155563",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PSO\nPakistanState Oil Company Limited\nPSOHouse,Khayaban-e-lqbal,Clifton,Karachi-75600,Pakistan.\nUAN:111-111-PSO(776),Website:www.psopk.com\nTheGeneralManager\nRef.: CS/PSO/612\nPakistanStockExchange Limited\nOctober26,2020\nStockExchangeBuilding\nStock Exchange Road\nKarachi\nDear Sir,\nSubject:\nAppointmentofAuditors\nWith reference toclause5.6.1(xii)of theRuleBookofPakistanStockExchangeLimited,we\nhave to informyou thatM/s.KPMG TaseerHadi & Co.,CharteredAccountants havebeen\nappointedas external auditorsofPakistanStateOil CompanyLimitedfortheyear ending\nJune 30,2021.\nYoumaypleaseinform theTRECertificateHoldersof theExchange accordingly.\nYourssincerely\nforPakistanState Oil Company Limited\nRashid Umer Siddiqui\nCompany Secretary\nMSC-001",
+   "ocr_conf_mean": 0.973,
+   "ocr_conf_min": 0.9286,
+   "n_lines": 24
+  }
+ ]
+}

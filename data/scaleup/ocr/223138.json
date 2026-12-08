@@ -1,0 +1,16 @@
+{
+ "doc_id": "223138",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "URS\nTHATTA CEMENT\nUKAS\nQUALITY\nCOMPANYLIMITED\nMANAGEMENT\n043-A\nFORM-19\nMay 22,2023\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nSubject:\nAppointmentofDirector\nDearSir,\nWehavetoinformyouthatMr.AllamuddinBullohasbeenappointedasDirectorofthe\nCompanywitheffectfromMay19,2023inplaceofMr.MuhammadJamshidMalik.\nYoumaypleaseinformtheTRECertificateHoldersoftheExchangeaccordingly.\nYours Sincerely,\nMuhammadAbidKhan\nCompany Secretary\nHead Office:",
+   "ocr_conf_mean": 0.9825,
+   "ocr_conf_min": 0.9556,
+   "n_lines": 24
+  }
+ ]
+}

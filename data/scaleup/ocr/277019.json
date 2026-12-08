@@ -1,0 +1,51 @@
+{
+ "doc_id": "277019",
+ "ocr_version": 2,
+ "n_pages_total": 8,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Corporate Briefing Session\n12-May-2026\nIndus Motor Company Ltd.",
+   "ocr_text": "Corporate Briefing Session\nTOYOTA\n12-May-2026\nIndus Motor Company Ltd.",
+   "ocr_conf_mean": 0.9871,
+   "ocr_conf_min": 0.9729,
+   "n_lines": 4
+  },
+  {
+   "page": 2,
+   "embedded_text": "INDUS MOTOR COMPANY LTD\nImportant Disclaimer:\nThis presentation and the accompanying discussion are strictly for informational and briefing purposes.\nNo guarantee, express or implied, is provided regarding the accuracy, completeness, or fairness of the\ninformation or opinions shared. The content reflects circumstances as of the session date and will not\nbe updated to reflect future developments.\nAny statements or representations made during this session must not be interpreted as a\nrecommendation or advice to buy, sell, or hold securities. Investors are urged to independently verify\nthe accuracy and appropriateness of the information and seek professional guidance before making\nany investment decisions.\nThe organization and its affiliates accept no responsibility for losses arising from the use of this\nmaterial. Projections regarding the future are based on assumptions beyond our control; actual results\nmay differ materially, and past performance is not a guarantee of future outcomes.",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "PRODUCT LINE UP\nYaris\nCorolla\nFortuner\nCorolla Cross\nRevo\nLand Cruiser\nHiace\nAce Wagon\nCoaster\nPrado\nHilux\nCKD Models\nCBU Models",
+   "ocr_text": "PROdUCT LINE UP\nCKD Models\nRevo\nCorolla Cross\nHilux\nCorolla\nYaris\nFortuner\nTOYOTA\nCBU Models\nLand Cruiser\nPrado\nAce Wagon\nCoaster\nHiace",
+   "ocr_conf_mean": 0.9843,
+   "ocr_conf_min": 0.8887,
+   "n_lines": 15
+  },
+  {
+   "page": 4,
+   "embedded_text": "Dealership Expansion Roadmap\nSindh\n15\nBaluchistan\n4\nPunjab\n27\nKPK\n5\nGilgit\nBaltistan\nCapital/Rwp\n6\nIslamabad\nAzad Kashmir\n1\nSouth\n19\nCentral \n27\nNorth\n12\nTotal\n58\n58 3S Dealerships\nOur Network (till May-26)\n58\n41\n50\n30\n25\n1990 -1995\n25\n25\n15\n1996 - 2002\n2003 - 2009\n2010 - 2016\n2017 - 2021\n2022 – 2026\nINDUS MOTOR CO. LTD.- Dealer Network",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 5,
+   "embedded_text": "191,978 \n145,532 \n98,232 \n135,033 \n33,572 \n21,890 \n13,922 \n26,055 \n -\n 5,000\n 10,000\n 15,000\n 20,000\n 25,000\n 30,000\n 35,000\n 40,000\n -\n 30,000\n 60,000\n 90,000\n 120,000\n 150,000\n 180,000\n 210,000\n2026\n2025\n2024\n2023\nSales Revenue(Rs in million)/Quantity (Units)\nRevenue\nVehicle Sales\n33,134 \n27,229 \n14,961 \n8,598 \n -\n 5,000\n 10,000\n 15,000\n 20,000\n 25,000\n 30,000\n 35,000\n2026\n2025\n2024\n2023\nPBT (Rs in million)\n246.80\n210.62\n119.67\n74.35\n39%\n36%\n23%\n14%\n0%\n5%\n10%\n15%\n20%\n25%\n30%\n35%\n40%\n45%\n0.00\n30.00\n60.00\n90.00\n120.00\n150.00\n180.00\n210.00\n240.00\n270.00\n2026\n2025\n2024\n2023\nEPS (Rs.) /ROCE (%)\nEPS\nROCE\nINDUS MOTOR COMPANY LTD\nFinancial Summary – Nine Months Ended March 2026\n148.00\n126.00\n71.70\n42.80\n60%\n60%\n60%\n58%\n56%\n57%\n57%\n58%\n58%\n59%\n59%\n60%\n60%\n61%\n0.00\n20.00\n40.00\n60.00\n80.00\n100.00\n120.00\n140.00\n160.00\n2026\n2025\n2024\n2023\nDPS (Rs.)/Dividend Payout (%)\nDPS\nDividend Payout",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

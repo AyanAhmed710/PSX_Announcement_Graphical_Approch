@@ -1,0 +1,24 @@
+{
+ "doc_id": "250865",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "KAPCO\nKotAdduPower Company Limited\n5 B/3,Gulberg III\nRef:KAPCO/2025/PSX/L-002\nLahore54660,Pakistan\nUAN+9242111152726\nApril10,2025\nPABX+924235772912-16\nFax+924235772922\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchange Road\nKarachi\nDISCLOSUREOFMATERIALINFORMATION\nDear Sirs,\nPursuanttoSection96oftheSecuritiesAct,2015readwiththeRuleBookofthe\nPakistan Stock Exchange,we write to disclose that the KotAddu Power Company\nLimited （the“Company\")submitted anAddendum to the Tariff Petition dated February\n12,2025before the National ElectricPowerRegulatoryAuthority(\"NEPRA\").NEPRA has\napproved aProvisional Tariff (application forFinal Tariff Determination is still pending)\nfor500 MW（BlockIand BlockIl)under Rule 4(7)ofNEPRA Tariff(Standardsand\nProcedure)Rules,1998,throughitstariffdeterminationdated April9,2025,theterms\nandconditionsof theProvisionalTariffareattachedherewithasAnnexA.The\noperationsofthepowerplantwillcommencefollowingcompletionofregulatoryand\ncorporate approvals.\nThe Companywill update theExchangeof anymaterial progressin thisregard.\nYou arerequested todisseminatetheinformation to theMembersoftheExchange\naccordingly.\nYours faithfully,\nforKotAdduPowerCompanyLimited\nAuu\nA.Anthony Rath\nCompany Secretary\nEnclosure:Asstated\nCopy to:\nExecutiveDirector/HOD,Offsite-IIDepartment,SupervisionDivision,SECP,\nIslamabad\nPowerProject\nRegistered Office\nKotAdduPowerComplex\nOfficeNo.309,3Floor\nKotAddu,DistrictMuzaffargarh\nEvacueeTrust Complex\nPunjab-Pakistan\nAghaKhanRoad,F5/1\nPABX+92662301041-49\nIslamahad Palioton",
+   "ocr_conf_mean": 0.9629,
+   "ocr_conf_min": 0.6163,
+   "n_lines": 48
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "KAPCO\nAnnexureA\nTherevisedprovisional tariffshallbe asunder:\nComponents\nBlock\nGas/RLNG\nLSFO\nEnergyPurchasePrice(Rs./kWh):\nFuel Costcomponents\n28.0460\n一\n29.5862\n30.5956\n32.0417\nVO&M\n0.8692\nI\n0.9992\nCapacityPurchasePrice(Rs./kW/h):\nFixedO&M\n1,1I\n0.6774\n0.7015\nCostof Working Capital\n1,1I\n0.1545\n0.1600\nROE\n1, 11\n0.3388\n0.3519\nInsurance\n0.2151\n0.2227\nTotalTariff\n30.3010\n31.8915\nII\n32.9806\n34.4770\nThe application ofprovisional tariff shallbesubjectto the followingconditions:\nAsrequested in the Addendum,KAPcOshall be entitledtoreceived 25%ROEon\ni.\nTakeorPaybasiswhile theremainingROEshall be linkedwithacutal dispatch\nexceeding25%.\nii.\nThe fuel costcomponentshavebeenworked outonthebasisof LSFOPrice of Rs.\n150,817.50/Ton including transportationcharges and Gas/RLNG Price of Rs.\n3,442.78/MMBTU.Thefuelcostcomponentsshallbesubjecttoadjustmentfor\nvariationinfuelprice.\nil.\nThe dispatchshall beon economice merit order.\niv.\nThe revised provisional tariff shall supersede the approved provisional tariff\ndatedAugust4,2023.\nTheaboveprovisional tariffshall takeeffectfrom thedateofissuanceofthe\ninstant decision.",
+   "ocr_conf_mean": 0.9437,
+   "ocr_conf_min": 0.5113,
+   "n_lines": 57
+  }
+ ]
+}

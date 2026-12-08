@@ -1,0 +1,16 @@
+{
+ "doc_id": "209257",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": " pk.gsk.com\nGSK\nGlaxoSmithKline\nPakistanLimited\n35-Dockyard Road,\nWestWharf,\nKarachi-74000,\nPakistan\nMay 30,2023\nT+9221111475725\nThe General Manager\nPakistanStockExchange\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nSub:\nMaterial Information\nDear Sir,\nPlease be informed that Ms.Mehar-e-darakshaAmeer,CompanySecretary on the Board of\nGlaxoSmithKlinePakistanLtd hasresigned from theBoardw.e.f.30thMay2023.TheBoardof\nDirectorshaveaccepted theresignationof Ms.Ameer andoffered theirgratitudeforhercontributions\nas CompanySecretary\nThisisforyourinformationandrecord.\nYours sincerely,\nGlaxoSmithKlinePakistanLimited\nErumShakirRahim\nChiefExecutiveOfficer\nRegisteredinPakistan,registrationno.K-304of1948-49.",
+   "ocr_conf_mean": 0.9826,
+   "ocr_conf_min": 0.9487,
+   "n_lines": 28
+  }
+ ]
+}

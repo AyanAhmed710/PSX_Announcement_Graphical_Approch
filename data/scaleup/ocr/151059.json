@@ -1,0 +1,16 @@
+{
+ "doc_id": "151059",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "50\nHABIBMETRO\nBUILDINGTOGETHER\nHabibBankAGZurich\nSINCE1967\nHO/CS/13760/2020\nAugust 18,2020\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nBOARDOFDIRECTORS'MEETING\nWewouldliketoinformyou thatBoardofDirectors'meetingbeingheldtodayisstill in\nprogressandshallcommunicatetheresultsassoonasthemeeting isconcluded.\nYours truly,\nAtherAliKhan\nCompanySecretary\nHabibMetropolitanBank Ltd.\n(Subsidiary of HabibBankAGZurich)\nHeadOffice:Spencer'sBuildingI.1.ChundrigarRoad,Karachi,Pakistan.\nUAN9221111-141-414Fax922132630404-05\nwww.habibmetro.com",
+   "ocr_conf_mean": 0.9846,
+   "ocr_conf_min": 0.941,
+   "n_lines": 24
+  }
+ ]
+}

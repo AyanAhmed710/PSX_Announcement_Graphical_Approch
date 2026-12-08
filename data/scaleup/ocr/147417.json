@@ -1,0 +1,16 @@
+{
+ "doc_id": "147417",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/ 163 /20\nMay 4, 2020\nThe General Manager\nPakistan StockExchange Limited\nStock Exchange Building\nStockExchange Road\nKarachi\nDear Sir\nSubject:\nCreditofFinal CashDividend (D-19)\nWe are pleased to inform you that Final Cash Dividend @ Rs. 1.5 per share, i.e.,15% for the\nyear ended December 31, 2019 has been credited electronically into the designated bank\naccounts (IBAN) of the shareholders of the Bank on May 4, 2020.\nYours truly\nJmarShahzad\nActingCompanySecretary\nCopy to:\nThe Director\nCorporateSupervisionDepartment\nSecurities&ExchangeCommissionofPakistan\nNICBuilding,JinnahAvenue,BlueArea\nIslamabad\nCompanySecretaryOfficeIslamabad:\n4thFloor,Plot#18,N.P.TBuilding,F-8MarkazIslamabad-Pakistan.\nPABX:+92-51-2857424-39FaX:+92-51-2857448SWIFT:ASCMPKKA.",
+   "ocr_conf_mean": 0.9802,
+   "ocr_conf_min": 0.9515,
+   "n_lines": 27
+  }
+ ]
+}

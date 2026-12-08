@@ -1,0 +1,30 @@
+doc_id,event_type,check,detail,confidence,note
+137858,EXEC_CHANGE,person,Fazeel Asghar,medium,"EOGM election result, 11 elected unopposed (G2); last name partly cut in OCR"
+168265,EXEC_CHANGE,person,Hassan Mehmood Yousufzai,medium,"member, board of management replaced; names from poor OCR"
+250161,EXEC_CHANGE,person,Usman Ahmed,high,CFO appointed
+180743,EXEC_CHANGE,person,Doina Popescu,medium,"director replaced; year cut off, letter dated 2022"
+124308,EXEC_CHANGE,person,Muhammad Ali Jameel,high,election result at EGM
+147575,EXEC_CHANGE,date,2020-05-05,high,acting MD replaces MD
+147575,EXEC_CHANGE,date,2020-05-05,high,acting MD replaces MD
+123960,EXEC_CHANGE,person,Imran Maqbool,medium,CEO re-appointed for 3 years after SBP clearance
+265126,EXEC_CHANGE,person,Ayesha Waqar,medium,"independent member, board of management appointed"
+159548,EXEC_CHANGE,date,2021-02-04,high,MD/CEO replaces acting MD
+159548,EXEC_CHANGE,date,2021-02-04,high,MD/CEO replaces acting MD
+200461,EXEC_CHANGE,person,Jason Avancena,high,CEO and director replaced
+200461,EXEC_CHANGE,person,Jason Avancena,high,CEO and director replaced
+137920,EXEC_CHANGE,person,Aamir H. Shirazi,medium,director/chairman appointed after death of Yusuf H. Shirazi
+137920,EXEC_CHANGE,person,Aamir H. Shirazi,medium,director/chairman appointed after death of Yusuf H. Shirazi
+137920,EXEC_CHANGE,person,Yusuf H. Shirazi,medium,director/chairman appointed after death of Yusuf H. Shirazi
+287879,DIVIDEND,fy,2027,medium,"1st interim FY2026-27, quarter ended 2026-09-30"
+167404,EXEC_CHANGE,person,Gyorgy Tamas Ladics,high,"directors elected at EOGM; chairman appointed, CEO re-appointed"
+131434,EXEC_CHANGE,person,Imran Maqbool,high,directors elected at EOGM
+143280,DIVIDEND,amount,4.1,medium,"credit of 1st interim (OCR Rs A.10 = 4.10, 41%)"
+117648,EXEC_CHANGE,person,Sheikh Imranul Haque,high,MD/CEO replaced
+232301,EXEC_CHANGE,person,Abdulla Nasser Hawaileel Al Mansoori,medium,directors elected at EOGM; list cut off in OCR
+263418,DIVIDEND,amount,2.5,high,"3rd interim, quarter ended 2025-09-30"
+170961,EXEC_CHANGE,person,Sheikh Mukhtar Ahmad,high,7 directors elected unopposed at EOGM
+170849,EXEC_CHANGE,person,Usman Shahid,high,NBP nominee director ceased
+113426,EXEC_CHANGE,person,Syed Ghazanfar Abbas Jilani,high,GoP nominee director replaced
+281579,EXEC_CHANGE,person,Muhammad Aqib Zulfiqar,high,7 directors elected unopposed at EOGM
+195138,EXEC_CHANGE,person,Rana Azher Iqbal,medium,CFO resigned; acting CFO appointed
+195138,EXEC_CHANGE,person,Kaleem Aslam,medium,CFO resigned; acting CFO appointed

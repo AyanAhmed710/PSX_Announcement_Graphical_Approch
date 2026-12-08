@@ -1,0 +1,32 @@
+{
+ "doc_id": "117784",
+ "ocr_version": 2,
+ "n_pages_total": 6,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "GlaxoSmithKlinePakistan Limited\nBOARDRESOLUTIONBYCIRCULATION\nMrHusainLawai,IndependentDirectorandChairmanof theAuditCommittee,hasresigned from\ntheBoardofDirectorsofGlaxoSmithKlinePakistanLimitedduetohisothercommitmentsand\npersonalreasons.\nTheBoardofDirectorshasacceptedhisresignationand is thankful forhis servicesand\ncooperationasBoardDirector.TheBoardwishesMrLawaiall thebest inhisfutureendeavours.\nMinute\nNo.\nRESOLVEDthattheresignationofMrHusainLawaibeandisherebyaccepted\nwithimmediateeffect.\nNAME\nSIGNATURE\nAndrewAristidou\nMehmoodMandviwalla\nAzizul Huq\nAbdul Samad\nSohail Ahmed\nMarkDawson\nDated:\n,2018",
+   "ocr_conf_mean": 0.9754,
+   "ocr_conf_min": 0.9084,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "GlaxoSmithklinePakistanLimited\nBOARDRESOLUTIONBYCIRCULATION\nMrHusainLawai,IndependentDirectorand Chairmanof theAuditCommittee,hasresigned from\ntheBoardofDirectorsofGlaxoSmithklinePakistanLimitedduetohisothercommitmentsand\npersonal reasons.\nTheBoardofDirectorshasacceptedhisresignationandis thankful forhis servicesand\ncooperationasBoardDirector.TheBoardwishesMrLawai all thebest in hisfuture endeavours.\nMinute\nNo.\nRESOLVED that the resignation ofMrHusain Lawai be and ishereby accepted\nwithimmediateeffect.\nNAME\nSIGNATURE\nAndrewAristidou\nMehmoodMandviwalla\nmaairuldu\nAzizul Huq\nAbdul Samad\nSohail Ahmed\nMarkDawson\nDated:\n,2018",
+   "ocr_conf_mean": 0.9595,
+   "ocr_conf_min": 0.55,
+   "n_lines": 22
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "GlaxoSmithKlinePakistan Limited\nBOARDRESOLUTIONBYCIRCULATION\nMrHusainLawai,IndependentDirectorandChairmanof theAudit Committee,hasresignedfrom\ntheBoard ofDirectorsofGlaxoSmithklinePakistan Limited due tohisothercommitmentsand\npersonal reasons.\nThe Board of Directors has accepted his resignation and is thankful for his services and\ncooperation as Board Director.The Board wishes Mr Lawai all the best in hisfuture endeavours.\nMinute\nNo.\nRESOLVED that theresignation ofMr HusainLawai be and ishereby accepted\nwithimmediateeffect.\nNAME\nSIGNATURE\nAndrewAristidou\nmdall\nMehhod\nMehmood Mandviwalla\nmaiuow\nAzizul Huq\nAbdul Samad\nSohail Ahmed\nMarkDawson\nDated:\n,2018\nYAN",
+   "ocr_conf_mean": 0.9106,
+   "ocr_conf_min": 0.5016,
+   "n_lines": 25
+  }
+ ]
+}

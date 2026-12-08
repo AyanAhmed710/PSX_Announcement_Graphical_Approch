@@ -1,0 +1,33 @@
+{
+ "doc_id": "122686",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PAKISTANSTOCKEXCHANGELIMITED\nPSX/N-6411\nNOTICE\nNovember15,2018\nReproducedhereunderletterNo.NCCPL/OPS/NOV-18/12datedNovember14,2018receivedfrom\nNATIONAL CLEARING COMPANY OF PAKISTAN LIMITED,regarding Notice for Declaration of\nUnpaid RightSecurityEligible forClearing andSettlementthroughNcsSofGhani Glass\nLimited,forinformationofallconcerned.\nUKAS\nSANAGENENT\nSGS\n005\nNational Clearing Company\nISO 27001 Certified\nNCCPL/OPS/NOV-18/12\nMr.Richard Morin\nNovember14,2018\nChiefExecutiveOfficer\nPakistan Stock Exchange Limited (\"PSX\")\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nNOTICEFORDECLARATIONOFUNPAIDRIGHTSECURITY\nELIGIBLEFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nDear Sir,\nPlease find attached Notice on the above subject.We request you to circulate a copy of the Notice to all\nTRECHolders of thePakistan StockExchange atyour earliest.\nWithkindregards\nMuhammadAsif\nHead of Operations\nNATIONALCLEARINGCOMPANY OFPAKISTANLIMITED\n8th Floor,Stock ExchangeBuilding,Stock ExchangeRoad,Karachi-74000,Pakistan.\nTel:(92-21) 32460811-19 Fax:(92-21)32460827 Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.973,
+   "ocr_conf_min": 0.7289,
+   "n_lines": 33
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "UKAS\n_SGS\nMARAGTEDIEN\n005\nISO 27001 Certified\nNational Clearing Company\nNCCPL/OPS/NOV-18/11\nTo All Clearing Members\nNovember14,2018\nNOTICEFORDECLARATIONOFUNPAIDRIGHTSECURITY\nELIGIBLEFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nNotice is hereby given that National Clearing Company of Pakistan Limited declares Unpaid Right as\nspecified in the appended table(annexure attached),eligibiefor the clearing and settlement through National\nClearing & Settlement System (NCSS\").Please ensure the provision of trade feed for the said security\neffectivefrom the datespecified in the appended table:\nDate of\nLast date of\nLast date of\ncommencement of\nSecurity Name\nTrading at\nTrading\nSettlement\nExchanges\n13-12-2018\nGHANI GLASSLIMITED\n19-11-2018\n11-12-2018\nMuhammadAsif\nHead of Operations\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8thFloor,StockExchange Building,StockExchangeRoad,Karachi-74000,Pakistan.\nTel:(92-21)32460811-19Fax:(92-21)32460827Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9669,
+   "ocr_conf_min": 0.6739,
+   "n_lines": 33
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "ELIGIBILITY\n19-Nov-18\nNCSS\nDATE\nSLB\nFOR\nREGULAR\nTFC\nX\nGLASSANDCERAMICS\nSECTOR\nDeclaration ofNcss EligibleSecurities\nAnnexure to NoticeDated:14-11-2018\nONT\nGHANIGLASSLIMITED-LOR\nCOMPANYNAME\nPK0064303040\nISIN\nSYMBOL\nGHGLR2\nCODE\nNCC\nS.NO.",
+   "ocr_conf_mean": 0.9702,
+   "ocr_conf_min": 0.6994,
+   "n_lines": 23,
+   "used_cls": true
+  }
+ ]
+}

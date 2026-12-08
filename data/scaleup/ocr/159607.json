@@ -1,0 +1,16 @@
+{
+ "doc_id": "159607",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "ptcl\nhello to the\nfuture\nFORM-25\nNo.ASECT/M.INFO/PSX/2021\nDated:January13,2021\nTheGeneralManager\nPakistanStockExchangeLimited,\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nSubject:Material Information\nDear Sir,\nWe hereby convey thefollowing information in accordancewith Section 96of the\nSecuritiesAct,2015and Clause5.6.1(a) of PSXRegulations:\nFurthertoourletterofevennumberdatedJanuary01,2021,onthecaptionedsubject,\nwearepleasedtoannounce that theintegratedtelecomlicenseofPakistan\nTelecommunication Company Limited ('PTCL) for fixed line telecom services has been\nrenewedbyPakistanTelecommunicationAuthority('PTA')onJanuary13,2021.The\nPTAhasrenewed theintegratedtelecomlicenseofPTCLforthenexttwentyfiveyears\neffective from January 01,2021.\nYours Sincerely,\nSaimaAkbarKhattak\nCompany Secretary\nCopy to:\nMr.Muhammad Farooq, Joint Director (SMD), Securities Market Division,\nSecurities & Exchange Commission of Pakistan,NIC Building,63 Jinnah Avenue,\nBlueArea,Islamabad\nPakistanTelecommunicationCompanyLtd.\nPTCLHeadquarters,SectorG-8/4,Islamabad.www.ptcl.com.pk",
+   "ocr_conf_mean": 0.9779,
+   "ocr_conf_min": 0.9497,
+   "n_lines": 30
+  }
+ ]
+}

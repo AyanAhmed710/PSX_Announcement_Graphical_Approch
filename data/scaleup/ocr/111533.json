@@ -1,0 +1,16 @@
+{
+ "doc_id": "111533",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "The HubPower Company Ltd.\n11thFloor,OceanTower\nT+922135874677-86\nHUBCO\nBlock-9,MainCliftonRoad\n+92 213583 9018\nKarachi, Pakistan\nF+922135870397\nPSX 2997\nMarch 09, 2018\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStock Exchange Road\nKarachi.\nSubject:Change of CompanySecretary\nDear Sir,\nWe have to inform you that Mr. Shamsul Islam has ceased to be the Company Secretary of the Company\nw.e.f. March 08, 2018 and Mr. Shaharyar Nashat has been appointed as Company Secretary in his place.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly:\nYours sincerely,\nShaharyar Nashat\nCompany Secretary\nCC:\nThe Director,\nEnforcementDepartment\nSecuritiesandExchangeCommissionofPakistan\nNational Insurance CorporationBuilding, Jinnah Avenue\nIslamabad.\ntwenty years\nhubpower.com",
+   "ocr_conf_mean": 0.9801,
+   "ocr_conf_min": 0.8525,
+   "n_lines": 31
+  }
+ ]
+}

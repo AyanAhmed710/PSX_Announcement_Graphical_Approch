@@ -1,0 +1,24 @@
+{
+ "doc_id": "253834",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PGL\nPak-Gulf Leasing\nCompany Limited\nMay 14,2025\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStock Exchange Road\nKarachi\nSubject:CREDIT OF2\"dINTERIM CASHDIVIDENDFORTHEYEARENDEDJUNE30,\n2025THROUGHELECTRONICMODE\nDear Sir,\nThis is to inform you that the 2nd interim cash dividend @ Rs. 1.75/- per share i.e. 17.5% announced\nby the Board of Directors in their meeting held on April 22,2025,has been credited electronically\ninto the designated bank accounts oftheentitled shareholders onMay14,2025.\nYours Sincerely,\nFor and onbehalf of\nPak-GalfLeasingCompanyLimited\nCompany Secretary\nUNIBRO HOUSE: Ground and Mezzanine Floor,PlotNo.114,9 East Street,Phase I Defence Housing Authority\nKarachi -75500.Tel: (92-21) 35820301,35375986-7 Fax:(92-21) 35820302 E-mail:pgl@ pakgulfleasing.com\nWebsite:www.pakguifleasing.com",
+   "ocr_conf_mean": 0.9723,
+   "ocr_conf_min": 0.9294,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  }
+ ]
+}

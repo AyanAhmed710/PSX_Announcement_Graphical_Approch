@@ -1,0 +1,24 @@
+{
+ "doc_id": "280819",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "NBP\nNationalBankofPakistan\nHO:SBoDC4\nAugust 06, 2026\nThe General Manager\nPakistan Stock Exchange\nStock Exchange Building\nStock Exchange Road\nKarachi.\nDear Sir,\nEXTENSIONINTERMOFPRESIDENT/CHIEFEXECUTIVEOFFICEROFNBP\nThe Government of Pakistan,Finance Division,vide Notification No.F.1(9)Bkg-I1/2022-673 dated August\n06,2026,hasreappointedMrRehmatAliHasnie asPresident/CEO,NationalBankofPakistan,foraperiodof\ntwoweeks,w.e.f.August 07,2026,or till the newPresident/CEO,NBP assumes office,whicheveris earlier.\nYou may please inform the TRE certificate holders of the Exchange accordingly.\nYours truly,\nMehnazSalar\nCompanySecretary(Acting)\nSecretaryBoardofDirectors\n2ndFloor,HeadOffice:1.1.ChundrigarRoad,Karachi.Ph:99220224Fax:99220239\nwebsite:www.nbp.com.pk",
+   "ocr_conf_mean": 0.97,
+   "ocr_conf_min": 0.8435,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "TOBEPUBLISHEDINTHENEXTISSUE\nOFFICIALGAZETTEOFPAKISTANPART-III\nGOVERNMENTOFPAKISTAN\nFINANCEDIVISION\nINTERNALFINANCEWING\n***\nNOTIFICATION\nIslamabad the 6th August, 2026\nF.No.1(9)Bkg-ll/2022-673 In exercise of powers conferred underSection 11(3)(d)of\nthe Banks (Nationalization) Act, 1974, the Federal Government, is pleased to re-\nappoint Mr.Rehmat Ali Hasnie,asPresident/ CEO National Bank of Pakistan,for a\nperiod of two weeks, w.e.f. 7th August, 2026 or till the new President/ CEO, NBP\nassumesoffice,whicheveris earlier.\nAMNASHABBIR\nDeputy Secretary to the\nGovernmentofPakistan\nThe Manager,\nPrinting Corporation of PakistanPress,\nKarachi.\nCopy for information to:-\ni.\nAdvisortothePrimeMinister,PMO,Islamabad\nii.\nTheSecretary,CabinetDivision,Islamabad\nii.\nTheSecretary,FinanceDivision,Islamabad\niv.\nSAtoMinisterforFinance&Revenue,Islamabad\nV.\nAdditionalFinanceSecretary,IFWing,Islamabad\nvi.\nTheGovernor,StateBankofPakistan,Karachi\nvii.\nThePresident,National BankofPakistan,Karachi\nvii.\nSecretary(Board),NationalBankofPakistan,Karachi\nAMNASHABBIR\nDeputy Secretary to the\nGovernmentofPakistan",
+   "ocr_conf_mean": 0.9657,
+   "ocr_conf_min": 0.8271,
+   "n_lines": 39
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "doc_id": "113401",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Abbott Laboratories(Pakistan) Limited\nAbbott Laboratories(Pakistan) Limited\nCityOffice:8thFloorFaysal House\nRegistered Office:Opp.RadioPakistan\nST-02.Sharah-e-Faisal.Karachi-75350\nTransmission Centre,Hyderabad Road,\nP.O.Box7229Karachi 74400\nLandhi,Karachi-75120\n：(92-21)111-Abbott(111-222-688)\nP.O.Box7229,Karachi74400\nTel\nTel:(92-21)35069748-49\n(92-21)32799018-19\nFax:(92-21)32800244\nFax:(92-21)35001903\nApril23rd,2018\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding,\nStockExchange Road\nKarachi\nSub:Financial Resultsforthe1stQuarterendedMarch31,2018\nDear Sir,\nWehave to informyou thattheBoardofDirectorsofourCompanyintheirmeetingheldonMonday\nApril23rd,2018,at 02:00p.m.at AbbottLaboratories（Pakistan)Limited,8thFloor,Faysal House,\nKarachi,considered and approved thefinancialresultsof thecompany asfollows:\nJan-Mar\nJan-Mar\n2018\n2017\n(Rupees'000)\nSales-net\nDomestic\n5,983,602\n5,127,078\nExport\n348,922\n267,520\n6,332,524\n5,394,598\nCostofgoodssold\n4,048,114\n3,397,558\nGross Profit\n2,284,410\n1,997,040\nSelling and distributionexpenses\n1,233,696\n916,883\nAdministrativeExpenses\n128,342\n100,567\nOthercharges\n135,764\n141,365\nOtherincome\n114,022\n118,651\n1,379,151\n1,044,793\n905,259\n952,247\nFinance Costs\n3,323\n2,131\nProfitbeforeTaxation\n901,936\n950,116\nTaxation\n-current\n298,965\n264,922\n-deferred\n(17,261)\n(19,569)\n281,704\n245,353\nProfitfortheperiod\n620,232\n704,763\n(Rupees)\nEarningspershare-basic/diluted\n6.34\n7.20\nAbbott\nA Promise for Life",
+   "ocr_conf_mean": 0.9686,
+   "ocr_conf_min": 0.8979,
+   "n_lines": 86
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "a\nWe will sending you 200 copies of printed Accounts for distribution amongst the TRECertificate holders\nof theExchange.\nYours faithfully,\nABBOTTLABORATORIES(PAKISTAN)LIMITED\nSYEDANISAHMED\nCHIEFEXECUTIVE&\nMANAGINGDIRECTOR\nAbbott\nA Promisefor Life",
+   "ocr_conf_mean": 0.9658,
+   "ocr_conf_min": 0.9337,
+   "n_lines": 10
+  }
+ ]
+}

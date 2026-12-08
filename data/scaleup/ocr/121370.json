@@ -1,0 +1,50 @@
+{
+ "doc_id": "121370",
+ "ocr_version": 2,
+ "n_pages_total": 66,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "More than Just a Bank\nQuarterly Report - September 30, 2018",
+   "ocr_text": "HBL\nMore than Just a Bank\nQuarterly Report - September 30, 2018",
+   "ocr_conf_mean": 0.9935,
+   "ocr_conf_min": 0.9871,
+   "n_lines": 3
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  },
+  {
+   "page": 3,
+   "embedded_text": "Corporate Information\t\n2\nCondensed Interim Consolidated Financial Statements\t\n3\nDirectors’ Review - English\t\n4\nDirectors’ Review - Urdu\t\n7\nCondensed Interim Consolidated Statement of Financial Position\t\n11\nCondensed Interim Consolidated Profit & Loss Account \t\n12\nCondensed Interim Consolidated Statement of Comprehensive Income \t\n13\nCondensed Interim Consolidated Statement of Changes in Equity \t\n14\nCondensed Interim Consolidated Cash Flow Statement \t\n15\nNotes to the Condensed Interim Consolidated Financial Statements \t\n16\nCondensed Interim Unconsolidated Financial Statements\t\n33\nDirectors’ Review - English\t\n34\nDirectors’ Review - Urdu\t\n37\nCondensed Interim Unconsolidated Statement of Financial Position \t\n41\nCondensed Interim Unconsolidated Profit & Loss Account \t\n42\nCondensed Interim Unconsolidated Statement of Comprehensive Income \t\n43\nCondensed Interim Unconsolidated Statement of Changes in Equity \t\n44\nCondensed Interim Unconsolidated Cash Flow Statement \t\n45\nNotes to the Condensed Interim Unconsolidated Financial Statements \t\n46\nTable of Contents\n01\nQUARTERLY REPORT - SEPTEMBER 2018",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "Corporate Information\nBoard of Directors\nMr. Sultan Ali Allana\nChairman\nMr. Shaffiq Dharamshi\nDirector\nMr. Moez Ahamed Jamal\nDirector\nMs. Sadia Khan\nDirector\nMr. Salim Raza\nDirector\nDr. Najeeb Samie\nDirector\nMr. Agha Sher Shah\nDirector\nMr. Muhammad Aurangzeb\nPresident & CEO\nChief Financial Officer\t\nMr. Rayomond Kotwal\t\n\t\n\t\nCompany Secretary\t\n\t\nMs. Neelofar Hameed\t\n\t\nLegal Advisors\t\n\t\nMandviwalla and Zafar\t\nLegal Consultants and Advocates\t\n\t\n\t\nAuditors\t\n\t\nA.F. Ferguson & Co.\t\n\t\nChartered Accountants\t\nShare Registrar\nCentral Depository Company of Pakistan Limited \nCDC House, 99 – B, Block ‘B’, \t\n\t\n\t\nS.M.C.H.S., Main Shahra-e-Faisal\t\n\t\n\t\nKarachi – 74400, Pakistan\t\n\t\n\t\nTel: Customer Support Services \t\n\t\n\t\n(Toll Free) 0800-CDCPL (23275)\t\n\t\n\t\nFax:  (92-21) 3432-6053\t\n\t\n\t\nEmail: info@cdcpak.com\t\n\t\n\t\nWebsite: www.cdcpakistan.com\nHBL Corporate Secretariat\nPhone: (92-21) 3713-7543\nFax: (92-21) 3514-8370\t\n\t\n\t\n\t\nHead Office\nHabib Bank Limited\nHabib Bank Plaza\nI.I. Chundrigar Road,\nKarachi-75650, Pakistan\nPhone: (92-21) 32418000 [50 lines]\nRegistered Office\nHabib Bank Limited\n9th Floor, Habib Bank Tower,\nJinnah Avenue, Blue Area,\nIslamabad, Pakistan.\t\nPhone:(92-51) 2270856, (92-51) 2821183\nFax: (92-51) 2872205\nWebsites:\nCorporate Website:\nwww.hbl.com\nInternet Banking:\nwww.hblibank.com.pk\nQUARTERLY REPORT - SEPTEMBER 2018\n02",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 5,
+   "embedded_text": "Condensed\nInterim\nConsolidated\u0003\nFinancial\u0003\nStatements\n03\nQUARTERLY REPORT - SEPTEMBER 2018",
+   "ocr_text": "Condensed\nInterim\nConsolidated\nFinancial\nStatements\nQUARTERLY REPORT - SEPTEMBER 2018\n03",
+   "ocr_conf_mean": 0.9926,
+   "ocr_conf_min": 0.97,
+   "n_lines": 7
+  }
+ ]
+}

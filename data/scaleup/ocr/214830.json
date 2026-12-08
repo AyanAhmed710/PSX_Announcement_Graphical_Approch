@@ -1,0 +1,16 @@
+{
+ "doc_id": "214830",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "ptcl|ufone4G\nNo.ASECT/INFO/PSX/2023-1\nDated:September12,2023\nThe General Manager\nPakistanStockExchangeLimited,\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nSubject:\nChange of Company Secretary\nDear Sir,\nWe have toinform you that Ms.Saima Akbar Khattak Company Secretary has ceased to be\nthe Company Secretary of the Company w.e.f. September 12, 2023 and Ms. Zahida Awan has\nbeen appointed asCompanySecretary.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours Sincerely,\nHatemMohamedBamatraf\nPresidentand Group CEO\nPakistanTelecommunicationCompanyLtd.\nPTCL Group Head Office,Plot 55C,JinnahAvenue,BlueArea,Islamabad www.ptcl.com.pk",
+   "ocr_conf_mean": 0.9778,
+   "ocr_conf_min": 0.9227,
+   "n_lines": 20
+  }
+ ]
+}

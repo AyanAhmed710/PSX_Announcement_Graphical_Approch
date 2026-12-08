@@ -1,0 +1,16 @@
+{
+ "doc_id": "250021",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/6} /2025\nMarch24,2025\nTheGeneralManager\nPakistanStockExchangeLimited\nStock Exchange Building\nStock Exchange Road\nKarachi\nDear Sir\nSubject:\nChange of Director-Askari Bank Limited\nWehave to inform you that Maj Gen Muhammad Zafar Iqbal, HI (M) (Retd) has been appointed\nasNon-Executive Director w.e.f.March 21,2025 in place of Mr.Arif Ur Rehman,subject toFit\n&ProperTestclearancefrom theStateBankof Pakistan.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours truly\nSyedAliSafdarNaqxi\nCompany Secretary\nAskari BankLimited,CompanySecretaryOffice,\nPlot#18,4thFloor,NPTBuilding,F-8Markaz,Islamabad.-Pakistan,\nPABX:+92512857424-39,FaX:+92512857448,SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9676,
+   "ocr_conf_min": 0.9422,
+   "n_lines": 22
+  }
+ ]
+}

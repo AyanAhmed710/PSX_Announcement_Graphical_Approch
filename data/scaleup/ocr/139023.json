@@ -1,0 +1,16 @@
+{
+ "doc_id": "139023",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Pakistan State Oil Company Limited\nPSO\nPSOHouse,Khayaban-e-lqbal,Clifton,Karachi-75600,Pakistan.\nUAN:111-111-PSO(776),Website:www.psopk.com\nRef.:CS/PSO/484\nTheGeneralManager\nNovember07,2019\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi-74000\nDear Sir,\nSubject:\nCreditofFinal CashDividend\nWe are pleased to inform you that the final cash dividend @ Rs.5/- per share, i.e.50%for the\nyear ended June 30, 2019 has been credited electronically into the designated bank accounts of\nthe shareholders of the Company on November 07, 2019.\nYours sincerely\nfor Pakistan State Oil Company Limited\nRashid Umer Siddiqui\nCompany Secretary\nMCS-001",
+   "ocr_conf_mean": 0.9751,
+   "ocr_conf_min": 0.9152,
+   "n_lines": 22
+  }
+ ]
+}

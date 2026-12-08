@@ -1,0 +1,16 @@
+{
+ "doc_id": "122753",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Sui Southern Gas\nCompany Limited\nSSGC\n17November2018\nBS/Director-Res/2018\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchange Road\nKarachi.\nSubject:ResignationoftheDirector\nDear Sir,\nWehave toinformyou thatourDirectorsMr.Abdul Ghufran and AghaSher Shah\nhaveceased tobe theDirectoroftheCompanyw.e.f.November17,2018.\nYoumayplease inform theTRE CertificateHoldersof theExchangeaccordingly.\nYoursSincerely,\nShoaibAhmed\nCompanySectetar\nSSGCHouse,SirShahSulemanRoad,Gulshan-e-lqbal,P.O.Box17989Karachi-75300\nPABXTelephone:9921000,Fax92-21-99231550Website:www.ssgc.com.pk",
+   "ocr_conf_mean": 0.9774,
+   "ocr_conf_min": 0.9075,
+   "n_lines": 20
+  }
+ ]
+}

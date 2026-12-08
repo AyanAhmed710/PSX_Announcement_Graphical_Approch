@@ -1,0 +1,16 @@
+{
+ "doc_id": "128369",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCBBankLimited\nCompanySecretaryOffice\n6thFloor,MCBHouse,\n15-Main Gulberg,Jail Road,\nLahorePakistan\nMCB\nT:+92-42-36041621\nBankforLife\nE:cat@mcb.com.pk\nSE-100(5F)2019/17\nApril 05,2019\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDearSir,\nSubject:\nCreditofFinalCashDividend（D-66)\nMCBBankLimited\nWe arepleased toinformyou thattheFinal CashDividend(D-66)@PKR.4.00per share,i.e.\n40%fortheyearendedDecember31,2018hasbeencreditedelectronicallyintothe\ndesignatedbankaccountsoftheshareholdersoftheBankonApril o5,2019.\nYourstruly,\nFidaAliMirza\nCompanySecretary\nRegisteredOffice:MCBHouse,15MainGuberg,JailRoad,Lahore,Pakistan\nE:info@mcb.com.pk\nwww.mcb.com.pk\nHU:+9242111000622\nT:+924236041998-9",
+   "ocr_conf_mean": 0.974,
+   "ocr_conf_min": 0.9081,
+   "n_lines": 31
+  }
+ ]
+}

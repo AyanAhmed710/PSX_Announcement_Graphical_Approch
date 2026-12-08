@@ -1,0 +1,16 @@
+{
+ "doc_id": "116021",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "ARL\nATTOCKREFINERYLIMITED\nARL/FA/ca/1,500.01/12409\nJuly13,2018\nThe General Manager,\nPakistanStockExchangeLimited,\nStock Exchange Building,\nStockExchange Road,\nKarachi.\nDear Sir,\nINFORMATIONUNDERREGULATIONNO.5.6.1(d)OFPSXRULEBOOK\nPursuanttoRegulationNo.5.6.1 (d)of Rule Bookof PSX,this is toinformyou that\nMr.Shuaib A.Malik, Chairman / Director has purchased shares of Attock Refinery\nLimitedasperbelowdetails:\nRate (Rs.) per share\nincludingbrokerage,\nDate of\nForm of share\nNo.of shares\ncommission,CVTand\ntransaction\ncertificate\nothers\nElectronicinto\n12.07.2018\n200\n195.4602\nCentral Depository\nSystem\nKindlyinform theTRE CertificateHolders of theExchange accordingly.\nYours truly,\n(SAIF-UR-REHMANMIRZA)\nCompany Secretary\nREFINERYP.O.MORGAH,RAWALPINDI,PAKISTAN\nTele:(92-51)5487041-45,Telefax:(92-51)5487254,E-mail:info@arl.com.pk",
+   "ocr_conf_mean": 0.9851,
+   "ocr_conf_min": 0.9478,
+   "n_lines": 35
+  }
+ ]
+}

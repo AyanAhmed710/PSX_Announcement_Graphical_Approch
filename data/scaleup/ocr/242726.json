@@ -1,0 +1,49 @@
+{
+ "doc_id": "242726",
+ "ocr_version": 2,
+ "n_pages_total": 15,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Investor Briefing\nQ3’ 2024",
+   "ocr_text": "FAUJIFOODS\nInvestor Briefing\nQ3' 2024",
+   "ocr_conf_mean": 0.9752,
+   "ocr_conf_min": 0.9446,
+   "n_lines": 3
+  },
+  {
+   "page": 2,
+   "embedded_text": "TASTE\nCUSTOMERS\nEMPLOYEES\nSTAKEHOLDERS \nFauji Foods Purpose",
+   "ocr_text": "Fauji Foods Purpose\nUnleashing Pakistan's Promise\nIn Everything We Touch\nTASTE\nCUSTOMERS\nEMPLOYEES\nSTAKEHOLDERS\nFAUJIFOODS",
+   "ocr_conf_mean": 0.99,
+   "ocr_conf_min": 0.9694,
+   "n_lines": 8
+  },
+  {
+   "page": 3,
+   "embedded_text": "Fauji Foods | Shareholders & Portfolio\nStrong Patronage\nDairy Portfolio\nCereal Portfolio",
+   "ocr_text": "Fauji Foods\nsTShareholders&Portfolio\nnurpur\nDAIRY\nROZANA\nprpur\nDairy Portfolio\nDESIGHEE\nFujf\nCORN\nKHEER\nFLAKES\nCereal Portfolio\nJELLY\nStrong Patronage\nEFFC\nFFBL\nFauji Fertilizer Bin Qasim Limited\nMPCL\nFAUJIFOODS",
+   "ocr_conf_mean": 0.9412,
+   "ocr_conf_min": 0.5599,
+   "n_lines": 20
+  },
+  {
+   "page": 4,
+   "embedded_text": "Our Story\n2021 - 2024",
+   "ocr_text": "Our Story\n2021 - 2024",
+   "ocr_conf_mean": 0.9746,
+   "ocr_conf_min": 0.9522,
+   "n_lines": 2
+  },
+  {
+   "page": 5,
+   "embedded_text": "Our Transformation Story | 2021 - 2024\nFueling Growth\nCost Efficiencies\nCapability\nDriving Sustainable and Profitable Growth\nKey Enablers\nPortfolio \nPivot\nB2B\nSales\nRoute to \nMarket\nEnergy \nEfficiency\nRecipe \nOptimization\nPackaging \nEfficiency\nPeople\nProcesses\nDigitalization",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "279375",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "HONDA\nHondaAtlasCars(Pakistan) Ltd.\n43-km,Multan Road,\nMangaMandi,Lahore.(Pakistan)\nTel:(042)-35384671-80\nFax:(042)-35384691-92\nWeb:www.honda.com.pk\nJune 30, 2026\nThe General Manager,\nPakistan Stock Exchange\nStockExchangeBuilding\nStock Exchange Road,\nKarachi. Ph # 111-001-122\nAppointmentofNewVicePresident&CompanySecretary\nSubject:\nDear Sir,\nWe have to inform you that Mr. Mujahid Ul Mulk has been appointed as Vice President &\nCompany Secretary with effect from July 01, 2026, in place of Mr. Maqsood ur Rehman Rehmani.\nYou may please inform the members of the Exchange accordingly.\nThanking you.\nYours truly,\nFor Honda Atlas Cars(Pakistan) Limited,\nWalud\n(MasayaWakuda)\nPresident & CEO",
+   "ocr_conf_mean": 0.9767,
+   "ocr_conf_min": 0.8275,
+   "n_lines": 25
+  }
+ ]
+}

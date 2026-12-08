@@ -1,0 +1,32 @@
+{
+ "doc_id": "267021",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "KAPCO\nKotAdduPowerCompanyLimited\n5 B/3,Gulberg III\nLahore54660,Pakistan\nUAN+9242111152726\nPABX+924235772912-16\nFax+924235772922\nRef:KAPCO/2025/PSX/L-018\nDecember10,2026\nPage| 1\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchange Road\nKarachi\nDISCLOSUREOFMATERIALINFORMATION\nDear Sirs,\nPursuanttoSection96oftheSecuritiesAct,2015readwiththeRuleBookofthePakistanStock\nExchange,wewrite todisclose thattheNational ElectricPowerRegulatoryAuthority(\"NEPRA\")\nhasissueditsdecisiondatedDecember9,2025inthematterofthemotionforleaveforreview\nfiledbytheCompanyagainstNEPRA'sdecisiondatedSeptember23,2025inthematterof\nreferencegenerationtariff.\nInitsdecision,NEPRAhas,interalia:\n(a)decidedtorevisethetarifftableasattachedheretoinAnnexAsupersedingthetariff\ntablepreviouslyapprovedunderitsdeterminationofSeptember23,2025(andas\ncommunicatedtoPSXundercoverofletterSeptember26,2025bearingReferenceNo.\nKAPCO/2025/PSX/L-015);\n(b)decidedtoprovisionallyextendtheCompany'stariffterm,whichshallbeapplicablefor\nthetermtobeapprovedbyitintheIntegratedGenerationCapacityExpansionPlan\n(IGCEP).Duringtheinterimperiod,theCompanywillbeentitledtoreceivethecapacity\npaymentsasper theapproved tariff.Upon approval ofIGCEP alongwiththeinclusionof\ntheCompany,thetermoftariffshallbeautomaticallyextended till theexpirydatein\nIGCEPor3yearsasperTripartitePowerPurchaseAgreement(TPPA),whicheverisearlier;\nand\n(c)decidedthattheinventorycostofLSFOstockprocuredunderoutgoing/expiredpower\npurchaseagreementwill beconsidered asthelowerofactual averagepriceorprevailing\nmarketprice.\nTheCompanywillaccordinglyproceedwithobtaininginternalcorporateapprovals.\nPower Project\nRegistered Office\nKotAdduPowerComplex\nOfficeNo.309,3\"Floor\nKotAddu,DistrictMuzaffargarh\nEvacueeTrust Complex\nPunjab-Pakistan\nAghaKhanRoad,F5/1\nPABX+92662301041-49\nIslamabad,Pakistan\nFax +92 66 230 1025\ninfo@kapco.com.pk\nwww.kapco.com.pk",
+   "ocr_conf_mean": 0.9789,
+   "ocr_conf_min": 0.92,
+   "n_lines": 51
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "KAPCO\nPage | 2\nYou are requested to disseminate the information to the Members of the Exchange accordingly.\nYours faithfully,\nforKotAdduPowerCompanyLimited\neyu\nA.Anthony Rath\nCompanySecretary\nEnclosure:Asstated\nCopy to:\n>Executive Director/HOD,Offsite -IIDepartment,Supervision Division,SECP,Islamabad",
+   "ocr_conf_mean": 0.9262,
+   "ocr_conf_min": 0.5119,
+   "n_lines": 11
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "KAPCO\nPage |3\nAnnex A\nTheRevisedGenerationTariff:\nComponents\nBlock\nGas/RLNG\nLSFO\nEnergyPurchasePrice (Rs./kWh):\nFuelCostcomponents\n1\n28.0173\n29.3071\n30.5644\n31.7398\nVO&M\n1\n0.9431\n0.9431\n1.0841\n1.0841\nCapacityPurchasePrice(Rs./kW/h):\nFixedO&M\n1,11\n0.5419\n0.5612\nCostofWorkingCapital\n1, 11\n0.1090\n0.1129\nROE\n1,11\n0.2721\n0.2818\nInsurance\n0.0587\n0.0608\nTotalCPP\n0.9818\n1.0167\n1.1259\n1.1659\nTotalCPP@87.2%(Rs/KWh)\nTotal Tariff (Rs/KWh)\n30.0863\n31.4162\n33.9899\n32.7743",
+   "ocr_conf_mean": 0.9544,
+   "ocr_conf_min": 0.5912,
+   "n_lines": 48
+  }
+ ]
+}

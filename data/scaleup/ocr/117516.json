@@ -1,0 +1,16 @@
+{
+ "doc_id": "117516",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCB\nBankfor Life\nSE-100(5F)2018/79\nSeptember03,2018\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDearSir,\nSubject:\nCreditofSecondInterimCashDividend(D-64)\nMCBBankLimited\nWearepleasedtoinformyouthatthesecondinterimcashdividend(D-64)@PKR.4.00pershare,\ni.e.40%fortheyearendingDecember31,2018hasbeencreditedelectronicallyintothedesignated\nbankaccountsof theshareholdersof theBankonAugust31,2018,inaccordancewiththe\nrequirementsoftheCompanies(DistributionofDividends)Regulations,2017.\nYourstruly,\nFidaAliMirza\nCompanySecretary\nMCBBankLimited\nRegistered Office:MCB Building,15-Main Gulberg,Lahore-Pakistan,UAN:+92-42-111-000-111，Website:www.mcb.com.pk\nCompanySecretaryOffice:6thFloor,MCBBuilding,15-MainGulberg,Lahore-Pakistan.Ph:+92-42-36041621Fax:+92-42-35776616\n-HA-\nAVIC",
+   "ocr_conf_mean": 0.9739,
+   "ocr_conf_min": 0.7624,
+   "n_lines": 25
+  }
+ ]
+}

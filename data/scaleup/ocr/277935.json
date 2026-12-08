@@ -1,0 +1,50 @@
+{
+ "doc_id": "277935",
+ "ocr_version": 2,
+ "n_pages_total": 25,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Corporate Briefing Session\nJune 1, 2026",
+   "ocr_text": "AGP\nwe value life\nAn OBS Group Company\nCorporate Briefing Session\nJune 1, 2026",
+   "ocr_conf_mean": 0.976,
+   "ocr_conf_min": 0.9407,
+   "n_lines": 5
+  },
+  {
+   "page": 2,
+   "embedded_text": "AGP MANAGEMENT REPRESENTATIVES\n2\nMuhammad Kamran Nasir\nGroup Chief Executive Officer\nJunaid Aslam\nChief Financial Officer\nMuhammad Asad Khan\nCompany Secretary\nMuhammad Kamran Mirza\nExecutive Director – OBS Group",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "Corporate Profile\nFinancial Performance\nMerger Overview\nOBS Pharma Overview\nQuestions and Answers\nTABLE OF CONTENTS\n3",
+   "ocr_text": "TABLE OF CONTENTS\nCorporate Profile\nFinancial Performance\nMerger Overview\nOBS Pharma Overview\nQuestions and Answers",
+   "ocr_conf_mean": 0.9924,
+   "ocr_conf_min": 0.9731,
+   "n_lines": 6
+  },
+  {
+   "page": 4,
+   "embedded_text": "CORPORATE PROFILE\n4",
+   "ocr_text": "AGP\nwevaluelife\nCORPORATE PROFILE",
+   "ocr_conf_mean": 0.9761,
+   "ocr_conf_min": 0.9525,
+   "n_lines": 3
+  },
+  {
+   "page": 5,
+   "embedded_text": "CORPORATE PROFILE\nBOARD OF DIRECTORS\nTariq Moinuddin Khan\nChairman\nMuhammad Kamran Nasir\nChief Executive Officer\nZafar Iqbal Sobani\nIndependent Director\nMaleeha Bangash\nIndependent Director\nKamran Nishat\nNon-Executive Director\nMahmud Yar Hiraj\nNon-Executive Director\nMuhammad Kamran Mirza\nNon-Executive Director\n5",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

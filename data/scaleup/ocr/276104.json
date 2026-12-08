@@ -1,0 +1,24 @@
+{
+ "doc_id": "276104",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Ghani Glass Limited\n39-L,ModelTownExt.Lahore,\nPakistan,54700.\n+92-42-111-949949,\nwww.ghaniglass.com\nApril 30, 2026\nNo.GGL/PSX/2026/06\nTheGeneralManager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi.\nDear Sir,\nSubject:MandatoryShariahDisclosuresforthehalfyearendedDecember31,2025\nIn compliance with the requirements of PSX Regulations 5.6.9A.1 and 5.6.9A.2,we enclose\nherewith theShariahDisclosuresforthehalfyearendedDecember31,2025.\nYou maypleaseinform theTRE Certificate holdersof theExchange accordingly.\nYours Sincerely,\nHafizMuhammadImranSabir\nCompanySecretary",
+   "ocr_conf_mean": 0.9805,
+   "ocr_conf_min": 0.9527,
+   "n_lines": 20
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Ghani Glass Limited\n39-L,ModelTownExt.Lahore,\nPakistan,54700.\n+92-42-111-949949,\nwww.ghaniglass.com\nGhani Glass Limited\nShariahComplianceDisclosure(Unconsolidated)\nUn-audited\nAudited\n31December\n30June\n2025\n2025\nRupees\nRupees\nCondensedInterimStatementoffinancialpositionliabilities\nShariahCompliant\nConventional\nCondensedInterimStatementoffinancialpositionassets\nShort-terminvestmentShariahCompliant\n80,745,783\n83,533,185\nBankbalancesShariahCompliant\n4,146,239,621\n3,766,863,005\nConventional\nUn-audited\nUn-audited\n31 December\n31 December\n2025\n2024\nRupees\nRupees\nCondensed InterimStatementofprofitorloss andothercomprehensiveincome\nRevenue earnedfromshariahcompliantbusinesssegment\n22,341,474,562\n21,957,961,384\nConventional\nOtherincome\nGain ondisposal onsaleoffixed assetsshariahcompliant-net\n1,119,705\n437.829\nExhcnage Gain/(loss)shariahcompliant-net\n(34,763,543)\n（43,334,140)\nConventional",
+   "ocr_conf_mean": 0.9759,
+   "ocr_conf_min": 0.8808,
+   "n_lines": 47
+  }
+ ]
+}

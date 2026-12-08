@@ -1,0 +1,16 @@
+{
+ "doc_id": "120049",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "The HubPower Company Ltd\n11thFloor,OceanTower\nT+92 21 35874677-86\nHUBCO\nBlock-9,Main Clifton Road\n+92 213583 9018\nKarachi,Pakistan\nF+92213587 0397\nPSX-3109\nOctober 12,2018\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStock Exchange Road\nKarachi\nDear Sir,\nClarification on News Item\nThis is to clarify the news article published in “The News International\" daily published on\nOctober 10, 2018. The article mentions about the suspension of power generation of five IPPs\nincluding Hubco's 1200MW (net) thermal power plant at Hub, Baluchistan (Plant). As mentioned\nin the article, we would like to highlight that Hub plant ran out of fuel on September 4, 2018\nbecause of circular debt,which is a known industry-wide issue.\nThe Company is of the view that the suspension of its Plant does not significantly impact its\nfinancial position.\nWe have informed the Power Purchaser and Government of Pakistan that this shutdown of the Hub\nPlant is a direct result and consequence of the default of CPPA(G) in payment of the overdue\namounts owed to theCompany.\nYou are requested to disseminate the information to the Members of the Exchange accordingly.\nYours Sincerely,\nShaharyaN Nashat\nCompany Secretary\nCC:TheDirectorEnforcement\nSecurities&ExchangeCommission ofPakistan\nGovernmentofPakistan\nNIC Building, Jinnah Avenue\nIslamabad.\nhubpower.com",
+   "ocr_conf_mean": 0.9816,
+   "ocr_conf_min": 0.9154,
+   "n_lines": 37
+  }
+ ]
+}

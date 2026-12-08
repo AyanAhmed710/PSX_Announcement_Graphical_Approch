@@ -1,0 +1,24 @@
+{
+ "doc_id": "144611",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Ghani GlassLimited\n39-L,ModelTownExt.,Lahore，\nPakistan,54700.\n+92-42-111949949,\nwww.ghaniglass.com\nNo.GGL/PSX/2020/3\nMarch16,2020\nTheGeneralManager\nPakistanStockExchangeLimited\nFax:021-111-573-329\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nMaterialInformation\nAs required underSection96and 131of theSecuritiesAct,2015 andClause5.6.1of the\nRuleBookof thePSx(disclosure ofmaterial informationtotheexchange),thisisto\ninformyouthatthefurnaceofpharmacontainerglassatourKarachiplanthasbeen\nclosedfortechnicalupgradationpurpose.\nYoumaypleaseinformtheTRECertificateholdersof theExchange accordingly.\nYours Sincerely,\nH\nHafizMuhammad ImranSabir\nCompany/Secretary\nCc:TheDirectorEnforcementDivision,SECP,Islamabad",
+   "ocr_conf_mean": 0.9797,
+   "ocr_conf_min": 0.9417,
+   "n_lines": 25
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Ghani GlassLimited\n39-L,ModelTownExt.,Lahore,\nPakistan,54700.\n+92-42-111949949,\nwww.ghaniglass.com\nDISCLOSUREFORMINTERMSOFSECTION96AND131OFTHESECURITIESACT,2015\nNameoftheCompany:GhaniGlassLimited\nDateofReport:March16,2020\nNameoftheCompany asspecified inMemorandum:GhaniGlass Limited\nCompany'sregisteredoffice:40-L,ModelTown,Lahore\nContactlnformation:042111949949\n\"This is to inform you that the furnace of pharma container glass at our Karachi plant\nhas been closed for technical up gradation purpose.\"\nForandonbehalfofGhaniGlassLimited\nH\nHafizMuhammadImranSabir\nCompany Secretary",
+   "ocr_conf_mean": 0.9747,
+   "ocr_conf_min": 0.9424,
+   "n_lines": 17
+  }
+ ]
+}

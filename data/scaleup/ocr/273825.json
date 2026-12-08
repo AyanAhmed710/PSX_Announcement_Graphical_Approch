@@ -1,0 +1,16 @@
+{
+ "doc_id": "273825",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "AGP\nwevaluelife\nAGP-Sec./391\nApril 08, 2026\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi.\nSUBJECT:CHANGEOFBOOKCLOSUREDATES\nDear Sir,\nAs requested by Pakistan Stock Exchange today to change the start of book closure from April 13, 2026\nto April 14, 2026.\nThe newbook closurewill beas under:\nThe Share Transfer Books of the Company will remain closed from April 14, 2026 to April 20, 2026 (both\ndays inclusive).\nPlease note that transferreceived at the office of the Company's Share Registrar, CDC Share Registrar\nServices Limited, situated at CDC House, 99-B, Block B, S.M.C.H.S., Main Shahrah-e-Faisal, Karachi -\n74400 at the close of business on April 13, 2026 willbe treated in time for the purpose of above entitlement\nto the transferees.\nYours Sincerely,\nMuhammadAsadKhan\nCompany Secretary",
+   "ocr_conf_mean": 0.9804,
+   "ocr_conf_min": 0.9541,
+   "n_lines": 23
+  }
+ ]
+}

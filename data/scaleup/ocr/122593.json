@@ -1,0 +1,24 @@
+{
+ "doc_id": "122593",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Credit of Final\nIbrahim\nFibres\nCash Dividend\nLimited\nWearepleasedtoinformourshareholdersthatthefinalcashdividendattherate\nofRs.1.50/-per share （i.e.15%)hasbeen credited onNovember 13,2018,\nthroughelectronicmodedirectlyintothedesignatedbankaccountof the\nshareholderswhohavesubmitted theirCNICandinternationalBankAccount\nNumbers (IBAN).\nIn ordertocomplywiththerequirementsofsection242of the CompaniesAct,\n2017andsubsequentnotification throughSRO1145(1)2017ofSecuritiesand\nExchange Commission of Pakistan,the Company has withheld dividend of\nthoseshareholders whohave stillnotprovided their completebankdetails,\nincludingIBAN.\nAccordingly,shareholders are advised to contact the company's shares\nregistrar/CDC/broker alongwithlegibleandvalidcopyoftheirCNICand\nprovidecompletebank detailsincluding24 digitsIBANbyfiling theform\npostedatthecompany'swebsite.\nThe Central Depository Company (CDC)has developed a Centralized Cash\nDividend Register(CCDR),as eservices webportal which would incorporate\ndetails pertaining tocashdividends paid/unpaid or withheld by listed\ncompanies. This is to facilitate the shareholders inretrieving details of cash\ndividendsfrom centralized register.The Shareholdersmay access the CCDR\nviahttp://eservices.cdcaccess.com.pk.Inaddition,theDividend/ZakatandTax\nDeduction Report can also be obtained directly from yourParticipant(Stock\nbroker)which hasbeenprovided to them on their CDS terminals.Moreover,\nyouwill alsoreceive acopyof thisreportonyourProvided/Registered email\naddresses.\nKarachi\nMuhammadLabeebSubhani\nNovember14,2018\nCompanySecretary\nwww.igcpk.com\n15x3",
+   "ocr_conf_mean": 0.9743,
+   "ocr_conf_min": 0.9438,
+   "n_lines": 35
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Ibrahim\nFibres\nLimited\n(15%).0\n201\n(BAN)CNIC\n1145)2012422017\n-UIBAN\nCN\nS1BA\n-\n(CCDR)(CDC\nCCDR\n/http://eservices.cdcaccess.com.pk\n201814\nwww.igcpk.com\nSize: 16x3",
+   "ocr_conf_mean": 0.7836,
+   "ocr_conf_min": 0.5063,
+   "n_lines": 17
+  }
+ ]
+}

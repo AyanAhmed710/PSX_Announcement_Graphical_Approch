@@ -1,0 +1,24 @@
+{
+ "doc_id": "150366",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "URS\nTHATTACEMENT\nUKAS\nCOMPANYLIMITED\nQUALITY\nMANAGEMENT\n043-A\nFORM20\nJuly 28,2020\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchange Building\nStockExchangeRoad\nKarachi\nSubject:ChangeofChairman\nDearSir\nWehavetoinformyouthatMs.NaheedMemonhasceasedtobeChairpersonofthe\nBoardofDirectorsoftheCompanywitheffectfromJuly17,2020andMr.Khawaja\nMuhammadSalmanYounishasbeenappointedasChairmanoftheBoardofDirectors\nof theCompany.\nYoumaypleaseinformthemembersoftheExchangeaccordingly.\nRegards\nMuhammadAbidKhan\nCompany Secretary\nHead Office:\nFactory:",
+   "ocr_conf_mean": 0.984,
+   "ocr_conf_min": 0.9332,
+   "n_lines": 26
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Head Office:\nTHATTA CEMENT\nCOMPANY\nRegards\nStock Exchange Road\nStock Exchange Building\nCompany Secretary\nMuhammad Abid Khan\nYou maypleaseinform the members of theExchange accordingly.\nof the Company.\nMuhammad SalmanYounishasbeenappointed asChairman of theBoard ofDirectors\nBoardof Directorsof theCompanywitheffectfromJuly17,2020and Mr.Khawaja\nWehave to inform you thatMs.Naheed Memon hasceased tobeChairperson of the\nDear Sir\nSubject:ChangeofChairman\nKarachi\nPakistanStockExchangeLimited\nThe General Manager\nJuly 28, 2020\nLIMITED\nFORM20\nFactory:\nURS\nB",
+   "ocr_conf_mean": 0.9649,
+   "ocr_conf_min": 0.7389,
+   "n_lines": 24
+  }
+ ]
+}

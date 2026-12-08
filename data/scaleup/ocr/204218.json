@@ -1,0 +1,24 @@
+{
+ "doc_id": "204218",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTECHEMICAL\nLOTTEChemicalPakistanLtd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n14March2023\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nSubject:\nMaterial Information\nDear Sir,\nInaccordancewithSection96and131of theSecuritiesAct,2015andclause5.6.1ofPSX\nRegulations,weherebyconveythefollowing information:\nDuetothecurrenteconomicsituationprevalentinthecountryinrelationtotheforeignexchange\nreservesanditsimpactontheabilityofbankstoopenletterofcreditforimportofrawmaterials,\nthe Company isunable to continue its production activities.Therefore,the Company has\ndecidedtotemporarilysuspend itsPlantoperationsfrom15March2023tillfurthernotice.\nAdisclosureformisattachedherewithasAnnexure-A.\nYou may please inform theTRECertificateHolders of theExchange,accordingly.\nYours sincerely,\nTaise\nFaisalAbid\nCompany Secretary\nCC:\nDirector/HOD\nSurveillance,SupervisionandEnforcementDepartment\nSecuritiesandExchangeCommissionofPakistan\nNICBuilding,63JinnahAvenue\nBlueArea,Islamabad",
+   "ocr_conf_mean": 0.9698,
+   "ocr_conf_min": 0.8827,
+   "n_lines": 32
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "DISCLOSUREFORM\nAnnexure-`A'\n(Securities Act,2015)\n14March2023\nNameoftheCompany\nLotteChemicalPakistanLimited\nDateofReport(Dateof\n14March2023\nearliesteventreportedif\napplicable)\nExactName\nof\nthe\nLotteChemicalPakistanLimited\nCompany as specified in\nitsMemorandum\nEZ//P-4.EasternIndustrialZone,PortQasim,Karachi\nRegistered\ndaddress\nof\ntheCompany\nFaisalAbid\nContactInformation\nCompany Secretary\nTelephoneNumber:+9221-111-568-782(Ext-114)\nFaxNumber:+922134169119\nDisclosure\nof\nprice\n“Due to the currenteconomic situationprevalent in the countryin\nrelation to the foreign exchangereservesand its impacton the\nsensitive\n/\ninside\nabilityofbankstoopenletterofcreditforimportofrawmaterials,the\ninformation\nby\nthe\nCompanyisunable tocontinueitsproductionactivities.Therefore,\nCompany  in\nterms\nof\ntheCompanyhasdecidedtotemporarilysuspenditsPlant\nSecuritiesAct,2015\noperationsfrom15March2023tillfurthernotice.\"\nHaise\nFaisal Abid\nCompanySecretary\nLOTTE CHEMICAL",
+   "ocr_conf_mean": 0.975,
+   "ocr_conf_min": 0.7898,
+   "n_lines": 49
+  }
+ ]
+}

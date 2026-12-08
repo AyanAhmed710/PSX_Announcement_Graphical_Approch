@@ -1,0 +1,33 @@
+{
+ "doc_id": "186337",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Service Industries Limited\nI\n--ffi-\nddttiA\nSIL/PSX/CS/115\nApril28,2022\nThe General Manager,\nPakistan Stock Exchange Limited,\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nServis House, 2-Main Gulberg\nLahore-54662 (Pakistan)\nPhone: (42) 5751990-96\nFax: (42) 5710593\nBY T.C.S & PUCARS\nSUBJECT:\nDear Sir,\nNOTICE TO SHAREHOLDERS\nAs per regulation 5.6.9(b) of the PSX Rule Book, please find enclosed herewith copy of notice for\nwithholding dividend of those shareholders, who still have not provided their valid CNIC /\nlnternational Bank Account Number (IBAN) details, to be published nationwide in daily newspapers\nBusiness Recorder and Nawa-i-Waqt on April 29,2022.\nThe above is submitted for information of the Exchange.\nThanking You.\nYours truly,\nFor SERVICE INDUSTRIES LIMITED\nEnclosed as above.\nWaheed Abhraf",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "SewisS\nSERVICEINDUSTRIES\nSLIMITED\nDIRECTCREDIT OF FINALCASH DIVIDEND\nThe Company has declared 75% final cash dividend in the\nAnnual General Meeting held on April 28, 2022.\nIncompliance of sub-regulation1of Regulation 6 of\nCompanies (Distribution of Dividends) Regulations, 2017,\nthe Companywill withhold dividend of thoseShareholders\nwhostillhavenotprovidedtheirvalidCNICandIBAN.\nShareholdersare once againrequested toprovideCNIC\nand IBAN details to the CDC Participant / CDC Investor\nAccountServices(in thecasewhereshares areheld in CDC)\nor toourSharesRegistrar(inthecasewhere shares areheld\ninphysical from),so that their dividend amount can be\ntransferred/credited directlyintotheirrespectiveBank\naccountsthroughelectronicmode.\nLahore\nWAHEEDASHRAF\nApril 29, 2022\nCompanySecretary\nServis House, 2 -Main Gulberg, Lahore",
+   "ocr_conf_mean": 0.9675,
+   "ocr_conf_min": 0.8853,
+   "n_lines": 22
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "Sewis\n75%202228\n207\nBANCNIC\nCNC（\nCDCCDCDCBAN\n202229",
+   "ocr_conf_mean": 0.8447,
+   "ocr_conf_min": 0.6488,
+   "n_lines": 7
+  }
+ ]
+}

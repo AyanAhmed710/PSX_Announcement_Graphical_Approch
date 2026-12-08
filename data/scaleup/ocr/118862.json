@@ -1,0 +1,49 @@
+{
+ "doc_id": "118862",
+ "ocr_version": 2,
+ "n_pages_total": 57,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "FOR THE YEAR ENDED JUNE 30, 2018\nAnnual",
+   "ocr_text": "ABL\nABL Cash Fund\nCash Fund\nAnnual\nReport\nFOR THE YEAR ENDED JUNE 30,2018\nABL Asset Management\nDiscover the potential",
+   "ocr_conf_mean": 0.9864,
+   "ocr_conf_min": 0.9518,
+   "n_lines": 8
+  },
+  {
+   "page": 2,
+   "embedded_text": "02\n05\n06\n07\n12\n14\n15\n16\n20\n21\n22\n23\n24\n54\n55\nVision\nMission & Core Values\nFund’s Information\nReport of the Directors of the Management Company\nFund Manager Report\nPerformance Table\nTrustee Report to the Unit Holders\nIndependent Auditors’ Report to the Unit Holders\nStatement of Assets and Liabilities\nIncome Statement\nStatement of Movement in Unit Holders’ Fund\nCash Flow Statement\nNotes to and Forming Part of the Financial Statements\nReport of the Directors of the Management Company (Urdu Version)\nJama Punji",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "VISION\nCreating Investment Solutions within\neveryone’s reach",
+   "ocr_text": "VISION\nCreating Investment Solutions within\neveryone's reach",
+   "ocr_conf_mean": 0.994,
+   "ocr_conf_min": 0.9913,
+   "n_lines": 3
+  },
+  {
+   "page": 4,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  },
+  {
+   "page": 5,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  }
+ ]
+}

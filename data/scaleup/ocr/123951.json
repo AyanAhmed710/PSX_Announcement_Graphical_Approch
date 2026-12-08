@@ -1,0 +1,16 @@
+{
+ "doc_id": "123951",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "EFFC\nFAUJI FERTILIZER COMPANY LIMITED\nRef: 6.4-K/SD/FFC\n01 January 2019\nTo:\nThe General Manager\nPakistan Stock Exchange (Guarantee) Ltd\nStock ExchangeBuilding\nStock Exchange Road\nKarachi - 74000.\nSubject:\nFFC Third Interim Dividend 2018\nDear Sir,\nWe are pleased to inform you that the dividend amounts in respect of\nThird Interim Dividend @ Rs. 1.80/- per share i.e 18% for the year ending 31st\nDecember 2018 have been credited into shareholders IBAN accounts' on 21\nDecember 2018.\nYours faithfully,\nCompany Secretary\nBrig Ashfaq Ahmed, SI(M) (Retired)\nSONATOWER,156,THEMALL,RAWALPINDI-PAKISTAN,P.OBOX:253\nTel:+(92) 51 8450001,UAN +(92) 51 111-332-111",
+   "ocr_conf_mean": 0.9755,
+   "ocr_conf_min": 0.9116,
+   "n_lines": 22
+  }
+ ]
+}

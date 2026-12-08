@@ -1,0 +1,16 @@
+{
+ "doc_id": "123471",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "JBL\nFUNDS\nCS/PSX/2018/140\nDecember17,2018\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nSUB:\nINTERIMDISTRIBUTIONFORTHEPERIODENDEDDECEMBER16,2018\nUBLLIQUIDUTYPLUSFUND&ALAMEENISLAMICCASHFUND\nWearepleased toinformyou that theChief ExecutiveOfficer,under the authoritygrantedby theBoard\nofDirectorsofUBLFundManagersLimited,hasapproved interimdistributionasbelow:\nUBLLIQUIDITYPLUSFUND\nAnInterimCashDividend for theperiod endedDecember16,2018,at Re.0.3109peruniti.e.0.31%.\nALAMEENISLAMICCASHFUND\nAn InterimCashDividend for the period endedDecember16,2018,atRe.0.3331peruniti.e.0.33%.\nThe above entitlement will be credited to unit holders, whose names appeared in the register of unit\nholdersatthecloseofbusinessonDecember14,2018\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYoursSincerely\nS.M.Aly Osman\nCompanySecretary\nUBLFUNDMANAGERSLIMITED\n+9221111825262\ninfo@ublfunds.com\n4Floor,STSMBuilding,BeaumontRoad,CivilLines,Karachi\nwww.ublfunds.com",
+   "ocr_conf_mean": 0.9766,
+   "ocr_conf_min": 0.8641,
+   "n_lines": 30
+  }
+ ]
+}

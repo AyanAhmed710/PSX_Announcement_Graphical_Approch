@@ -1,0 +1,50 @@
+{
+ "doc_id": "224481",
+ "ocr_version": 2,
+ "n_pages_total": 64,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "CondensedInterimFinancialStatements\nfarthequorterended31December2o23(Un-audited)\nContinued Excellence\nCorporate\nSocial\nResponsibility\nBond\nwith\nInnovative\nGrowers\nFarming\nCommunity\nEmpowerment\nJDW\nJDWSugarMillsLimited",
+   "ocr_conf_mean": 0.974,
+   "ocr_conf_min": 0.9045,
+   "n_lines": 15
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  },
+  {
+   "page": 3,
+   "embedded_text": "Before bringing life to a vision we have to see it first and for that we need people who \nspecialize in seeing the impossible. Here at JDW, we are proud of the visionary people \nwe have who take up the responsibility of creating opportunities for the future, not only \nfor our Company but for the whole community we operate in.\nWe believe life is about the betterment of the human condition; it’s about social \nawareness, and random acts of kindness that weave the soul of humanity. Together, \nwe all participate in weaving the social fabric; we should all therefore be patching the \nfabric when it develops holes. The change has begun, here at JDW, as we have started \nto unpack the challenges that encounter us, realizing that we each have a role that \nrequires us to change and become more responsible for shaping our community and \ncreating magic under JDW’s vision. A vision in which everyone is benefited, be it our \nshareholders, the farmers or you.\nOUR VISION IS\nto Create Opportunities for the Future.",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "For the Quarter Ended 31 December 2023\nCompany Review\n06\t Corporate Information01\nDirector’s Review\n10\t Director’s Review02\nCONTENTS\n0 2",
+   "ocr_text": "CONTENTS\n01\nCompany Review\n06 Corporate Information\n02\nDirector's Review\n10Director's Review\n02",
+   "ocr_conf_mean": 0.9947,
+   "ocr_conf_min": 0.9825,
+   "n_lines": 8
+  },
+  {
+   "page": 5,
+   "embedded_text": "Condensed Interim Consolidated\nFinancial Statements\n38\t Directors’ Review\n40\t Consolidated Statement of Financial Position\n41\t Consolidated Statement of Profit or Loss \n42\t Consolidated Statement of Comprehensive Income\n43\t Consolidated Statement of Cash Flows\n44\t Consolidated Statement of Changes in Equity\n45\t Notes to the Consolidated Financial Statements\n04\nCondensed Interim Unconsolidated\nFinancial Statements\n16\t Unconsolidated Statement of Financial Position\n17\t Unconsolidated Statement of Profit or Loss \n18\t Unconsolidated Statement of Comprehensive Income\n19\t Unconsolidated Statement of Cash Flows\n20\t Unconsolidated Statement of Changes in Equity\n21\t Notes to the Unconsolidated Financial Statements\n03\n0 3\nJDW SUGAR MILLS LIMITED",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

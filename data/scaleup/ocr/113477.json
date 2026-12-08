@@ -1,0 +1,16 @@
+{
+ "doc_id": "113477",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "fauji foods\nFFL/HO/CS\nApril 23,2018\nGeneral Manager\nPakistanStockExchangeLimited\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nDear Sir,\nRESIGNATIONBYADIRECTOR\nWehave to informyou that MalikAdnan Hayat Noon hasresignedfrom theBoard of Directors of\nFauji Foods Limited onApril 12,2018.\nYours sincerely,\nBrig Rizwan Rafi(Retd)\nCompany Secretary\nHeadOffice:3rdFloor,BahriaComplexTower,103A/B,\nwww.faujifoods.com\n+92-42-99205933-34\nShahrah-e-Quaid-e-Azam,Lahore.",
+   "ocr_conf_mean": 0.9673,
+   "ocr_conf_min": 0.8938,
+   "n_lines": 19
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "doc_id": "112169",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Ghani\nGhani GlassLimited\n39-L,Model TownExt.,Lahore，\nPakistan,54700.\n+92-42-111949949,\nwww.ghaniglass.com\nNo. GGL/PSX/2018/7\nMarch 30, 2018\nTheGeneralManager\nPakistanStockExchangeLimited\nFax:021-111-573-329\nStock Exchange Building\nStock Exchange Road\nKarachi.\nDear Sir,\nPAYMENTOFCASHDIVIDENDTHROUGHELECTRONICMODE(MONDATORY)\nEnclosed please find copies of newspaper clippings of the Notice (English &\nUrdu)regarding submissionofBankMandatewithInternational BankAccount\nNumber (IBAN)for payment of cash dividend electronically into the bank\naccountof the shareholderspublished in daily\"BusinessRecorder\"and\"Nawa-\ne-Waqt\"(combined editions;Karachi and Lahore) onFriday March 23,2018.\nYours Sincerely,\nH\nHafizMyhammadImranSabir\nCompayy Secretary\nEncl: As Above",
+   "ocr_conf_mean": 0.9782,
+   "ocr_conf_min": 0.9275,
+   "n_lines": 26
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "BUSINESSRECORDERKARACHIFRIDAY 23MARCH2018\nGHANI GLASS LIMITED\n'MIGless\nPayment of Cash Dividend through Electronic Mode (Mandatory\nIn.continuation of ournotice sent to shareholders on October06,2017\nthrough post,notice disseminated to Pakistan Stock Exchange on\nNovember06,2017 and notice published In newspaper (daly business\nrecorder and nawai-e-waqat) on January 31,2018.\nPursuant to the provisions of Section242of theCormpanies Act,2017,\nand clause4（9)of theCompanles（DistributionofDividends)\nRegulations,2017,it is mandatory for a llsted company to pay tash\ndividend.to the shareholders ONLY. through electronic mode directly\ninto thebank account designatedby the entitied shareholders.\nTherefore,in order to received dividends directly into their Bank\naccount, shareholders are requested to provlde their valid IBAN bank\naccount (containing 24 digits)as per the form placed at the Company's\nWebsite http://www.ghaniglass.com, to their respective Coc\nparticipant /CDC investor account services (in case of shareholding in\nbook entry form)or to our Shares Registrar:M/s.Corplink (Pvt) Ltd,\nWings Arcade,1-k, Commercial, Model Town, Lahore,\nEmail:corplink786@gmall.com(in case of shareholdingin physical form).\nKindlyNote thatCompany will.withheld the payment of cash dividend\n(dividend @ 10% as approved by the board in theirmeeting held on\nFebruary 26,2018) of a Shareholder where the Shareholder has not\nprovided the complete information or.documents as specified above.\nDated:March 21,2018\nHafiz Muhammad imran Sabir\nCompany Secretary.\nRRee",
+   "ocr_conf_mean": 0.9273,
+   "ocr_conf_min": 0.6302,
+   "n_lines": 29
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "2018237\n2017\n201831e2017\n5.2017）24220172\nyhttp://www.ghaniglass.com/\n(UA24)BAN\nnhyf（npyas\n-U/r/(in)corplink786@gmall.com\n26\n2018n)\nloy（10%.\n2018八21",
+   "ocr_conf_mean": 0.7195,
+   "ocr_conf_min": 0.5009,
+   "n_lines": 12
+  }
+ ]
+}

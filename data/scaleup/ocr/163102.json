@@ -1,0 +1,16 @@
+{
+ "doc_id": "163102",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "JAVEDAN\nCORPORATIONLIMITED\nMarch 08, 2021\nHafizMaqsoodMunshi,\nManager,\nCompanies and Securities Compliance-RAD,\nPakistan Stock Exchange.\nSubject:\nRe:UNUSUALMOVEMENTINPRICEORVOLUME\nThis is with reference to your letter PSX/GEN-337 dated 03rd March 2021, we hereby\nconfirm that the company is not aware of any matter or development which has caused\nor has resulted in substantial increase in trading volume of shares of Company.\nFurther the company has communicated any material or price sensitive information to\nthe regulatory authorities on timely basis and will continue to do the same asprescribed\nunder the regulations.\nYours truly,\nFor:JAVEDANCORPORATIONLIMITED\nMuneerGader\nCompany Secretary7\nJavedanCorporationLimited\nRegistered Office:1st Floor,Arif Habib Centre 23 M.T.Khan Road,Karachi.Pakistan-74000,Phone:+92(21)32468274Fax:+92(21)32466824\nSite Office:Naya Nazimabad,ManghopirRoad,Karachi-75890 Phone:+92(21)36770141-2,Mobile:+92(332) 3779670 UAN:111-511-611\nWeb:www.jcl.com.pk",
+   "ocr_conf_mean": 0.9787,
+   "ocr_conf_min": 0.945,
+   "n_lines": 23
+  }
+ ]
+}

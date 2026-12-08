@@ -1,0 +1,16 @@
+{
+ "doc_id": "269452",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "NBP\nNationalBankofPakistan\nHO/SBoD/37\nJanuary30,2026\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchange Building\nStockExchangeRoad\nKarachi.\nDear Sir,\nTENURECOMPLETIONOFCHAIRMANANDDIRECTORS\nWehavetoinformyouthattheChairmanandthefollowingDirectorshavecompleted their\ntenureontheBoardofNationalBankofPakistan:\nS.No.\nName\nPosition\n01\nMr.AshrafMahmoodWathra\nChairman\n02\nMr. Ali Syed\nDirector\n03\nMr.NasimAhmad\nDirector\nYou may please inform theTRE CertificateHoldersof theExchangeaccordingly.\nYours truly,\nHiul\n(S. M.Ali Zamin)\nEVP/Secretary(Board)\nSecretaryBoardofDirectors\nNBP,2ndFloor,HeadOffice,1.1.ChundrigarRoad,Karachi.Ph:99220224Fax:99220239\nWebsite:www.nbp.com.pk",
+   "ocr_conf_mean": 0.9697,
+   "ocr_conf_min": 0.5223,
+   "n_lines": 33
+  }
+ ]
+}

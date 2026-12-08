@@ -1,0 +1,24 @@
+{
+ "doc_id": "165718",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "gsk\nGlaxoSmithKlinePakistanLimited\n35-Dockyard Road,\nWest Wharf,\nKarachi-74000,\nPakistan\nApril 27, 2021\nUAN+92 21 111 475 725\nFax +922132314898\nwww.pk.gsk.com\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKARACHI.\nSubject:\nCERTIFIEDTRUECOPYOFRESOLUTION\nDear Sir,\nInaccordancewithclause5.6.9(b)oftheRuleBookofthePakistanStockExchangeLimited,\nwearepleasedtoencloseacertifiedtruecopyofResolutionpassedbytheShareholdersin\ntheAnnualGeneralMeetingheldonApril27,2021.\nKindregards\nYours sincerely,\nForandonbehalfof\nGlaxoSmithklinePakistanLimited\nMs. Mebar-e-Daraksha Ameer\nCompanySecretary\nFA.\nEncl:as above.",
+   "ocr_conf_mean": 0.9776,
+   "ocr_conf_min": 0.922,
+   "n_lines": 29
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "gsk\nGlaxoSmithKlinePakistanLimited\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nPakistan\nUAN+92 21 111 475 725\nFax +922132314898\nwww.pk.gsk.com\nEXTRACTFROMTHEDRAFTMINUTESOFTHEANNUALGENERALMEETINGOF\nGLAXOSMITHKLINEPAKISTANLIMITEDHELDONAPRIL27,2021\nITWASRESOLVEDTHATtheauditedFinancialStatementstogetherwithDirectors'and\nAuditors'ReportsfortheyearendedDecember31,2020areherebyapproved.\nITWASUNANIMOUSLYRESOLVEDTHATadividendofRs.6.5O/-perordinaryshareof\nRs.10each,fortheyearendedDecember31,2020asrecommendedbytheDirectorshereby\nbeandisdeclared,payabletotheMemberswhosenamesappearontheRegisterofMembers\nasonApril21,2021.\nITWASRESOLVEDTHATbya majorityof shareholderpresentMessrs.YousufAdil\nCharteredAccountants,beandareappointedasAuditorsof theCompanyfortheyearending\nDecember31,2021.\nCERTIFIEDTRUECOPY\nMEHAR-E-DARAKSHAAMEER\nCOMPANYSECRETARY\n无FA.",
+   "ocr_conf_mean": 0.9702,
+   "ocr_conf_min": 0.796,
+   "n_lines": 24
+  }
+ ]
+}

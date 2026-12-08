@@ -1,0 +1,33 @@
+{
+ "doc_id": "129009",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Meezan Bank\nThePremierIslamicBank\nBestBank\ninPakistan\nRecognized by\nPakistan Bar\nApril19,2019\nCS/PSX-14/076/2019\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nCreditofFinalCashDividend\nDear Sir,\nWearepleasedtoinformyouthatthefinalcashdividend@Rs.2/-persharei.e.20%fortheyearended\nDecember31,2018hasbeencreditedelectronicallyintothedesignatedbankaccountsoftheshareholders\noftheBankonApril17,2019.\nYours Sincerely,\nMuhammadSohail Khan\nCompanySecretary\nMeezanBankLtd.\nHeadOffice:MeezanHouse,C-25,EstateAvenue,SITE,Karachi-Pakistan.\nPABX:（92-21)38103500UAN:111-331-331&111-331-332www.meezanbank.com",
+   "ocr_conf_mean": 0.9805,
+   "ocr_conf_min": 0.9344,
+   "n_lines": 24
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "MeezanBank\nThe PremierIslamic Bank\nCredit of Final Cash Dividend\nWearepleasedtoinformourshareholdersthattheFinal\nCashDividend @20%ie.Rs.2/-per sharefortheyear\nendedDecember31,2018,approvedatthe23dAnnual\nGeneralMeeting(AGM)held on March28,2019 has\nbeencreditedonApril17,2019throughelectronicmode\ndirectlyintothedesignatedbankaccountsofthe\nshareholderswhohaveprovidedtheirvalidIntemational\nBankAccountNumber(IBANs\").\nFurthermore incompliance with the requrements of\nSection242ofCompaniesAct,2017andCompanies\n(Distribution ofDividends）Regulation2017.the Bank\nhaswithhelddividendofthoseshareholderswhohavenot\nprovidedtheirvalidIBANsorhaveprovidedincomplete\norincorrectbankaccountdetails.\nIn order toreceive thecash dividendwithheld by the\nBank as stated above shareholders arerequested to\ncontacttheBank'sShareRegistraratthebelowgiven\naddressparticipant/InvestorAccountServicesofCentral\nDepository Company of Pakistan(CDC)(asthe casemay\nbe)alongwithlegible copyof theirvalid CNIC and\nprovidecompletebank accountdetailsincludingvalid\nIBANsbyfillingtheformavailableonthefollowing linkat\ntheBank'swebsite.\nhttps://www.meezanbank.com/wp-content/themes/mb/d\nownloads/Dividend-Mandate-Form.pdf.\nORupdate theirIBANs detailsbydirectlyregistering\nthemselvesatCDCPortal\nwww.eipo.cdcaccess.com.pk/public/index.xhtml\nShare Registrar\nTHKAssociates(Pvt.)Limited\n1Floor,40-C,Block-6,P.E.C.H.S.\nKarachi-75400,UAN:021-111-000-322\nBy Orderof theBoard\nKarachi\nMuhammadSohail Khan\nApril 19,2019\nCompanySecretay\nwww.meezanbank.com\n24/7Call Center(021)111-331-331&(021)111-331-332",
+   "ocr_conf_mean": 0.9553,
+   "ocr_conf_min": 0.8149,
+   "n_lines": 42
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "21-202018\n(AGM）201928\n201917\nBA\n）2422017\n2017\nBAN\nANIC（\nRBAN\nhttps://www.meezanbank.com/wp-content/themes/mbl/\ndownloads/Dividend-Mandate-Form.pdf.\nnrm\nJNCDCSsUeiLU\n1U3#708110510\nwww.eipo.cdcaccess.com.pl/public/index.xhtml\n-UBAN\nTHK\n40C\nUAN:021-111-000-33275400-\nUGUAA\n201919\nwww.meezanbank.com\n(021)111-331-332(021)111-331-33124/7",
+   "ocr_conf_mean": 0.7824,
+   "ocr_conf_min": 0.5109,
+   "n_lines": 23,
+   "used_cls": true
+  }
+ ]
+}

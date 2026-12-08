@@ -1,0 +1,16 @@
+{
+ "doc_id": "282565",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": " pk.gsk.com\nGSK\nGlaxoSmithKline\nPakistanLimited\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nPakistan\nT+9221111475725\n11thSeptember2026\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nSubject:Creditof InterimCashDividend\nDear Sir,\nWe arepleased toinform you that the interim cashdividend @Rs.7.00per share i.e.70%for\nthehalfyearendedJune30th,2026hasbeencreditedelectronicallyintothedesignatedbank\naccountsof theshareholdersof theCompanyonSeptember11th,2026.\nYoumaypleaseinform theTRECertificateHoldersof theExchangeaccordingly.\nBest Regards,\nGlaxoSmithKlinePakistanLimited\nHina Mir\nCompany Secretary\nRegisteredinPakistan,registrationno.K-304of1948-49",
+   "ocr_conf_mean": 0.9826,
+   "ocr_conf_min": 0.9471,
+   "n_lines": 26
+  }
+ ]
+}

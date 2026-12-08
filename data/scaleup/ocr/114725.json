@@ -1,0 +1,16 @@
+{
+ "doc_id": "114725",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Service Industries Limited\nServis House,2-Main Gulberg\nSerwis\nLahore-54662(Pakistan)\nPhone:(42)5751990-96\nFax:(42)5710593\nSIL/PSX/CS/50\nMay22,2018\nThe General Manager,\nPakistanStockExchangeLimited,\nStockExchange Building,\nStockExchange Road,\nKarachi.\nSUBJECT:\nCREDITOFFINALCASHDIVIDEND\nDear Sir,\nWearepleasedtoinformyouthatthefinalcashdividendattherateofRs.22pershare\ni.e.,220%fortheyearendedDecember31,2017hasbeencreditedelectronicallyonMay21,\n2018intothedesignatedbankaccountof theshareholdersof theCompanywhohavesubmitted\ntheirvalidInternational BankAccountNumber(IBAN)and Computerized National IdentityCard\n(CNIC).\nYours sincerely,\nSERVICEINDUSTRIESLIMITED\nWalug\nWAHEEDASHRAF\nCompany Secretary",
+   "ocr_conf_mean": 0.9557,
+   "ocr_conf_min": 0.5744,
+   "n_lines": 26
+  }
+ ]
+}

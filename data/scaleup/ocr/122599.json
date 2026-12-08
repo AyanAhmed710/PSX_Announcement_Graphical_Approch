@@ -1,0 +1,33 @@
+{
+ "doc_id": "122599",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PAKISTANSTOCKEXCHANGELIMITED\nPSX/N-6402\nNOTICE\nNovember13,2018\nReproducedhereunderletterNo.NCCPL/OPS/NOV-18/07datedNovember12,2018dated\nNovember12,2018reCeivedfromNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED,\nregardingNoticeforDeclarationofSecurityEligibleforClearing andSettlementthroughNcss,\nforinformationofallconcerned.\nUKAS\nMASAGTEENT\nSGS\n005\nNational Clearing Company\nISO27001Certified\nMr.Richard Morin\nNCCPL/OPS/NOV-18/07\nManaging Director\nNovember 12, 2018\nPakistan Stock Exchange Limited (\"PSX\")\nStockExchangeBuilding,\nStock Exchange Road,\nKarachi.\nNOTICEFORDECLARATIONOFSECURITYELIGIBLE\nFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nDear Sir,\nPlease find attached Notice on the above subject.Werequest you to circulate a copyofthe Notice to all\nMembers of thePakistanStock Exchange at your earliest.\nWith kind regards,\nMuhammadAsif\nHead of Operations\nEncls: As above\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8thFloor,StockExchangeBuilding,StockExchangeRoad,Karachi-740o0,Pakistan.\nTel:(92-21)32460811-19 Fax:(92-21) 32460827 Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9722,
+   "ocr_conf_min": 0.678,
+   "n_lines": 34
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "UKAS\n00SGS\nMANAGTDENT\n005\nNational Clearing Company\nISO27001Certified\nToAll ClearingMembers\nNCCPL/OPS/NOV-18/06\nNovember12,2018\nNOTICEFORDECLARATIONOFSECURITYELIGIBLE\nFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nNotice isherebygiven that NationalClearingCompanyof Pakistan Limited declareDAWOoD\nHERCULES CORPORATION LIMITED-SUKUK-1&2 Certificates(annexure attached),eligible\nfor the clearing and settlement through National Clearing &Settlement System(\"NCSS\").Please ensure\nthe provision of trade feed for the said security effective from the date specified in the appended table:\nSettlement\nEligibility of Security\nSr.\nDate\nNo.\nEligibility /\nName of Security\nT+1\nTrade Date\nDAWOODHERCULESCORPORATIONLIMITED-\n14-Nov-2018\n15-Nov-2018\n1\nSUKUK-1Certificates\nDAWOODHERCULESCORPORATIONLIMITED-\n2\n14-Nov-2018\n15-Nov-2018\nSUKUK-2Certificates\nWith kind regards,\nMuhammadAsif\nHeadofOperations\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8thFloor,StockExchangeBuilding,StockExchangeRoad,Karachi-7400o,Pakistan.\nTel:(92-21)32460811-19Fax:(92-21)32460827Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9724,
+   "ocr_conf_min": 0.7592,
+   "n_lines": 40
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "NCSSELIGIBILITY\n14/11/2018\n14/11/2018\nDATE\nELIGIBLEFOR\nSLB\nX\nIDS\nDEBTMARKET\nDEBT MARKET\nDeclaration of NCSS Eligible Security\nAnnexure to Notice Dated:12-11-2018\nSECTOR\nBN\nLIMITED-SUKUK CERTIFICATES (2ND ISSUE)\nDAWOODHERCULESCORPORATION\nDAWOODHERCULESCORPORATION\nLIMITED-SUKUKCERTIFICATES\nCOMPANYNAME\nPK0017504017\nPK0017504025\nISIN\nSYMBOL\nDAWHSC1\nDAWHSC2\nCODE\nNCC\nS.NO.",
+   "ocr_conf_mean": 0.9646,
+   "ocr_conf_min": 0.5761,
+   "n_lines": 28,
+   "used_cls": true
+  }
+ ]
+}

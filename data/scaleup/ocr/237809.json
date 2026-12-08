@@ -1,0 +1,48 @@
+{
+ "doc_id": "237809",
+ "ocr_version": 2,
+ "n_pages_total": 5,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LaksonSquare,Building No.2,\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax:92-21-35684712\nWebsite:www.colgate.com.pk\n27September2024\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi\nDear Sir,\nWearepleasedtoencloseherewithextractoftheresolutionspassedbythemembersofthe\nCompanyintheAnnualGeneralMeetingheldon27September2024asperrequirement\nof thePSX Regulations 5.6.9(b).\nThanking you,\nYours faithfully,\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOOR AHMED)\nCompany Secretary",
+   "ocr_conf_mean": 0.9813,
+   "ocr_conf_min": 0.9461,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "LaksonSquare,BuildingNo.2\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax:92-21-35684712\nWebsite:www.colgate.com.pk\nEXTRACTOFTHERESOLUTIONPASSEDBY\nTHEMEMBERSINANNUALGENERAL\nMEETINGHELDONSEPTEMBER27,2024\n\"RESOLVED THAT Colgate-Palmolive (Pakistan) Limited (theCompany') be\nand is herebyauthorized to circulate its Annual Report includingAnnual Audited\nFinancial Statements,AuditorsReport,Directors’Report, Chairman’s Review\nReport andotherreportscontained therein toMembersof the Company throughQR\nenabled code and web link.\"\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOORAHMED)\nCompany Secretary",
+   "ocr_conf_mean": 0.9742,
+   "ocr_conf_min": 0.9475,
+   "n_lines": 17
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "Lakson Square,Building No.2\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax:92-21-35684712\nWebsite:www.colgate.com.pk\nEXTRACTOFTHERESOLUTIONPASSEDBY\nTHEMEMBERSINANNUALGENERAL\nMEETINGHELDONSEPTEMBER27,2024\n\"RESOLVEDthattheauditedfinancialstatementstogetherwith theDirectors\nand Auditors’reports thereonfor theyear ended June30,2024beand are\nhereby received, considered, adopted and approved.\"\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOOR AHMED)\nCompany Secretary",
+   "ocr_conf_mean": 0.9764,
+   "ocr_conf_min": 0.9401,
+   "n_lines": 15
+  },
+  {
+   "page": 4,
+   "embedded_text": "",
+   "ocr_text": "LaksonSquare,BuildingNo.2\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax:92-21-35684712\nWebsite:www.colgate.com.pk\nEXTRACTOFTHERESOLUTIONPASSEDBY\nTHEMEMBERSINANNUALGENERAL\nMEETINGHELDONSEPTEMBER27,2024\n\"RESOLVED that M/s A. F. Ferguson & Co., Chartered Accountants be and\nareherebyre-appointed as theAuditors of theCompany till the conclusion of\nthenextAnnual GeneralMeeting tobeheld in theyear2025at a remuneration\nthatmaybedeterminedbytheChairmanorChiefExecutiveinconsultation\nwith the Auditors.\"\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOOR AHMED)\nCompany Secretary",
+   "ocr_conf_mean": 0.9761,
+   "ocr_conf_min": 0.939,
+   "n_lines": 17
+  },
+  {
+   "page": 5,
+   "embedded_text": "",
+   "ocr_text": "Lakson Square,Building No.2\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax:92-21-35684712\nWebsite:www.colgate.com.pk\nEXTRACTOFTHERESOLUTIONPASSEDBY\nTHEMEMBERSINANNUALGENERAL\nMEETINGHELDONSEPTEMBER27,2024\n\"RESOLVEDthatafinalcashdividend@345%(Rs.34.50perordinary\nshareof Rs.10each)asrecommendedbytheBoardof Directorsofthe\nCompanybeandisherebydeclaredfortheyearendedJune30,2024and\nthe same be paid to the members of the Companywhose names appear in\ntheregisterofmembersonSeptember19,2024.Thisisinaddition to\ninterim cash dividend already paid at Rs.22.50 per share i.e. 225%.\"\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOOR AHMED)\nCompany Secretary",
+   "ocr_conf_mean": 0.9776,
+   "ocr_conf_min": 0.95,
+   "n_lines": 18
+  }
+ ]
+}

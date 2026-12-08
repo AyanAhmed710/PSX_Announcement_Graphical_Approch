@@ -1,0 +1,507 @@
+108 already done, 13 to OCR with 10 workers
+done in 1.9 min
+168 already done, 223 to OCR with 10 workers
+--- 20/223 docs, ~71 min left
+254264: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : bad allocation
+
+169775: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : bad allocation
+
+261953: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : bad allocation
+
+164389: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : bad allocation
+
+223447: FAILED Unable to allocate 63.9 MiB for an array with shape (1984, 1408, 3) and data type float64
+200573: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Sigmoid node. Name:'p2o.Sigmoid.0' Status Message: bad allocation
+
+--- 40/223 docs, ~49 min left
+265249: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Add node. Name:'p2o.Add.92' Status Message: bad allocation
+
+212234: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : bad allocation
+
+127494: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : bad allocation
+
+219170: FAILED Unable to allocate 63.9 MiB for an array with shape (1984, 1408, 3) and data type float64
+242495: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running ReorderOutput node. Name:'ReorderOutput_token_244' Status Message: bad allocation
+
+245148: FAILED Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py", line 287, in run
+    return self._sess.run(output_names, input_feed, run_options)
+onnxruntime.capi.onnxruntime_pybind11_state.RuntimeException: [ONNXRuntimeError] : 6 : RUNTIME_EXCEPTION : Non-zero status code returned while running Clip node. Name:'p2o.Clip.0' Status Message: bad allocation
+
+--- 60/223 docs, ~35 min left
+0 already done, 75 to OCR with 10 workers
+--- 20/75 docs, ~21 min left
+--- 40/75 docs, ~10 min left
+--- 60/75 docs, ~3 min left
+done in 15.6 min
+235 already done, 2072 to OCR with 10 workers
+243 already done, 2327 to OCR with 6 workers
+--- 20/2327 docs, ~841 min left
+267921: FAILED [Errno 28] No space left on device
+109351: FAILED [Errno 28] No space left on device
+164553: FAILED [Errno 28] No space left on device: 'D:\\PSX_Document_Description\\data\\scaleup\\ocr\\164553.json'
+115797: FAILED [Errno 28] No space left on device
+231378: FAILED [Errno 28] No space left on device
+243220: FAILED [Errno 28] No space left on device
+196238: FAILED [Errno 28] No space left on device
+167933: FAILED [Errno 28] No space left on device: 'D:\\PSX_Document_Description\\data\\scaleup\\ocr\\167933.json'
+190238: FAILED [Errno 28] No space left on device
+164179: FAILED [Errno 28] No space left on device: 'D:\\PSX_Document_Description\\data\\scaleup\\ocr\\164179.json'
+217843: FAILED [Errno 28] No space left on device
+268997: FAILED [Errno 28] No space left on device
+122161: FAILED [Errno 28] No space left on device
+215413: FAILED [Errno 28] No space left on device
+238626: FAILED [Errno 28] No space left on device
+=== restart 20:35:17
+111 already done, 2779 to OCR with 6 workers
+--- 20/2779 docs, ~794 min left
+--- 40/2779 docs, ~1083 min left
+--- 60/2779 docs, ~813 min left
+--- 80/2779 docs, ~653 min left
+--- 100/2779 docs, ~543 min left
+--- 120/2779 docs, ~489 min left
+--- 140/2779 docs, ~454 min left
+--- 160/2779 docs, ~431 min left
+--- 180/2779 docs, ~407 min left
+--- 200/2779 docs, ~398 min left
+318 already done, 4308 to OCR with 6 workers
+--- 20/4308 docs, ~851 min left
+--- 40/4308 docs, ~735 min left
+--- 60/4308 docs, ~1035 min left
+--- 80/4308 docs, ~1012 min left
+--- 100/4308 docs, ~947 min left
+MuPDF error: format error: too many kids in page tree
+
+--- 120/4308 docs, ~921 min left
+--- 140/4308 docs, ~914 min left
+--- 160/4308 docs, ~854 min left
+--- 180/4308 docs, ~817 min left
+--- 200/4308 docs, ~815 min left
+--- 220/4308 docs, ~780 min left
+--- 240/4308 docs, ~745 min left
+--- 260/4308 docs, ~716 min left
+--- 280/4308 docs, ~691 min left
+--- 300/4308 docs, ~664 min left
+--- 320/4308 docs, ~645 min left
+--- 340/4308 docs, ~627 min left
+--- 360/4308 docs, ~618 min left
+--- 380/4308 docs, ~609 min left
+--- 400/4308 docs, ~604 min left
+--- 420/4308 docs, ~588 min left
+--- 440/4308 docs, ~578 min left
+--- 460/4308 docs, ~571 min left
+--- 480/4308 docs, ~570 min left
+814 already done, 4644 to OCR with 6 workers
+--- 20/4644 docs, ~730 min left
+--- 40/4644 docs, ~634 min left
+--- 60/4644 docs, ~618 min left
+--- 80/4644 docs, ~559 min left
+--- 100/4644 docs, ~527 min left
+--- 120/4644 docs, ~506 min left
+--- 140/4644 docs, ~496 min left
+--- 160/4644 docs, ~473 min left
+--- 180/4644 docs, ~479 min left
+--- 200/4644 docs, ~491 min left
+--- 220/4644 docs, ~489 min left
+--- 240/4644 docs, ~489 min left
+--- 260/4644 docs, ~484 min left
+--- 280/4644 docs, ~472 min left
+--- 300/4644 docs, ~465 min left
+--- 320/4644 docs, ~458 min left
+--- 340/4644 docs, ~448 min left
+--- 360/4644 docs, ~440 min left
+--- 380/4644 docs, ~438 min left
+--- 400/4644 docs, ~437 min left
+--- 420/4644 docs, ~431 min left
+--- 440/4644 docs, ~417 min left
+--- 460/4644 docs, ~409 min left
+--- 480/4644 docs, ~403 min left
+--- 500/4644 docs, ~399 min left
+--- 520/4644 docs, ~395 min left
+--- 540/4644 docs, ~393 min left
+--- 560/4644 docs, ~391 min left
+--- 580/4644 docs, ~388 min left
+--- 600/4644 docs, ~387 min left
+--- 620/4644 docs, ~388 min left
+--- 640/4644 docs, ~381 min left
+--- 660/4644 docs, ~376 min left
+--- 680/4644 docs, ~373 min left
+C:\Users\User\AppData\Local\Programs\Python\Python310\lib\site-packages\PIL\Image.py:3578: DecompressionBombWarning: Image size (94080000 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
+  warnings.warn(
+--- 700/4644 docs, ~372 min left
+--- 720/4644 docs, ~372 min left
+--- 740/4644 docs, ~369 min left
+--- 760/4644 docs, ~364 min left
+--- 780/4644 docs, ~361 min left
+--- 800/4644 docs, ~358 min left
+--- 820/4644 docs, ~356 min left
+--- 840/4644 docs, ~356 min left
+--- 860/4644 docs, ~358 min left
+--- 880/4644 docs, ~354 min left
+--- 900/4644 docs, ~352 min left
+--- 920/4644 docs, ~352 min left
+--- 940/4644 docs, ~359 min left
+--- 960/4644 docs, ~364 min left
+--- 980/4644 docs, ~366 min left
+--- 1000/4644 docs, ~366 min left
+--- 1020/4644 docs, ~363 min left
+--- 1040/4644 docs, ~362 min left
+--- 1060/4644 docs, ~360 min left
+--- 1080/4644 docs, ~361 min left
+--- 1100/4644 docs, ~359 min left
+--- 1120/4644 docs, ~362 min left
+--- 1140/4644 docs, ~363 min left
+--- 1160/4644 docs, ~359 min left
+--- 1180/4644 docs, ~355 min left
+--- 1200/4644 docs, ~354 min left
+--- 1220/4644 docs, ~356 min left
+--- 1240/4644 docs, ~356 min left
+--- 1260/4644 docs, ~353 min left
+2076 already done, 3382 to OCR with 6 workers
+--- 20/3382 docs, ~1137 min left
+--- 40/3382 docs, ~912 min left
+MuPDF error: format error: too many kids in page tree
+
+--- 60/3382 docs, ~729 min left
+--- 80/3382 docs, ~609 min left
+--- 100/3382 docs, ~537 min left
+--- 120/3382 docs, ~479 min left
+--- 140/3382 docs, ~450 min left
+--- 160/3382 docs, ~422 min left
+--- 180/3382 docs, ~396 min left
+--- 200/3382 docs, ~381 min left
+--- 220/3382 docs, ~367 min left
+--- 240/3382 docs, ~360 min left
+--- 260/3382 docs, ~349 min left
+--- 280/3382 docs, ~341 min left
+--- 300/3382 docs, ~336 min left
+--- 320/3382 docs, ~324 min left
+--- 340/3382 docs, ~315 min left
+--- 360/3382 docs, ~308 min left
+--- 380/3382 docs, ~302 min left
+2458 already done, 3000 to OCR with 6 workers
+--- 20/3000 docs, ~411 min left
+--- 40/3000 docs, ~305 min left
+--- 60/3000 docs, ~267 min left
+--- 80/3000 docs, ~281 min left
+--- 100/3000 docs, ~266 min left
+--- 120/3000 docs, ~270 min left
+--- 140/3000 docs, ~267 min left
+--- 160/3000 docs, ~253 min left
+--- 180/3000 docs, ~260 min left
+--- 200/3000 docs, ~254 min left
+--- 220/3000 docs, ~245 min left
+--- 240/3000 docs, ~247 min left
+--- 260/3000 docs, ~250 min left
+--- 280/3000 docs, ~254 min left
+--- 300/3000 docs, ~254 min left
+--- 320/3000 docs, ~252 min left
+--- 340/3000 docs, ~251 min left
+--- 360/3000 docs, ~246 min left
+--- 380/3000 docs, ~246 min left
+--- 400/3000 docs, ~240 min left
+--- 420/3000 docs, ~241 min left
+--- 440/3000 docs, ~235 min left
+--- 460/3000 docs, ~230 min left
+--- 480/3000 docs, ~228 min left
+--- 500/3000 docs, ~228 min left
+--- 520/3000 docs, ~228 min left
+--- 540/3000 docs, ~227 min left
+--- 560/3000 docs, ~227 min left
+--- 580/3000 docs, ~223 min left
+--- 600/3000 docs, ~223 min left
+--- 620/3000 docs, ~222 min left
+--- 640/3000 docs, ~221 min left
+--- 660/3000 docs, ~219 min left
+--- 680/3000 docs, ~216 min left
+--- 700/3000 docs, ~213 min left
+--- 720/3000 docs, ~210 min left
+--- 740/3000 docs, ~208 min left
+--- 760/3000 docs, ~206 min left
+--- 780/3000 docs, ~204 min left
+--- 800/3000 docs, ~202 min left
+--- 820/3000 docs, ~199 min left
+--- 840/3000 docs, ~198 min left
+--- 860/3000 docs, ~195 min left
+--- 880/3000 docs, ~192 min left
+--- 900/3000 docs, ~191 min left
+--- 920/3000 docs, ~189 min left
+--- 940/3000 docs, ~191 min left
+--- 960/3000 docs, ~190 min left
+--- 980/3000 docs, ~189 min left
+--- 1000/3000 docs, ~187 min left
+--- 1020/3000 docs, ~185 min left
+--- 1040/3000 docs, ~184 min left
+--- 1060/3000 docs, ~182 min left
+--- 1080/3000 docs, ~180 min left
+MuPDF error: syntax error: ICC profile (N=4) is not RGB
+
+MuPDF error: syntax error: ICC profile (N=4) is not RGB
+
+--- 1100/3000 docs, ~178 min left
+--- 1120/3000 docs, ~176 min left
+--- 1140/3000 docs, ~173 min left
+--- 1160/3000 docs, ~171 min left
+--- 1180/3000 docs, ~168 min left
+--- 1200/3000 docs, ~166 min left
+--- 1220/3000 docs, ~164 min left
+--- 1240/3000 docs, ~162 min left
+--- 1260/3000 docs, ~159 min left
+--- 1280/3000 docs, ~157 min left
+--- 1300/3000 docs, ~155 min left
+--- 1320/3000 docs, ~153 min left
+--- 1340/3000 docs, ~151 min left
+--- 1360/3000 docs, ~149 min left
+--- 1380/3000 docs, ~147 min left
+--- 1400/3000 docs, ~145 min left
+--- 1420/3000 docs, ~143 min left
+--- 1440/3000 docs, ~141 min left
+--- 1460/3000 docs, ~140 min left
+--- 1480/3000 docs, ~138 min left
+--- 1500/3000 docs, ~136 min left
+--- 1520/3000 docs, ~134 min left
+--- 1540/3000 docs, ~133 min left
+--- 1560/3000 docs, ~131 min left
+--- 1580/3000 docs, ~129 min left
+--- 1600/3000 docs, ~127 min left
+--- 1620/3000 docs, ~126 min left
+--- 1640/3000 docs, ~124 min left
+--- 1660/3000 docs, ~122 min left
+--- 1680/3000 docs, ~120 min left
+--- 1700/3000 docs, ~119 min left
+--- 1720/3000 docs, ~117 min left
+--- 1740/3000 docs, ~114 min left
+--- 1760/3000 docs, ~112 min left
+--- 1780/3000 docs, ~110 min left
+--- 1800/3000 docs, ~108 min left
+--- 1820/3000 docs, ~106 min left
+--- 1840/3000 docs, ~105 min left
+--- 1860/3000 docs, ~103 min left
+--- 1880/3000 docs, ~101 min left
+--- 1900/3000 docs, ~99 min left
+--- 1920/3000 docs, ~97 min left
+--- 1940/3000 docs, ~95 min left
+--- 1960/3000 docs, ~93 min left
+--- 1980/3000 docs, ~92 min left
+--- 2000/3000 docs, ~90 min left
+--- 2020/3000 docs, ~88 min left
+--- 2040/3000 docs, ~86 min left
+--- 2060/3000 docs, ~85 min left
+--- 2080/3000 docs, ~83 min left
+--- 2100/3000 docs, ~81 min left
+--- 2120/3000 docs, ~79 min left
+--- 2140/3000 docs, ~77 min left
+--- 2160/3000 docs, ~75 min left
+--- 2180/3000 docs, ~73 min left
+--- 2200/3000 docs, ~72 min left
+--- 2220/3000 docs, ~70 min left
+--- 2240/3000 docs, ~68 min left
+--- 2260/3000 docs, ~66 min left
+--- 2280/3000 docs, ~64 min left
+--- 2300/3000 docs, ~62 min left
+--- 2320/3000 docs, ~60 min left
+--- 2340/3000 docs, ~59 min left
+--- 2360/3000 docs, ~57 min left
+--- 2380/3000 docs, ~55 min left
+--- 2400/3000 docs, ~53 min left
+--- 2420/3000 docs, ~51 min left
+--- 2440/3000 docs, ~49 min left
+--- 2460/3000 docs, ~48 min left
+--- 2480/3000 docs, ~46 min left
+--- 2500/3000 docs, ~44 min left
+--- 2520/3000 docs, ~42 min left
+--- 2540/3000 docs, ~41 min left
+--- 2560/3000 docs, ~39 min left
+--- 2580/3000 docs, ~37 min left
+--- 2600/3000 docs, ~35 min left
+--- 2620/3000 docs, ~34 min left
+--- 2640/3000 docs, ~32 min left
+--- 2660/3000 docs, ~30 min left
+--- 2680/3000 docs, ~28 min left
+--- 2700/3000 docs, ~26 min left
+--- 2720/3000 docs, ~25 min left
+--- 2740/3000 docs, ~23 min left
+--- 2760/3000 docs, ~21 min left
+--- 2780/3000 docs, ~19 min left
+--- 2800/3000 docs, ~18 min left
+--- 2820/3000 docs, ~16 min left
+--- 2840/3000 docs, ~14 min left
+--- 2860/3000 docs, ~12 min left
+--- 2880/3000 docs, ~11 min left
+--- 2900/3000 docs, ~9 min left
+--- 2920/3000 docs, ~7 min left
+--- 2940/3000 docs, ~5 min left
+--- 2960/3000 docs, ~4 min left
+--- 2980/3000 docs, ~2 min left
+--- 3000/3000 docs, ~0 min left
+done in 262.1 min
+pass 1 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 2 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 3 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 4 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 5 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 6 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 7 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 8 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 9 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 10 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 11 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 12 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 13 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 14 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 15 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 16 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 17 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 18 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 19 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 20 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 21 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 22 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 23 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 24 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 25 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 26 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 27 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 28 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 29 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 30 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 31 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 32 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 33 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 34 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 35 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 36 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 37 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 38 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 39 done, ocr files 5613
+5458 already done, 0 to OCR with 6 workers
+done in 0.0 min
+pass 40 done, ocr files 5613
+5458 already done, 67 to OCR with 6 workers
+--- 20/67 docs, ~14 min left
+--- 40/67 docs, ~6 min left
+--- 60/67 docs, ~1 min left
+done in 16.9 min

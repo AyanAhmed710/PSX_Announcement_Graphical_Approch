@@ -1,0 +1,16 @@
+{
+ "doc_id": "202517",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LaksonSquare,BuildingNo.2,\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax: 92-21-3568 4712\nWebsite:www.colgate.com.pk\n22 February 2023\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStock Exchange Road,\nKarachi.\nDear Sir,\nCREDITOFINTERIMCASHDIVIDEND\nWe arepleased toinformyou thattheinterim cashdividend @Rs.20.00per share,i.e.\n200%for theyearending30June2023hasbeencreditedelectronicallyintothedesignated\nbank accounts of the shareholders of theCompany on 21 February 2023.\nThanking you,\nYours faithfully,\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOORAHMED)\nCompany Secretary",
+   "ocr_conf_mean": 0.9782,
+   "ocr_conf_min": 0.9556,
+   "n_lines": 22
+  }
+ ]
+}

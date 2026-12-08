@@ -1,0 +1,16 @@
+{
+ "doc_id": "152224",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/3o/2020\nSeptember 15, 2020\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir\nSubject:\nChange ofDirector-Askari BankLimited\nWe have to inform you that Mr. Rehan Laiq has ceased to be the Director of Askari Bank\nLimited (AKBL) w.e.f. September 07, 2020 and Mr. Imran Moid has been appointed as\nDirector.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours truly\nSyed Ali Safdar Naqvi\nCompany Secretary\nCompanySecretaryOffice:\n4thFloor,Plot#18,NPTBuilding,F-8Markaz,Islamabad-Pakistan.\nPABX:+92512857424-39FaX:+92512857448SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9809,
+   "ocr_conf_min": 0.9402,
+   "n_lines": 22
+  }
+ ]
+}

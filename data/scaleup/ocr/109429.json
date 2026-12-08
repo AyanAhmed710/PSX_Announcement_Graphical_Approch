@@ -1,0 +1,33 @@
+{
+ "doc_id": "109429",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PAKISTANSTOCKEXCHANGELIMITED\nPSX/N-647\nNOTICE\nJanuary 30, 2018\nReproduced hereunder letter No. NCCPL/OPS/JAN-18/05 dated January 26, 2018 received from\nNATIONAL CLEARING COMPANY OF PAKISTAN LIMITED, regarding Notice for Declaration of\nUnpaid Right Securities Eligible for Clearing and Settlement through NcsS,for information of all\nconcerned.\n(Copy of the same is also available on our Website www.psx.com.pk).\nUKAS\nMANACEAEIT\nSGS\n005\nNational Clearing Company\nISO 27001 Certified\nNCCPL/OPS/Jan-18/05\nMr. Richard Morin\nJanuary 26, 2017\nChiefExecutiveOfficer\nPakistan Stock Exchange Limited (\"PSX\")\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nNOTICEFORDECLARATIONOFUNPAIDRIGHTSECURITIES\nELIGIBLEFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nDear Sir,\nPlease find attached Notice on the above subject. We request you to circulate a copy of the Notice to\nall Members of the Pakistan Stock Exchange at your earliest.\nWith kind regards,\nMuhammad Asif\nHead of Operations\nEncls: As above\nNATIONAL CLEARING COMPANY OFPAKISTAN LIMITED\n8th Floor,Stock Exchange Building,Stock Exchange Road,Karachi-74000,Pakistan.\nTel: (92-21) 32460811-19 Fax: (92-21) 32460827 Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9688,
+   "ocr_conf_min": 0.6111,
+   "n_lines": 35
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "UKAS\nMANACEMEMT\nSGS\n005\nNational Clearing Company\nISO 27001 Certified\nToAll ClearingMembers\nNCCPL/OPS/Jan-18/04\nJanuary 26,2018\nNOTICEFORDECLARATIONOFUNPAIDRIGHTSECURITY\nELIGIBLEFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nNotice is hereby given that National Clearing Company of Pakistan Limited declares Unpaid Right as\nspecified in the appended table (annexure attached), eligible for the clearing and settlement through National\nClearing & Settlement System (\"NCSS\"). Please ensure the provision of trade feed for the said security\neffectivefrom thedatespecifiedinthe appended table:\nDate of\nLast date of\ncommencement of\nLast date of\nSecurity Name\nTrading\nTradingat\nSettlement\nExchanges\nTRUSTSECURITIES&BROKERAGE\n06-02-2018\n28-02-2018\n02-03-2018\nLIMITED\nMuhammad Asif\nHead of Operations\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8thFloor,StockExchangeBuilding,StockExchangeRoad,Karachi-74000,Pakistan.\nTel:(92-21)32460811-19Fax:(92-21)32460827Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9722,
+   "ocr_conf_min": 0.6751,
+   "n_lines": 34
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "ELIGIBILITY\n6-Feb-18\nNCSS\nDATE\nSLB\nELIGIBLEFOR\nREGULAR\nIDS\nTFC\nX\nINV.BANKS/INV.COS:/\nSECURITIESCOS.\nSECTOR\nDeclaration ofNcsS EligibleSecurities\nAnnexure to Notice Dated:26-01-2018\nBN\nTRUST SECURITIES & BROKERAGELIMITED-LoR\nCOMPANYNAME\nPK0069103023\n!SIN\nSYMBOL\nTSBLR\nCODE\nNCC\nS.NO.",
+   "ocr_conf_mean": 0.9627,
+   "ocr_conf_min": 0.5279,
+   "n_lines": 25,
+   "used_cls": true
+  }
+ ]
+}

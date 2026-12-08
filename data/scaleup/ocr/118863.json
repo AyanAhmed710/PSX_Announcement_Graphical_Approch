@@ -1,0 +1,51 @@
+{
+ "doc_id": "118863",
+ "ocr_version": 2,
+ "n_pages_total": 67,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "ABLFPF\nABL Financial Planning Fund\nAnnual\nReport\nFOR THEYEARENDEDJUNE30,2018\nABL Asset Management\nDlecover the potentlel",
+   "ocr_conf_mean": 0.9588,
+   "ocr_conf_min": 0.8536,
+   "n_lines": 7
+  },
+  {
+   "page": 2,
+   "embedded_text": "02\n05\n06\n07\n15\n17\n18\n19\n22\n24\n26\n28\n30\n32\n34\n69\n70\nVision\nMission & Core Values\nFund’s Information\nReport of the Directors of the Management Company\nFund Manager Report\nPerformance Table\nTrustee Report to the Unit Holders\nReview Report to the Unit Holders on\nIndependent Auditors’ Report to the Unit Holders\nStatement of Assets and Liabilities\nIncome Statement\nDistribution Statement\nStatement of Movement in Unit Holders’ Fund\nCash Flow Statement\nNotes to the Financial Statements\nReport of the Directors of the Management Company (Urdu Version)\nJama Punji",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "VISION\nCreating Investment Solutions within\neveryone’s reach\nVISION\nCreating Investment Solutions within\neveryone’s reach",
+   "ocr_text": "VISION\nCreating Investment Solutions within\neveryone's reach",
+   "ocr_conf_mean": 0.9934,
+   "ocr_conf_min": 0.9879,
+   "n_lines": 3
+  },
+  {
+   "page": 4,
+   "embedded_text": "To create a conducive working enviroment, to attract the best talent in \nthe Asset Management Sector. ABLAMC strives to be the 'employer of \nchoice' for young and experienced talent.\nTo set the highest industry standards in terms of product ranges and \ninnovations, in order to offer products for clients of all demographics.\nTo adhere to the highest industry standard for integrity and quality \nacross all the spheres of the company.\nTo use technology and financial structuring to serve as a \"cutting-edge\" \ncompared to the competition.\nTo enhance Stakeholders Value.\nMission\n&\nCore Values",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 5,
+   "embedded_text": "Page 06\nManagement Company: \nABL Asset Management Company Limited\n \n14 –MB, DHA Phase-6, Lahore.\nBoard of Directors \nSheikh Mukhtar Ahmed \nChairman\n \nMr. Mohammad Naeem Mukhtar\n \nMr. Muhammad Waseem Mukhtar\n \nMr. Tahir Hasan Qureshi\n \nMr. Kamran Nishat\n \nMr. Muhammad Kamran Shehzad\n \nMr. Alee Khalid Ghaznavi \nCEO/Director\nAudit Committee: \nMr. Kamran Nishat \nChairman\n \nMr. Muhammad Waseem Mukhtar \nMember\n \nMr. Muhammad Kamran Shehzad \nMember\nHuman Resource and  \nMr. Muhammad Waseem Mukhtar \nChairman\nRemuneration Committee \nMr. Kamran Nishat \nMember\n \nMr. Alee Khalid Ghaznavi \nMember\nChief Executive Officer of \nMr. Alee Khalid Ghaznavi\nThe Management Company:\nChief Financial Officer \nMr. Saqib Matin\n& Company Secretary:\nChief Internal Auditor: \nMr. Kamran Shahzad\nTrustee: \nMCB Financial Services Limited\n \n4th Floor, Perdesi House, \n \nOld Queens Road,\n \nKarachi - 74400\nBankers to the Fund: \nAllied Bank Limited\n \nJS Bank Limited\n \nAuditor: \nDeloitte Yousuf Adil\n \nChartered Accountants\n \n134-A, Abubakar Block\n \nNew Garden Town, Lahore.\nLegal Advisor: \nIjaz Ahmed & Associates \n \nAdvocates & Legal Consultants \n \nNo. 7, 11th Zamzama Street, Phase V\n \nDHA Karachi.\nRegistrar: \nABL Asset Management Company Limited.\n \n11 – B, Lalazar, M. T. Khan Road, Karachi.\nFUND’S INFORMATION",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

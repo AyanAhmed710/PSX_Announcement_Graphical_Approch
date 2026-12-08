@@ -1,0 +1,16 @@
+{
+ "doc_id": "206471",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX/85/2023\nApril 20, 2023\nThe General Manager\nPakistanStockExchange Limited\nStock Exchange Building\nStock Exchange Road\nKarachi\nDear Sir\nSubject:\nAppointmentofChairman\nWe have to informyou that Mr.Waqar Ahmed Malik has been re-appointed as Chairman of the\nBoardofDirectorswitheffectfromMarch29,2023.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours truly\nSyed Ali Safdar Naq\nCompany Secretary\nAskariBankLimited,CompanySecretaryOffice,\nPlot#18,4thFloor,NPTBuilding,F-8Markaz,Islamabad.-Pakistan,\nPABX:+92512857424-39,FaX:+92512857448,SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9752,
+   "ocr_conf_min": 0.9372,
+   "n_lines": 21
+  }
+ ]
+}

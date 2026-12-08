@@ -1,0 +1,48 @@
+{
+ "doc_id": "154661",
+ "ocr_version": 2,
+ "n_pages_total": 9,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PROGRESS REPORT\nINTERLOOP LIMITED\nQUARTERLYPROGRESS\nREPORT\nFORQUARTERENDEDONSEPTEMBER3Oth,2020\nFaisalabad\nPage1of9",
+   "ocr_conf_mean": 0.9721,
+   "ocr_conf_min": 0.9355,
+   "n_lines": 7
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Table of Contents\nPROGRESSREPORT\nProjects....\nDenimDivision-ImplementationUpdate\nMachineryPhase1:\nPhase2:.\nHosieryDivisionV-ImplementationUpdate\nAnnexures.\nProgressrelatedtoDenimProjectAnnexurel\nUtilization ofProject CostAnnexurell(PKR)..\nProgressrelated toPlantVAnnexureIll..\nFaisalabad\nPage2of9",
+   "ocr_conf_mean": 0.968,
+   "ocr_conf_min": 0.9266,
+   "n_lines": 13
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "PROGRESSREPORT\nProjects\nThisProgressreportisbeingsubmittedasperRegulation5(6)(iv)of thePublicOfferingRegulations,2017&\nincomplianceoftherequirementofthePakistanStockExchangeLetter#Psx/Gen-5311,DatedNovember20,\n2018andincompliancewiththeSecurities&ExchangeCommissionofPakistan'sLetter#SMD/CiW/SA-\n88/06/2018datedDecember21,2018.\nInterloopLimitedcarriedoutasuccessful IpOinMarch2019 tofinancethefollowingtwoprojects:\nDenimUnitin Lahore;Denimstitchingunit\n·HosieryDivisionVinFaisalabad,Khurrianwala;ASocksknittingunit\nWe arepleased toshare theimplementationreportof theprojectsmentioned above.\nDenimDivision-Implementation Update\nThe denim division is located at8kmManga Raiwind Road,Lahore and has beenfunctional sinceNovember\n2019asoriginallyplanned.Building&Infrastructurefortheentireproject is97%complete.\nMachineryPhase1:\nWehavesuccessfullycompletedfirstphaseof theprojectbyinstallingcapacityof20,o00unitsperday.The\nprojectstarteditscommercialoperationsinceSecondQuarterFY2020.Covid-19Pandemichaseffected the\nmarketingactivityandourramp-upplans.However,theprojectisgraduallymakingitsplaceinEuropeanand\nNorthAmericanmarkets.\nPhase2:\nInsecondphase,itisplannedtoenhance thecapacity to40,oo0unitsperday.Theprojectiscompleted in\ntermsofinfrastructuresince almost82%ofthebudgethasalreadybeenconsumed.However,consideringthe\nimpactofcoviD-19whichhasadverselyimpactedtheeconomiesanddemandallacrosstheglobe,theproject\nactivitieshasbeen sloweddown.(Progressrelated toDenimprojectcanbeseeninAnnexure l)\nThemanagementisfullycommittedwiththeprojecttoenhanceitscapacityandstronglybelievesthatthe\ncompletionoftheprojectwillbringsignificantbenefitstothecompanyanditsshareholders.\nProjectcosthasbeenenhancedtoPKR8.325billionfrominitialestimateofPKR6.75billionforDenimproject\nduetothedevaluationinPKRandtrialrunlosses.Theincreaseincostwillbefinancedbyinternalcash\ngeneration.Utilizationofprojectcostisgivenindetail inAnnexurell.\nPage3of9\nFaisalabad",
+   "ocr_conf_mean": 0.9769,
+   "ocr_conf_min": 0.9452,
+   "n_lines": 30
+  },
+  {
+   "page": 4,
+   "embedded_text": "",
+   "ocr_text": "HosieryDivisionV-ImplementationUpdate\nPhase2ofPilotUnitforPlant5hadbeencompletedsuccessfullyandtheunitiscurrentlyoperatingwith330knitting\nmachines utilizing existing infrastructure.DuringFirst Quarter 2021 company has successfully installed and\ncommissioned 120 machines.The companyinlinewithitsplan toenhance thecapacityhasordered100knitting\nmachines.These machineswill beexpected toreceiveby end ofSecond Quarter FY2021.Thiswill boost up\nproductioncapacityfrom10,000to12,000dozensperday,whichequatestoroughly29%capacityofthemainplant\nbeingdesignedtoproduce42,0o0dozenperday.\nThemanagementis gradually increasingpaceof theprojectconsideringdiligentlymarketdemand andglobal\neconomymoves.Landfortheprojecthasbeenprocured.Thebuildinglayoutsandschematicsalreadybeenfinalized.\nTo-date,a totalofPkR1,312millionhasbeenincurred on theproject.(Progressrelated toPlantVprojectcanbe\nseenin AnnexureII).\nFaisalabad\nMuhammadMaqsood\nRana Ali Raza\nPresident / Group CFO\nCompany Secretary\nPage4of9",
+   "ocr_conf_mean": 0.9662,
+   "ocr_conf_min": 0.8891,
+   "n_lines": 17
+  },
+  {
+   "page": 5,
+   "embedded_text": "",
+   "ocr_text": "Annexures\nProgress related to Denim ProjectAnnexure I\nFABRICINSPECTION MACHINE\ninterlep\nFABRICRELAXINGMACHINE\ninterlep\nPage5of9\nFaisalabad",
+   "ocr_conf_mean": 0.9597,
+   "ocr_conf_min": 0.8854,
+   "n_lines": 8
+  }
+ ]
+}

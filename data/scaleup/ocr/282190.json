@@ -1,0 +1,24 @@
+{
+ "doc_id": "282190",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "NBP\nHO:SBoD: 523\nNationalBankofPakistan\nSeptember3,2026\nTheGeneralManager\nPakistan StockExchange\nStockExchangeBuilding\nStockExchange Road\nKarachi.\nDear Sir,\nAPPOINTMENTOFPRESIDENT/CEO-NATIONALBANKOFPAKISTAN\nWe have to inform you that the Government of Pakistan,Finance Division, vide Notification No.F.No.1(9) Bkg-\nII/2022-696 dated September 3,2026 (copy enclosed) has appointed Mr. Imran Sarwar as President/CEO for a\nperiodof threeyears,withimmediate effect,subjecttoFit&ProperTestclearancebyStateBankofPakistan.\nYou may please inform theTRE certificateholders of the Exchange accordingly.\nYours truly,\nMehnazSalar\nCompanySecretary(Acting)\nSecretaryBoardofDirectors\nNBP,2ndFloor,HeadOffice,1.1.ChundrigarRoad,Karachi.Ph:99220224Fax:99220239\nWebsite:www.nbp.com.pk",
+   "ocr_conf_mean": 0.9788,
+   "ocr_conf_min": 0.9413,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "TOBEPUBLISHEDINTHEOFFICIALGAZETTEOFPAKISTANPART-III\nGOVERNMENTOFPAKISTAN\nFINANCEDIVISION\nINTERNALFINANCEWING\n***\nNOTIFICATION\nIslamabad the3rdSeptember,2026\nF.No.1(9)Bkg-ll/2022-696Inexercise ofpowersconferred underSection 11(3)(a)of\nthe Banks(Nationalization)Act,1974,theFederal Government ispleasedtoappoint\nMr.ImranSarwarasPresidentCEO,National BankofPakistanforaperiodof three\nyears,withimmediateeffect.\nAMNASHABBIR\nDeputySecretarytothe\nGovernmentofPakistan\nThe Manager,\nPrintingCorporationofPakistanPress,\nIslamabad.",
+   "ocr_conf_mean": 0.9789,
+   "ocr_conf_min": 0.9358,
+   "n_lines": 17
+  }
+ ]
+}

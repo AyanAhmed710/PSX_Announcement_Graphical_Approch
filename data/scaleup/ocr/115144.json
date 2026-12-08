@@ -1,0 +1,24 @@
+{
+ "doc_id": "115144",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "AGP\nAGP-Sec./022A\nJune07,2018\nThe General Manager\nPakistanStockExchangeLimited\nStockExchange Building\nStockExchangeRoad\nKarachi\nSUBJECT:PAYMENTOFINTERIMCASHDIVIDEND\nDear Sir,\nInaccordancewithPSXRuleBook5.6.4（b),weenclosedacopyof thenoticeofpaymentof interimcash\ndividendtobepublished innewspapersonJune08,2018informing that an interimcashdividendof Rs.\n1.25per share i.e12.5%hasbeencreditedelectronically into thedesignatedbank accountsof those\nshareholderswho haveprovided their validInternational BankAccount Numbers(IBAN).\nYours Sincerely,\nR\nG\nm\nB-23-C\nSITE\nUmair Mukhtar\nCompany Secretary\nCHI\nRA\nAGPLimitedB-23-C,S.1.T.E.,Karachi-75700,Pakistan\nTel:+9221111247247,Fax:+922132570678E-mail:info@agp.com.pk,URL:www.agp.com.pkN.T.N.4281954-7",
+   "ocr_conf_mean": 0.9449,
+   "ocr_conf_min": 0.5266,
+   "n_lines": 26
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "AGP\nAGP Limited\nPAYMENTOFINTERIMCASHDIVIDEND\nwe valuelife\nWe are pleased to inform that an interim cash dividend of Rs. 1.25\nper share i.e 12.5% has been credited electronically into the\ndesignated bank accounts of those shareholders who have\nprovided theirvalid International BankAccount Numbers (IBAN)\nIn pursuance of the requirements contained in section 242 of the\nCompaniesAct2017t\ntogether read with sub-regulation(i)of\nregulation6of the\nCompanies\n(Distributionof Dividends)\nRegulations, 2017, the Company has withheld the payment of\ndividend amount of those shareholders who have not provided their\nvalid IBAN.Therefore, these shareholders are requested toprovide\ntheir valid IBAN along with a copy of CNIC to the share registrar.\nAs required, in circular no. 6 of 2018 dated April 20, 2018 issued by\nCDC together read with letterno. 1369 dated May7,2018 issued by\nSECP, the counterfoil information is in the process of being\ndispatched to all the shareholders. The shareholders are also\ninformed that the details of next cash dividend will be provided\nthrough Centralized Cash Dividend Register (CCDR), therefore it is\nrequested to register yourself to CDC's eServices portal at\nhttp://eservices.cdcaccess.com.pk.\nKarachi\nUmair Mukhtar\nDated: June 08,2018\nCompany Secretary",
+   "ocr_conf_mean": 0.9725,
+   "ocr_conf_min": 0.9425,
+   "n_lines": 30
+  }
+ ]
+}

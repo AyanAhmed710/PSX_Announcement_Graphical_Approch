@@ -1,0 +1,24 @@
+{
+ "doc_id": "163988",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "gsk\nGlaxoSmithKlinePakistanLimited\n35-Dockyard Road,\nWestWharf,\nKarachi-74000,\nPakistan\nUAN+9221111475725\nMarch31,2021\nFax+922132314898\nwww.pk.gsk.com\nTheGeneral Manager\nPakistan Stock Exchange\nStockExchange Building\nStockExchangeRoad\nKarachi\nRe:\nMaterialInformation\nDear Sir,\nPleasebeinformedthatMr.AbdulSamad,ChiefFinancialOfficerandExecutiveDirectorontheBoardof\nGlaxoSmithKlinePakistanLtdhasresignedfrom theBoardw.e.f.2ndApril2021.TheBoardofDirectors\nhave accepted theresignationofMr.Samad and offered theirgratitudeforhiscontributions asCFO and\nDirector.\nFurtherappointmentontheboardforMr.Samad'sreplacementwillbenotifiedtothePakistanStock\nExchangeinduecourse.\nYou mayplease inform theTRECertificateHolders of theExchange accordingly.\nYours sincerely,\nGlaxoSmithKlinePakistanLimited\nMehar-e-darakshaAmeer\nCompany Secretary",
+   "ocr_conf_mean": 0.9825,
+   "ocr_conf_min": 0.9542,
+   "n_lines": 29
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "GlaxoSmithKlinePakistan Limited\nEXTRACTOFBOARDRESOLUTIONBYCIRCULATION\nAbdul Samad,CFO and ExecutiveDirectorof GlaxoSmithklinePakistanLimited,hasresigned asCFOand\nExecutiveDirectoreffectiveApril2,2021.\nTheBoard of Directorshave acceptedresignationofAbdul Samad andarethankfulfor hisservices asCFO\nandExecutiveDirectorofGlaxoSmithKlinePakistanLimitedwitheffectfromApril 02,2021.\nMinute\nRESOLVEDTHATresignationofMr.AbdulSamadasCFOandExecutiveDirectorof\nNo.\nGlaxoSmithklinePakistanLimitedbeandisherebyacceptedasofApril 02,2021.\nCERTIFIEDTRUECOPY\nMEHAR-E-DARAKSHAAMEER\nCOMPANYSECRETARY",
+   "ocr_conf_mean": 0.9791,
+   "ocr_conf_min": 0.9553,
+   "n_lines": 13
+  }
+ ]
+}

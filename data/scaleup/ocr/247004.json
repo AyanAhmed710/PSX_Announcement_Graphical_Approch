@@ -1,0 +1,16 @@
+{
+ "doc_id": "247004",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": " pk.gsk.com\nGSK\nGlaxoSmithKline\nPakistanLimited\nFebruary 07, 2025\n35-DockyardRoad,\nWestWharf,\nKarachi-74000,\nThe General Manager\nPakistan\nPakistan StockExchange\nT+9221111475725\nStockExchangeBuilding\nStock Exchange Road\nKarachi\nMaterialInformation\nDear Sir,\nPleasebeinformed thatinordertofillinthecasualvacancyduetoresignationof Mr.Simon\nFosterfromtheBoardofDirectorsofGlaxoSmithKlinePakistanLimited,itisdecidedbythe\nmembers of theBoard toappoint Ms.AnaPaulaDeFreitasPassos-VPLocal toLocal\nOperations,Primary & Small Molecules Manufacturing,of GlaxoSmithKline,as Non-\nExecutiveDirectorof GSKPakistanLtd,witheffectfromFebruary07,2025.\nThis is for your information and record.\nYours sincerely,\nFor andonbehalfof\nGlaxoSmithKlinePakistanLimited\nHina Mir\nCompany Secretary\nCc:Securities and ExchangeCommission ofPakistan\nNIC Building,63Jinnah Avenue\nBlueArea,Islamabad-44000,Pakistan\nRegisteredinPakistan,registrationno.K-304of1948-49.",
+   "ocr_conf_mean": 0.9839,
+   "ocr_conf_min": 0.9542,
+   "n_lines": 32
+  }
+ ]
+}

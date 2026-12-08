@@ -1,0 +1,251 @@
+{
+ "reference": "LLM (Claude) transcription of the pictures, made before OCR; not human-verified",
+ "n_images": 20,
+ "word_recall_median": 1.0,
+ "word_recall_mean": 0.9987,
+ "word_recall_min": 0.9895,
+ "words_found": "1554/1557",
+ "word_recall_strict_mean": 0.9972,
+ "words_found_strict": "2353/2363",
+ "key_facts_correct": "87/87",
+ "key_facts_wrong": [],
+ "ocr_conf_mean": 0.9826,
+ "per_image": [
+  {
+   "doc_id": "114508",
+   "symbol": "SYS",
+   "title_type": "DIVIDEND",
+   "word_recall": 0.9895,
+   "word_recall_strict": 0.9929,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9844,
+   "missed_words": [
+    "phaseviii"
+   ]
+  },
+  {
+   "doc_id": "114661",
+   "symbol": "ABOT",
+   "title_type": "DIVIDEND",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9822,
+   "missed_words": []
+  },
+  {
+   "doc_id": "125741",
+   "symbol": "ABOT",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9789,
+   "missed_words": []
+  },
+  {
+   "doc_id": "129135",
+   "symbol": "SNGP",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9808,
+   "missed_words": []
+  },
+  {
+   "doc_id": "131572",
+   "symbol": "BWCL",
+   "title_type": "DIVIDEND",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.978,
+   "missed_words": []
+  },
+  {
+   "doc_id": "136051",
+   "symbol": "SCBPL",
+   "title_type": "DIVIDEND",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9844,
+   "missed_words": []
+  },
+  {
+   "doc_id": "167208",
+   "symbol": "PTC",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9842,
+   "missed_words": []
+  },
+  {
+   "doc_id": "167497",
+   "symbol": "KEL",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 1.0,
+   "word_recall_strict": 0.9881,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9874,
+   "missed_words": [
+    "phaseii"
+   ]
+  },
+  {
+   "doc_id": "167993",
+   "symbol": "PTC",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9815,
+   "missed_words": []
+  },
+  {
+   "doc_id": "177728",
+   "symbol": "NESTLE",
+   "title_type": "DIVIDEND",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9815,
+   "missed_words": []
+  },
+  {
+   "doc_id": "181178",
+   "symbol": "PTC",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9839,
+   "missed_words": []
+  },
+  {
+   "doc_id": "187272",
+   "symbol": "FATIMA",
+   "title_type": "DIVIDEND",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.984,
+   "missed_words": []
+  },
+  {
+   "doc_id": "213075",
+   "symbol": "SRVI",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 3,
+   "facts": 3,
+   "ocr_conf": 0.9814,
+   "missed_words": []
+  },
+  {
+   "doc_id": "216456",
+   "symbol": "GAL",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9887,
+   "missed_words": []
+  },
+  {
+   "doc_id": "231574",
+   "symbol": "AICL",
+   "title_type": "DIVIDEND",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9834,
+   "missed_words": []
+  },
+  {
+   "doc_id": "231707",
+   "symbol": "PTC",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 0.9928,
+   "word_recall_strict": 0.9899,
+   "facts_ok": 11,
+   "facts": 11,
+   "ocr_conf": 0.9878,
+   "missed_words": [
+    "emailcompanysecretaryptclgroupcom",
+    "office"
+   ]
+  },
+  {
+   "doc_id": "263978",
+   "symbol": "SRVI",
+   "title_type": "EXEC_CHANGE",
+   "word_recall": 1.0,
+   "word_recall_strict": 1.0,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9816,
+   "missed_words": []
+  },
+  {
+   "doc_id": "276728",
+   "symbol": "UPFL",
+   "title_type": "DIVIDEND",
+   "word_recall": 0.9921,
+   "word_recall_strict": 0.991,
+   "facts_ok": 5,
+   "facts": 5,
+   "ocr_conf": 0.9781,
+   "missed_words": [
+    "postid",
+    "5610"
+   ]
+  },
+  {
+   "doc_id": "283215",
+   "symbol": "AICL",
+   "title_type": "DIVIDEND",
+   "word_recall": 1.0,
+   "word_recall_strict": 0.9958,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9793,
+   "missed_words": [
+    "5610"
+   ]
+  },
+  {
+   "doc_id": "283322",
+   "symbol": "BOP",
+   "title_type": "DIVIDEND",
+   "word_recall": 1.0,
+   "word_recall_strict": 0.9872,
+   "facts_ok": 4,
+   "facts": 4,
+   "ocr_conf": 0.9796,
+   "missed_words": [
+    "gulbergiii",
+    "blockeii",
+    "5610"
+   ]
+  }
+ ]
+}

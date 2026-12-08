@@ -1,0 +1,33 @@
+{
+ "doc_id": "187335",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Sec/77/PKGS                                                                                                \n       May 16, 2022 \n                                              \n \nThe General Manager \nPakistan Stock Exchange Limited \nStock Exchange Building \nStock Exchange Road \nKarachi \n \n \nSUB: CREDIT OF FINAL CASH DIVIDEND AND RELATED NOTICES TO SHAREHOLDERS \n \nDear Sir, \n \nWe are pleased to inform you that the final cash dividend @ Rs. 27.50 per share, i.e. 275% for \nthe year ended 31 December 2021 has been credited electronically into the designated bank \naccounts of the entitled shareholders of the Company on 13 May 2022. \n \nIn this regard, please find attached herewith the related notices published in daily newspapers \nnamely Business Recorder [English] and Nawa-i-Waqt [Urdu] on Monday, 16 May 2022. \n \nYours sincerely, \n \nFor PACKAGES LIMITED \n \n \n \nIqra Sajjad \nCompany Secretary",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 2,
+   "embedded_text": "Business Recorder\nDated 16 May 2022",
+   "ocr_text": "BusinessRecorder\nDated16May2022\nPACKAGESLIMITED\nELECTRONICCREDITOFFINAL\nCASHDIVIDEND(D-59)\nFORTHEYEARENDED31DECEMBER2021\nWearepleasedtoannouncethattheFinalCash\nDividendfortheyearended31December2021\nofRs.27.50/-persharei.e.275%hasbeen\ncreditedthroughelectronicmodedirectlyinto\nthedesignatedbankaccountsofthoseentitled\nshareholderswhohaveprovidedcopiesoftheir\nvalidComputerizedNationalIdentityCards\n(CNiCs)andInternationalBankAccountNumber\n(IBAN)with complete details.\nFurther,itisnotifiedthatincompliancewiththe\nrequirementsoftheCompaniesAct,2017and\nCompanies\n(DistributionandDividends)\nRegulations,2017,theCompanyhaswithheld\ndividend(s)ofthoseshareholderswhohavenot\nsubmittedtheirvalidCNlCnumbersand/or\ndetailsoftheirdesignatedbankaccount(s)\nrequiredfortheelectroniccreditofcash\ndividend.\nAccordingly,theshareholdersholdingphysical\nsharesarerequestedtoproviderequisitedetails\ntotheCompany'sShareRegistrar(FAMCO\nAssociates(Private)Limited).Inthecaseof\nsharesheldinCDC,shareholdersshouldprovide\nrequisitedetailstoCDCInvestorAccount\nServices/CDSParticipants.\n16May2022\nlqraSajjad\nKarachi\nCompany Secretary",
+   "ocr_conf_mean": 0.9889,
+   "ocr_conf_min": 0.9535,
+   "n_lines": 36
+  },
+  {
+   "page": 3,
+   "embedded_text": "Nawa-i-Waqt\nDated 16 May 2022",
+   "ocr_text": "Nawa-i-Waqt\nDated16May2022\nPACKAGESLIMITED\nvx202131\nK(D-59)\nvx202131\n27527.501\n(CNCS)U\n-URV(IBAN)SK\n0\n(）2017\nD\n-UCDS/CDC\n202216\n6e1",
+   "ocr_conf_mean": 0.7908,
+   "ocr_conf_min": 0.5142,
+   "n_lines": 15
+  }
+ ]
+}

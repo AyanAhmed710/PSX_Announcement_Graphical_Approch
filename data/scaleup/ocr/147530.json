@@ -1,0 +1,25 @@
+{
+ "doc_id": "147530",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "AGP\nAGP-Sec./123\nMay 6,2020\nThe General Manager\nPakistanStockExchangeLimited,\nStockExchangeBuilding,\nStockExchange Road,\nKarachi.\nSUBJECT:\nPRIORNOTICEOFPAYMENTOFFINALCASHDIVIDEND\nDear Sir,\nIn accordancewithPSXRuleBook5.6.4(b),we enclosedacopy of thenoticeofpayment of final cash\ndividend tobepublished innewspapers onMay07,2020 informing thata final cashdividend of Rs.2per\nsharei.e20%hasbeencreditedelectronicallyintothedesignatedbankaccountof thoseentitled\nShareholderswhohavesubmitted theirvalidCNIC/SNICandbankdetails,including theInternational\nBankAccountNumber(IBAN).\nYours Sincerely,\nUmairMukhtar\nCompany Secretary\nEncl:As above\nAGPLimitedB-23-C,S.1.T.E.,Karachi-75700,Pakistan\nTel:+9221 111247247,Fax:+922132570678E-mail:info@agp.com.pk,URL:www.agp.com.pkN.T.N.4281954-7",
+   "ocr_conf_mean": 0.9782,
+   "ocr_conf_min": 0.9469,
+   "n_lines": 22
+  },
+  {
+   "page": 2,
+   "embedded_text": "AGP LIMITED \nPAYMENT OF FINAL CASH DIVIDEND  \n \n \n \nWe are pleased to inform our shareholders that the amount of final cash dividend at the rate of 20%               \n(Rs. 2 per share) has been electronically credited into the designated bank account of those entitled \nShareholders who have submitted their CNIC/SNIC and bank details, including the International Bank \nAccount Number (IBAN). \nIn pursuance of the requirements contained in section 242 of the Companies Act 2017 together read with \nRegulation 6 of the Companies (Distribution of Dividends) Regulations, 2017, the dividend amount of final \ncash dividend of those shareholders who have not provided IBAN or their IBAN were not valid, has been \nretained/withheld. Therefore, physical shareholders are requested to provide (24 digit) IBAN details to \nCompany share registrar at CDC Share Registrar Services Limited, CDC House, 99-B, Block-B, S.M.C.H.S., \nMain Shahra-e-Faisal, Karachi. Whereas CDC account holders are requested to update their IBAN with \nrespective CDC participant (Stock Broker)/CDC Investor Account Services. The CNIC numbers should also \nbe updated as per above procedure. \nCentral Depository Company (CDC) has developed Centralized Cash Dividend Register (CCDR), an \neServices web portal, which incorporates details pertaining to cash dividend paid, unpaid or withheld by listed \ncompanies. CCDR will help to maintain history of dividends paid to shareholders by listed companies, \nincluding details of Income Tax / Zakat deduction (if any) and the net amount credited into their accounts. \nShareholders may register themselves on CDC’s eServices Portal  https://eservices.cdcaccess.com.pk to \nget the above facility. \n \n \nKarachi: May 07, 2020 \nUmair Mukhtar \nCompany Secretary",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

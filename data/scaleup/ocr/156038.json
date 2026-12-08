@@ -1,0 +1,16 @@
+{
+ "doc_id": "156038",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Attock\nFORM-10\nOctober 28,2020\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchange Road\nKarachi.\nCREDITOFFINALCASHDIVIDEND\nDear Sir,\nWe are pleased to inform you that the final cash dividend @ Rs.4/-per share,i.e.40%\nfor the year ended June 30,2020 has been credited electronically into the designated\nbank accounts of the shareholders of the Company on October 28,2020.\nSincerely yours,\nforATTOCKPETROLEUMLIMITED,\nFaizan Zafar\nCompanySecretary\ncc: GM (F&A)\nAttockPetroleumLimited\nMarketing&SalesOffice:27&8Floor,AttockHouse,Morgah,Rawalpindi,Pakistan.\nPh:92-51-5127250-54,Fax:92-51-5127255,Website:www.apl.com.pk",
+   "ocr_conf_mean": 0.9739,
+   "ocr_conf_min": 0.8985,
+   "n_lines": 21
+  }
+ ]
+}

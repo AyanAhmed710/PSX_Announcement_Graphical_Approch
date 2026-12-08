@@ -1,0 +1,16 @@
+{
+ "doc_id": "123068",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCB\nBankforLife\nSE-100(5F)2018/97\nNovember30,2018\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir,\nSubject:\nCreditofThirdInterimCashDividend(D-65)\nMCBBankLimited\nWearepleasedtoinformyouthattheThirdInterimCashDividend(D-65)@PKR.4.00per\nshare,i.e.40%fortheyearendingDecember31,2018hasbeencreditedelectronicallyinto\nthedesignatedbankaccountsoftheshareholdersoftheBankonNovember29,2018,in\naccordancewiththerequirementsoftheCompanies(DistributionofDividends)Regulations,\n2017.\nTheBankhaswithheld theaboveThirdInterimCashDividend(D-65)payabletothose\nshareholderswhohavenotyetprovidedcopiesoftheirvalidComputerizedNational\nIdentityCards(\"CNiC\"),National IdentityCardforOverseasPakistanis(\"NicOP\"),Passport\nNumber(incaseofanindividual);National TaxNumber(\"NTN\")(incaseofcorporate\nentity)andalsocompleteandvaliddetailsofdesignatedbankaccountfordirectcreditof\ncashdividend in termsof Regulation No.06of theCompanies(DistributionofDividends)\nRegulations,2017readwithSection242(3)oftheCompaniesAct,2017.\nYourstruly\nFidaAliMirza\nCompanySecretary\nMCBBankLimited\nRegistered Office:MCB Building,15-Main Gulberg,Lahore-Pakistan,UAN:+92-42-111-000-111,Website:www.mcb.com.pk\nCompanySecretaryOffice:6thFloor,MCBBuilding,15-MainGulberg,Lahore-Pakistan.Ph:+92-42-36041621Fax:+92-42-35776616",
+   "ocr_conf_mean": 0.9826,
+   "ocr_conf_min": 0.9335,
+   "n_lines": 31
+  }
+ ]
+}

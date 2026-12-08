@@ -1,0 +1,16 @@
+{
+ "doc_id": "108562",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "fauji foods\nFFL/HO/CS\nJanuary5,2018\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding,StockExchangeRoad,\nKarachi.\nDear Sir,\nDETAILOFSALETRANSACTIONINSHARES\nCOMPLIANCEOFPSXRULE5.6.1(d)\nWe have toinformyou thatMr.Salman HayatNoon,directorof Fauji FoodsLimited hasnotified us\nregarding sale transaction in OrdinaryShares(FFL) of the Company,detail as under:\nDate\nJanuary12,2018\nNumberofSharessold\n451,000\nPrice\n17.23\nFormofShareCertificate\nElectronic\nNatureofTransaction\nElectronic\nYoumayplease disseminate the informationto all concerned.\nYourssincerely,\nBrig Rizwan Rafi (Retd)\nCompanySecretary\nHeadOffice:3rdFloor,BahriaComplexTower,103A/B,\nwww.faujfoods.com\n+92-42-99205933-34\nShahrah-e-Quaid-e-Azam,Lahore.",
+   "ocr_conf_mean": 0.9726,
+   "ocr_conf_min": 0.8748,
+   "n_lines": 30
+  }
+ ]
+}

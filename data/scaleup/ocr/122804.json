@@ -1,0 +1,32 @@
+{
+ "doc_id": "122804",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PAKISTANSTOCKEXCHANGELIMITED\nNovember20,2018\nPSX/L-205\nLOSSOFSHARESNOTICE\nFollowing Share Certificates havebeenreported lost/misplaced by the Shareholders as notifiedby the Registrar(s)/ Companies.The details of\nwhichareasfollows:-\nHABIBBANKLIMITED\nREGISTRAR:CENTRALDEPOSITORYCOMPANYOFPAKISTANLIMITED\nCENTRALDEPOSITORYCOMPANY\nOFPAKISTAN LIMITED\nHead Office\nCDCHouse,99-B,Block‘B\nS.M.C.H.S.MainShahra-e-Faisal\nKarachi-74400.Pakistan.\nTel:(92-21) 111-111-500\nFax:(92-21)34326053\nURL:www.cdcpakistan.com\nEmail: info@cdcpak.com\nUKAS\nSASAGDIENT\n.SGS\n005\nCDC/RTA/LS/HBL/12812\nNovember19,2018\nThe General Manager,\nPakistanStockExchangeLimited,\nStockExchangeBuilding,\nStock Exchange Road,\nKarachi.\nDear Sir,\nHabib Bank Limited\nLoss of share certificate(s)\nWe have to inform you that the various share certificate(s) of company HabibBank Limited (Annexure-A) along\nwithverified /unverified transfer deed(s)havebeenreported lost/misplaced.\nPlease circulate the aboveinformationamongst themembersof theExchangeadvisingthemnotto deal in.the\nabove.mentioned certificate(s).If thecompany doesnotreceive anyobjectionwithinSeven(o7) daysof the\nnotice,duplicate share certificate(s) will beissued to the shareholder concerned.\nRegards,\nKamran Ahmed\nAqibHaroon\nSenigrOfficer\nSupervisor\nShareRegistrarServices\nShareRegistrar.Services\nNote:Kindlysend copyofyour circular tousimmediately atouremail addresses:Mohsinrajabali@cdcpak.com and\nMuhammadsarwar@cdcpak.comandtoourfax#021-34326053\nEnclose:Annexure-A",
+   "ocr_conf_mean": 0.9675,
+   "ocr_conf_min": 0.6793,
+   "n_lines": 47
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "CDC/RTA/LS/HBL/12812\nReporttoStockExchanges\nANNEXURE\"A\"\n19-Nov-18\nCertificate #\nDistinctive Number(s)\nNo.of\nS\nFolio#\nName\nAddress\nTotal\n#\nFrom\nTo\nFrom\nTo\nShares\nH #17/A,\nStreet #4,\nMr.Ibrahim\nSector-A,\n1\n356850\n925322\n1149027381\n1149027395\n15\n15\nAhmed\nSikandar\nTown,\nPeshawar.\nH#17/A,\nStreet#4,\nMr.Saqib\nSector-A,\n2\n141957\n880988\n1148342273\n1148342287\n15\n15\nTasnim\nSikandar\nTown,\nPeshawar.\nH#17/A,\nStreet #4,\nSector-A,\n141958\nMr.AtifTasnim\n880989\n1148342288\n1148342302\n15\n15.\n3\nSikandar\nTown,\nPeshawar.\nHouse #42-\nA,Block-E,\nUnit#6,Near\nMr.Syed Tahir\n312042\nBoard\n1101272\n1390099911\n1390099929\n19\n19\n4\nAli\nStadium,\nLatifabad,\nHyderabad.\nH#17/A,St#\n4,Sector-A,\nMrs.Saima\n5\n141956\nSikandar\n880987\n1148342258\n1148342272\n15\n15\nMahmood\nTown,\nPeshawar.\nH#17/A,\nStreet#4,\nMrs.Naima\nSector-A,\n6.\n141960\n880990\n1148342303\n1148342317\n15\n15\nTasneem\nSikandar\nTown,\nPeshawar.\n1112687\n186240699\n186240798\n100\n1112688\n718914019\n718914028\n10\nHouse #63/C\n1112689\n822515258\n822515279\n22\n-\nICommercial\nMrs.Narmeen\n1112690\n948891366\n948891378\n13\n366691\n210\nStreet,Phase\nMughal\n1112691\n1043761496\n1043761509\n14\nli Ext.D.H.A.,\nKarachi.\n1112692\n1148115656\n1148115670\n15\n1112693\n1262926956\n1262926972\n17\n1112694\n1389211761\n1389211779\n19\nH#164/165,\nMr.Ahmed\nCheema\n8\n97609\n1051235\n1389296852\n1389296870\n19\n19\nBakshMalik\nTown,\nBhawalpur.\nHouse #\n164/165,\nMrs.Shamsa\n19\n9\n97608\nCheema\n1051234\n1389296833\n1389296851\n19\nAhmedMalik\nTown,.\nBhawalpur.",
+   "ocr_conf_mean": 0.9859,
+   "ocr_conf_min": 0.6266,
+   "n_lines": 176
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "House #20,\n561613\n822144214\n822144235\n22\nStreet #1,\nMrs.Rubina\n10\n27994\nGardenVillas,\n661752\n948680\n30732\n94868\n13\n49\n744\nMahmood\nAdialaRoad,\n756604\n1043542826\n1043542839\n14\nRawalpindi.",
+   "ocr_conf_mean": 0.9878,
+   "ocr_conf_min": 0.9039,
+   "n_lines": 24
+  }
+ ]
+}

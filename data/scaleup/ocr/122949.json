@@ -1,0 +1,16 @@
+{
+ "doc_id": "122949",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "MCB\nBankfor Life\nSE-100(5F)2018/95\nNovember27,2018\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nDear Sir,\nBOOKCLOSURE-\nNINTHREDEMPTION-MCBTFC2ISSUE（FORMERLYNIBTFC2)\nThisistoinformyouthatforthepurposeofninthprofitpayment/redemptionof\nMCBBankLimited-TFC(June19,2014)dueonDecember19,2018,the transferbooks\npertainingtosubjectMCBTFC2issuewillremainclosed fromDecember12,2018to\nDecember19,2018(bothdaysinclusive).\nYoumaypleaseinformtheTRECertificateHoldersoftheExchangeaccordingly.\nYourstruly\nFidaAliMirza\nCompanySecretary\nm\nMCBBankLimited\nRegistered Office:MCB Building,15-Main Gulberg,Lahore-Pakistan,UAN:+92-42-111-000-111,Website:www.mcb.com.pk\nCompanySecretaryOffice:6thFloor,MCBBuilding,15-MainGulberg,Lahore-Pakistan.Ph:+92-42-36041621Fax:+92-42-35776616\nMNTD",
+   "ocr_conf_mean": 0.9502,
+   "ocr_conf_min": 0.5001,
+   "n_lines": 25
+  }
+ ]
+}

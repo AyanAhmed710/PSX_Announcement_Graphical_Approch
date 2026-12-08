@@ -1,0 +1,16 @@
+{
+ "doc_id": "202761",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "THATTACEMENT\nCOMPANYLIMITED\nFebruary24,2023\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi\nSubject:Resignation of Director\nDear Sir,\nWewouldliketoinformyouthatMr.MuhammadJamshidMalikhasresignedasnon-\nexecutivedirectorfromtheBoard ofDirectorsof theCompany.\nThecasualvacancy,createdontheBoardasaresultoftheaboveresignation,willbe\nfilledbytheBoardofDirectorsoftheCompanyinduecourseoftime.\nYoumaypleaseinformthemembersofyourExchangeaccordingly.\nRegards\nMuhammadAbidKhan\nCompanySecretary\nCc:ExecutiveDirector/HOD\nCorporateSupervisionDepartment\nCompanyLawDivision\nSecuritiesandExchangeCommissionofPakistan\n63,NICBuilding,JinnahAvenue,\nBlueArea,Islamabad.",
+   "ocr_conf_mean": 0.9802,
+   "ocr_conf_min": 0.9193,
+   "n_lines": 24
+  }
+ ]
+}

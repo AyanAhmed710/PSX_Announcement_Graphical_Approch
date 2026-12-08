@@ -1,0 +1,16 @@
+{
+ "doc_id": "115684",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Bank Alfalah\nLDN/MEA/5188\n02ndJuly2018\nThe General Manager\nPakistanStockExchangeLimited\nStockExchange Building\nStock ExchangeRoad\nKarachi\nCOMPLIANCEWITHREGULATIONS5.6.1.(d)\nDear Sir,\nIn accordancewiththe aboveRegulationsofthePakistanStockExchangeLimited,wewouldlike to\ninform you the following transaction(s)in the shares of Bank AlfalahLimited(\"the Bank\")as\nnotifiedtousbytheExecutiveoftheBank:\nDetailofTransaction(s)\nNature\nName\nNo.of\nRate\nFormof\nDate\n(Sale/\nRemarks\nshares\n(Rs.)\nshares\nPurchase)\nThrough stock\nMr. Javed Iqbal\n29/06/2018\nSale\n25,000\n52.48\nCDC\nbroker\nYours truly,\nWasim Akhter\nHead,CorporateAffairs",
+   "ocr_conf_mean": 0.9803,
+   "ocr_conf_min": 0.9227,
+   "n_lines": 37
+  }
+ ]
+}

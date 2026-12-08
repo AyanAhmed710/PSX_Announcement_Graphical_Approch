@@ -1,0 +1,16 @@
+{
+ "doc_id": "110363",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Asif Farhan Siddiqui\nFrom:\nEngro Workflow\nSent:\nFriday,February 16,2018 4:10 PM\nTo:\nFahd Khawaja\nShareDeclaration\nCc:\nSubject:\nShare Declaration\n[Submittedbyfkhawaja@engro.com]\nHello, This is to inform you that one of your employees have made transaction in close period on his/her Engro\nShares and it is a reverse transaction. Attached is the detailed information.Thanks SharePoint Administrator\nENGRO\nSHARESDECLARATIONFORM\nvith(*)are required Fields.\nCompanywhoseshares\nEngro Fertilizers\n\"d*\nme: *\nFahd Khawaja\n7:*\n35202-7562039-9\nany in which employee\nEngro Fertilizers\n Himself\nO Relative\nIder: *\nOsold\npe:*\nOBought\nires Sold/Bought: *\n5000\nShares Sold/Bought: *\n68.88\n2018-02-16\nction: *\n2/16/2018\n(MM/DD/YYYY)\nOCDC\n*\nOPaper Share Certificates\nOstock Exchange\n'ansactions were done\nOprivately\nfkhawaja\n2/16/2018\nated form on 2018-02-\nr set Transaction Type= Bought,No.of Shares= 5000, Shares Price =68.88,Transaction Date =2018-02-16",
+   "ocr_conf_mean": 0.9612,
+   "ocr_conf_min": 0.5375,
+   "n_lines": 50
+  }
+ ]
+}

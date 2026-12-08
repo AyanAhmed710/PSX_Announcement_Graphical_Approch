@@ -1,0 +1,50 @@
+{
+ "doc_id": "243677",
+ "ocr_version": 2,
+ "n_pages_total": 15,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "YOUSAF WEAVING MILLS \nLIMITED\nCorporate Briefing Session\nFor the Year Ended\nJune 30, 2024",
+   "ocr_text": "YOUSAF WEAVING MILLS\nLIMITED\nCorporate Briefing\ngSession\nFor the Year Ended\nJune30,2024",
+   "ocr_conf_mean": 0.9736,
+   "ocr_conf_min": 0.9525,
+   "n_lines": 6
+  },
+  {
+   "page": 2,
+   "embedded_text": "Presentation Outlines\nCompany Information\nMajor Customers\nOperating Performance\nFuture Outlook / Challenges\nQuestion/Answer Session\n1\n2\n4\n5\n3",
+   "ocr_text": "Presentation Outlines\nCompany\n Information\n1\nMajor Customers\n2\nOperating Performance\n3\nFuture Outlook / Challenges\n4\nQuestion/Answer Session\n5",
+   "ocr_conf_mean": 0.9919,
+   "ocr_conf_min": 0.9632,
+   "n_lines": 12
+  },
+  {
+   "page": 3,
+   "embedded_text": "• Incorporated on January 17, 1988 \n• Registered Office: 7/1, E-3, Main Boulevard, Gulberg III, \nLahore\n• Mills: \n(i) Weaving Unit: 49-Km, Multan Road, Bhai Phero.\n(ii) Spinning Unit: 7-Km, Multan Road, Pattoki.\n• Listed on Pakistan Stock Exchange on 1988\n• Company Symbol: YOUW\n• Member of All Pakistan Textile Mills Association and Lahore \nChamber of Commerce\n• Auditors : M/s. Aslam Malik & Company, Chartered \nAccountants\n• Share Registrar : M/s. Corplink (Pvt) Limited\n• Legal Advisor : M/s. Irshad & Irshad Advocates\nCompany Information",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "CORE MANAGEMENT\n• Khawaja Mohammad Nadeem, CEO\n• Chaudhary Mohammad Amjad, Executive Director\nCompany Information",
+   "ocr_text": "Companyl\nInformation\nCOREMANAGEMENT\nKhawaja Mohammad Nadeem, CEO\nChaudhary Mohammad Amjad, Executive Director",
+   "ocr_conf_mean": 0.9794,
+   "ocr_conf_min": 0.9587,
+   "n_lines": 5
+  },
+  {
+   "page": 5,
+   "embedded_text": "The company initially commenced operations with\nSULZER\nlooms\nand\ngradually\nexpanded\nits\nproduction capacity. In 2006, the management\nimplemented a BMR plan, replacing the existing\nSULZER looms with advanced air jet looms. Over the\nyears, the company has consistently modernized its\nmachinery, with ongoing financial support from its\ndirectors, who have provided both long-term and\nshort-term loans to facilitate capital expenditures\nand ensure adequate cash flow management.\nCompany Information",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

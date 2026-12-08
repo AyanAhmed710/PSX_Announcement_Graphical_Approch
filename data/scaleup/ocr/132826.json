@@ -1,0 +1,24 @@
+{
+ "doc_id": "132826",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Nestle\nNestle Pakistan Ltd.\n308-Upper Mall,\nP.O.Box:874\nLAHORE-PAKISTAN\nTEL:(+92-42)111-637-853\nFAX:(+92-42)35789303\nThe General Manager\nPakistanStockExchange Limited\nStockExchange Building\nStockExchangeRoad\nKarachi.\nJuly 24,2019\nDear Sir,\nNEWSPAPERCLIPPINGOFPUBLICNOTICE\nThis is to inform you that enclosed draft of the PublicNotice will be published in daily newspapers\nJang,Daily Express and Nawa-i-Waqt onJuly 25,2019.\nForandonbehalfof\nNestlePakistanLimited\nAlliSadozai\nCompany Secretary",
+   "ocr_conf_mean": 0.9666,
+   "ocr_conf_min": 0.9316,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "201925\nNestle\n26gBUNAD\nBatchNumers260g\nBatch Numbers\n260g\n26g\n914415814B\n914615812A\n914515814A\n914515812A\n914815814A\n915115812A\n1 26g BUNYADBatch Numbers \n260g\n0800-62282\nUBatchNumers\nBaheBUNYAD",
+   "ocr_conf_mean": 0.9195,
+   "ocr_conf_min": 0.6697,
+   "n_lines": 18
+  }
+ ]
+}

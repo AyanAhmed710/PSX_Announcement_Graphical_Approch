@@ -1,0 +1,16 @@
+{
+ "doc_id": "210351",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "askaribank\nLIMITED\nSECTT/PSX-FSL&ASL/129/2023\nJune 13,2023\nTheGeneralManager\nPakistanStockExchange Limited\nStockExchangeBuilding\nStock Exchange Road\nKarachi\nDear Sir\nSubject:\nDisclosureofMaterialInformation\nWerefer to ourletter dated 7April 2023bearingreferenceSECTT/PSX-FSL&ASL/76/2023,\nand are pleased to notify you that the merger between Askari Securities Limited and Foundation\nSecuritiesLimitedhasnowbecomeoperationallyeffective.\nYours truly,\nFor Askari Bank Linited\nSyed Alf Safdar\nNaqvi\nCompany Seeretary\nCopy to:\nTheDirector\nExecutiveDirector/HOD\nBankingPolicy&RegulationsDepartment\nOffsite-IIDepartment,SupervisionDeptt.\nSecurities&ExchangeCommission'ofPakistan\nStateBankofPakistan,Karachi\nIslamabad\nAskariBankLimited,CompanySecretaryOffice,\nPlot#18,4thFloor,NPTBuilding,F-8Markaz,Islamabad.-Pakistan,\nPABX:+92512857424-39,FaX:+92512857448,SWIFT:ASCMPKKA",
+   "ocr_conf_mean": 0.9755,
+   "ocr_conf_min": 0.9137,
+   "n_lines": 31
+  }
+ ]
+}

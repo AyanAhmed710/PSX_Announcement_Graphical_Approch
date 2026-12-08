@@ -1,0 +1,33 @@
+{
+ "doc_id": "111273",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PAKISTANSTOCKEXCHANGELIMITED\nPSX/N-1523\nNOTICE\nMarch02,2018\nReproducedhereunderletterNo.NCCPL/OPS/MAR-18/03datedMarch01，2018receivedfrom\nNATIONAL CLEARING COMPANY OF PAKISTAN LiMITED,regarding Notice for Deciaration of\nSecurityEligibleforClearing andSettlementthroughNcss,forinformationofallconcerned.\n(CopyofthesameisalsoavailableonourWebsitewww.psx.com.pk).\nUKAS\nSGS\nMANASTEMEN\n005\nNational Clearing Company\nISO 27001Certified\nNCCPL/OPS/MAR-18/03\nMr.RichardMorin\nMarch 01,2018\nManaging Director\nPakistan Stock Exchange Limited (\"PSX\")\nStockExchangeBuilding,\nStock Exchange Road,\nKarachi.\nNOTICEFORDECLARATIONOFSECURITYELIGIBLE\nFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nDear Sir,\nPlease find attached Notice on the above subject. We request you to circulate a copy of the Notice to all\nMembers ofthePakistanStockExchange atyour earliest.\nWithkindregards,\nMuhammadAsif\nHead of Operations\nEncls: As above",
+   "ocr_conf_mean": 0.9785,
+   "ocr_conf_min": 0.9021,
+   "n_lines": 31
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "UKAS\nSGS\nMANAGPEMENT\n005\nISO 27001Certified\nNational Clearing Company\nNCCPL/OPS/MAR-18/02\nTo All Clearing Members\nMarch 01, 2018\nNOTICEFORDECLARATIONOFSECURITYELIGIBLE\nFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nNotice is hereby given that National Clearing Company of Pakistan Limited declares AGP LIMITED.\n(Annexureattached),eligible for theclearing and settlement through National Clearing &Settlement\nSystem(\"NCSs\").Please ensure the provision of trade feed for the said security effective from the date\nspecified in the appended table:\nEligibility of Security\nSettlementDate\nSr.\nEligibility /\nNo.\nName of Security\nT+2\nTradeDate\n05-Mar-18\n07-Mar-18\n1\nAGPLIMITED\nMuhammad Asif\nHead of Operations\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8thFloor,StockExchangeBuilding,StockExchangeRoad,Karachi-74000,Pakistan.\nTel:(92-21)32460811-19Fax:(92-21)32460827Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9752,
+   "ocr_conf_min": 0.7619,
+   "n_lines": 32
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "Classification:Internal And Confidential\nELIGIBILITY\n5-Mar-18\nNCSS\nDATE\nSLB\nX\nELIGIBLEFOR\nREGULAR\nIDS\nTFC\nPHARMACEUTICALS\nSECTOR\nAnnexure to Notice Dated:01-03-2018\nDeclarationof NcSS Eligible Security\nMARKETABLE\nLOT\nNCC\n500\nIssuedBy:Operations\n8N\nCOMPANYNAME\nAGPLIMITED\nPK0113801010\nISIN\nIssued Date:17-10-2011\nSYMBOL\nCODE\nNCC\nAGP\nVersion:1.0\nS.NO.",
+   "ocr_conf_mean": 0.9659,
+   "ocr_conf_min": 0.5875,
+   "n_lines": 32,
+   "used_cls": true
+  }
+ ]
+}

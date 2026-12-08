@@ -1,0 +1,16 @@
+{
+ "doc_id": "191203",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTECHEMICAL\nLOTTEChemical Pakistan Ltd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n26 August 2022\nTheGeneral Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStockExchangeRoad\nKarachi.\nCreditofInterimCashDividend(D-10)\nDear Sir,\nWearepleased toinformyou that the interimcashdividend@Rs.4.o0pershare,i.e.\n40%for theyearending31December2022hasbeencreditedelectronicallyintothe\ndesignatedbank accounts of the shareholdersof theCompany on26August 2022.\nYours sincerely,\nICiso\nFaisal Abid\nCompany Secretary",
+   "ocr_conf_mean": 0.9528,
+   "ocr_conf_min": 0.5907,
+   "n_lines": 20
+  }
+ ]
+}

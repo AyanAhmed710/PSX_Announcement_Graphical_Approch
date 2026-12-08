@@ -1,0 +1,16 @@
+{
+ "doc_id": "112008",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Fatima\nFertilizerCompanyLimited\nMarch27,2018\nFATIMA/PSX/18/A-0003\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nSub:\nMeeting in Progress\nDear Sir,\nWehaveto informyou that themeetingof theBoardofDirectorsof theCompanyisinprogress\nandresultswillbecommunicated to theStockExchange throughPakistanUnifiedCorporate\nReportingSystem(PUCARS)onWednesdayMarch28,2018within theprescribed time.\nYours sincerely,\nAusaf Ali Qureshi\nCompany Secretary\nPlantSite:MukhtarGarh,Sadiqabad,DistrictRahimYarKhan,Pakistan.PABX:+92685786960,Fax:+92685786909\nHead Office:E-110,Khayaban-e-Jinnah,Lahore Cantt.,Pakistan.PABX:+9242111-FATMA(111-328-462),Fax:+924236621389,www.fatima-group.com",
+   "ocr_conf_mean": 0.9818,
+   "ocr_conf_min": 0.9557,
+   "n_lines": 20
+  }
+ ]
+}

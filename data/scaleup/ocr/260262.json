@@ -1,0 +1,32 @@
+{
+ "doc_id": "260262",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LaksonSquare,BuildingNo.2,\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax:92-21-35684712\nWebsite:www.colgate.com.pk\n26September2025\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building\nStock Exchange Road\nKarachi\nDear Sir,\nWe arepleased toencloseherewith extractof theresolutionspassedby the~\nmembersoftheCompanyintheAnnualGeneralMeetingheldon26September\n2025 as per requirement of the PSX Regulations 5.6.9(b).\nThanking you,\nYours faithfully,\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOOR AHMED)\nCompany Secretary",
+   "ocr_conf_mean": 0.9788,
+   "ocr_conf_min": 0.9556,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "LaksonSquare,Building No.2\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax:92-21-35684712\nWebsite:www.colgate.com.pk\nEXTRACTOFTHERESOLUTIONPASSEDBY\nTHEMEMBERSINANNUALGENERAL\nMEETINGHELDONSEPTEMBER26,2025\n“RESOLVED that a final cash dividend @ 295%(Rs.29.50 per ordinary\nshare of Rs.10 each) as recommended by the Board of Directors of the\nCompanybeand isherebydeclaredfor theyearendedJune30,2025and\nthe same be paid to themembers of the Company whose names appear in\nthe register of members on September 18,2025.This is in addition to\ninterim cash dividend already paid at Rs.32.00 per share i.e.320%.\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOORAHMED)\nCompany Secretary",
+   "ocr_conf_mean": 0.9715,
+   "ocr_conf_min": 0.9425,
+   "n_lines": 18
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "Lakson Square,Building No.2,\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax:92-21-35684712\nWebsite:www.colgate.com.pk\nEXTRACTOFTHERESOLUTIONPASSEDBY\nTHEMEMBERSINANNUALGENERAL\nMEETINGHELDONSEPTEMBER26,2025\n“REsOLVED that theauditedfinancial statementstogetherwiththeDirectors”\nand Auditors’reports thereon for the year ended June 30,2025 be and are\nhereby received, considered, adopted and approved.\"\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOOR AHMED)\nCompany Secretary",
+   "ocr_conf_mean": 0.971,
+   "ocr_conf_min": 0.9311,
+   "n_lines": 15
+  }
+ ]
+}

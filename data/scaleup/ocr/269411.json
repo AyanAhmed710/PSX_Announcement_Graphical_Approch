@@ -1,0 +1,24 @@
+{
+ "doc_id": "269411",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LuckyCore IndustriesLimited\nLCI\n5WestWharf,Karachi74000\nT+922132313717-22\nUAN 111 100 200\nLUCKYCOREINDUSTRIES\nwww.luckycore.com\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building,\nStockExchangeRoad,\nKarachi.\nJanuary 29, 2026\nLCI/ComSec/07/2026\nDear Sir,\nNOTICEOFANOUNCEMENTOFINTERIMCASHDIVIDEND/BOOK.CLOSURE\nEnclosedpleasefind a copyofthenoticeofInterimCashDividend/BookClosure,whichwill be\npublished in Business Recorder (English)and Roznama Dunya (Urdu)on Friday,January 30,\n2026.\nSincerely,\nLaila Bhatia Bawany\nCompany Secretary\nEncl: as above\nYBG",
+   "ocr_conf_mean": 0.9802,
+   "ocr_conf_min": 0.9337,
+   "n_lines": 24
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "OLCI\nLCI\nYBG\nYBG\nLUCKY COREINDUSTRIES\nLUCKY COREINDUSTRIES\nAnnouncement of Interim Cash Dividend\nWearepleased toannounce thattheInterimCash\nDividend for thefinancialyearendingJune30,2026\nofRs.5.25/-per share,i.e.262.5% has been\n262.5202626\ndeclaredbytheBoardofDirectorsofLuckyCore\n202630\nIndustries Limited (\"the Company\")at its meeting\nheldonJanuary26,2026.\ne5.25\nThe ShareTransferBooks of theCompanywill be\n20261202609\nclosed fromFebruary09,2026toFebruary11,2026\n(both days inclusive).The above entitlement will be\npaid to those Shareholderswhose names appear in\n52020\ntheRegisterof Membersof theCompanyason\nFebruary06,2026.\nDateofcreditofdividend inbankaccountwillbe\nintimatedto theShareholdersinduecourse.\nLailaBhatiaBawany\nJanuary30,2026\n202630\nKarachi\nCompany Secretary\nwww.luckycore.com\nwww.luckycore.com",
+   "ocr_conf_mean": 0.9331,
+   "ocr_conf_min": 0.6209,
+   "n_lines": 33
+  }
+ ]
+}

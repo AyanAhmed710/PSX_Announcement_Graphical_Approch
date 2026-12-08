@@ -1,0 +1,32 @@
+{
+ "doc_id": "114523",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Standard\nChartered\nSCBPL/CS/0076/2018\n14May2018\nThe General Manager\nPakistanStockExchange\nStock Exchange Building\nStock Exchange Road\nKarachi\nDear Sir,\nDisbursement/CreditofCashDividend(Final YE2017)\nPlease find enclosed copies of Noticespublished on Saturday 12 May 2018regarding\ndisbursement/ credit of cash dividend amount to the shareholders account in respect of final\ndividend at Rs.1/-per share i.e.10%for the year ended 31 December2017.\nYours truly,\nAsif lqbal Alam\nCompany Secretary\nStandardCharteredBank(Pakistan)Limited\nMain Branch\nP.O.BoxNo.5556,1.1.ChundrigarRoad,\nTel（021)32450000\nsc.com/pk\nHere for good\nKarachi74000,Pakistan\nUAN（021)111002002\nIncorporatedinPakistanwithlimitedliability.Theregisteredoffice ofthe companyissituated atl.l.ChundrigarRoad,Karachi.",
+   "ocr_conf_mean": 0.9719,
+   "ocr_conf_min": 0.9086,
+   "n_lines": 26
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "Standard\nChartered\nSTANDARD CHARTERED BANK (PAKISTAN) LIMITED\nCredit of Final Cash Dividendfor theYear 2017\nWe are pleased to inform our shareholders that the 10% Final Cash Dividend i.e. Rs. 1.0 per share for the year ended\n31 December2017,approved atthe 12thAnnual General Meetingof theBankheldon9 April 2018,hasbeencredited on\n30April2018throughelectronicmodedirectlyintothedesignatedbankaccountsoftheshareholderswhohavesubmitted\ntheir Computerized National Identity Card (CNIC) and their valid International Bank Account Number (IBAN) with complete\ndetails.\nIn compliancewith the requirements of Section242of the Companies Act, 2017 and Companies(Distribution of Dividends)\nRegulations,2017,theBankhaswithhelddividendofthoseshareholderswhohaveprovidedincorrect/incompletebank\naccount details or have notprovided completebankdetailsincludingvalid IBANof theirownbank accounts.\nInordertoreceivecashdividendwithheldbytheBankasstated above,shareholdersarerequestedtocontacttheBank's\nShare Registrar at the below given address/ Participant/ Investor Account Services of Central Depository Company of\nPakistan (as the case may be) along with legible copy of their respective valid CNiC and provide their complete bank\naccountdetailsincludingvalidIBAN.\nCentralDepositoryCompanyofPakistanLimited(ShareRegistrarDepartment)\nCDC House, 99-B, Block‘B', S.M.C.H.S.,Main Shahrah-e-Faisal, Karachi-74400\nTel:Customer SupportServices (Toll Free) 0800-CDCPL(23275),Fax:(92-21) 34326053\nCentral Depository Company (CDC) has developed Centralized Cash Dividend Register (CCDR), an e-Services web portal,\nwhich would contain details pertaining to cash dividends either paid, unpaid or withheld by listed companies. The CCDR\nwill help to maintain history of dividends paid to shareholders by listed companies and access of all such information will\nbeprovided to therespectiveshareholders including detail of IncomeTax/Zakat deduction etc. (if any)and thenet amount\ncreditedintotheirbankaccounts.\nTo register yourself for e-Dividend services, please visit CDC e-Services Portal by accessing\nhttps://eservices.cdcaccess.com.pk/public/index.xhtml\nForandonbehalfoftheBank,\nKarachi\nAsif lqbal Alam\n12 May 2018\nCompanySecretary",
+   "ocr_conf_mean": 0.9779,
+   "ocr_conf_min": 0.9472,
+   "n_lines": 31
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "Standard\nChartered\n20\n201810%2073\n（1BAN201\n0\nBAN\nBANCNIC\n744009-B\n(92-21)34326053:0800-CDCPL(23275）（）\nCCDR-SCCDR（CD）\n-SvD\nhttps://eservices.cdcaccess.com.pk/public/index.xhtml\n201812",
+   "ocr_conf_mean": 0.7726,
+   "ocr_conf_min": 0.5332,
+   "n_lines": 14
+  }
+ ]
+}

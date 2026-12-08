@@ -1,0 +1,24 @@
+{
+ "doc_id": "123649",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "PSO\nPakistanState Oil Company Limited\nPSOHouse,Khayaban-e-lqbal,Clifton,Karachi-75600,Pakistan.\nUAN:111-111-PSO(776),Website:www.psopk.com\nRef.:CS/PSO/336\nTheGeneralManager\nDecember20,2018\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStock Exchange Road\nKarachi\nDear Sir,\nSubject:\nAppointmentof ChiefExecutive Officer/ManagingDirector\nWe havetoinformyou thatbyvirtueof GovernmentofPakistan'sNotificationNo.1(39)/2018-Oil\ndatedDecember20,2018,SyedJehangirAliShahhasbeenassignedthepostof Chief Executive\nOfficer / Managing Director of Pakistan State Oil Company Limited on Acting Charge basis with\neffectfromDecember 05,2018for another periodof90days or till the appointment of a regular\nincumbent,whicheveris earlier.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours sincerely\nfor Pakistan State Oil Company Limited\nRashid Umer Siddiqui\nCompanySecretary\nEncl.: Copy of Government of Pakistan's Notification No.1(39)/2018-Oil dated\nDecember20,2018",
+   "ocr_conf_mean": 0.9732,
+   "ocr_conf_min": 0.9397,
+   "n_lines": 26
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "FPU:\nFH.1U..U2oU\nNo. 1(39)/2018-0il\nGovernment ol Pakistan\nMinisuy of Encrgy\n(letrolcumDivision)\nIslamabad.he20*1ccember,2018\nThe Company Secretary,\nPakistan Statc Oil Company Limitcd (PSOCI),\nKarachi.\nSUBIECT:-APPOINTMENT OF CHIEFEXECUTIVE OFFICER/MANAGING\nDIRECTOR,PAKISTANSTATE OIL.COMPANYLIMITED(PSOCL).\nI am dircctcd to convey the approval of the Compelem Authorit:to assign the post\nof Chief ExccutiveOfliccr/Managing Dircctor,Pakistan State Oil Coupany Limitcd (PSOCI) to\nMr.Jehangir Ali Shah,Deputy Manaying Dircctor (Operations）.PSOCl,on Acting Charge basis\nw.e.f. 5* Dccember, 2018 for another period of 90 days or till the appointment of a regular\nincumhent,whichever is carlicr.\n2.\nFurthcr necessary action in the mattcr may be takcn as per the applicable lav \nrules.\n(Muhammad OmarFarooq Mahar)\nScction(iliccr((Oil)\nTcle: 9208012\nCopy lo: -\nThe Managing Director,PSOCL,Karachi.\n1.\n2.\nMr.Jehangir Ali Shah,DMD (Opcratious),PSOCL,Karachi.\n3.\nStaff OMiccrloSccrctary,PetroleunDivision.\n4.\nSPStoAdditionalSccretary,PetroleumDivision.\n5.\nPS to.Joimt. Secrctary(Admn'CA),Petrolcum Division.",
+   "ocr_conf_mean": 0.9187,
+   "ocr_conf_min": 0.5979,
+   "n_lines": 34
+  }
+ ]
+}

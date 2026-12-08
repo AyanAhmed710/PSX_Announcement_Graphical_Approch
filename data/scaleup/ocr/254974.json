@@ -1,0 +1,48 @@
+{
+ "doc_id": "254974",
+ "ocr_version": 2,
+ "n_pages_total": 46,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Corporate\nBriefing\nSession\n2024",
+   "ocr_text": "Highnoon\nCorporate\n4\nBriefing\nISession",
+   "ocr_conf_mean": 0.9133,
+   "ocr_conf_min": 0.6025,
+   "n_lines": 5
+  },
+  {
+   "page": 2,
+   "embedded_text": "Agenda\nAbout Highnoon\nPharma Industry Dynamics & Highnoon\nFinancial Analysis\nFuture Outlook\nStock Market Presence\nStrategic Direction & Operations",
+   "ocr_text": "Highnoon\nAgenda\nAbout Highnoon\nPharma Industry Dynamics & Highnoon\nFinancial Analysis\nStock Market Presence\nStrategic Direction & Operations\nFuture Outlook",
+   "ocr_conf_mean": 0.9818,
+   "ocr_conf_min": 0.9628,
+   "n_lines": 8
+  },
+  {
+   "page": 3,
+   "embedded_text": "About\nHighnoon",
+   "ocr_text": "Highnoon\nAbout\nHighnoon",
+   "ocr_conf_mean": 0.9954,
+   "ocr_conf_min": 0.9883,
+   "n_lines": 3
+  },
+  {
+   "page": 4,
+   "embedded_text": "",
+   "ocr_text": "Highnoon\nOurCoreValues\nOur Credo\nOurpurpose-enrichinglife-inspiresusandguidesustoconsistently deliver\nReliability\nCourage\nCompassion\nqualityproducts.Weenrichlifebyprovidinginnovativediseasemanagement\nsolutions.\nIntegrity\nCustomerFocus\nPreseverance\nOurresponsibilityistothehealthcareproviders andtothepatientswho trust\nourproducts.Wemeettheexpectations,andtodoso,weemploythebest\npeopleandinvestintheircontinuousdevelopment;weraiseourstandardsand\nchallengeourselves;weimproveourprocesses,andweadaptnewtechnologies.\nOurpurposetoenrichliferequiresustoexpandourofferingandourreach.We\narecommittedtodeepenandwidenourportfoliosandmaximiseourcoverage.\nOur AspiringValues\nWeseektobalancepatientwelfarewithourfinancialoutput,Wekeepourcosts\nlowtoreducethediseaseburdenonthepatientandgenerateadequateprofits\nforourlong-termviability\nInnovation\nTauflAkood Khon\nPassion\nMr.TausifAhmadKhan\nChairman",
+   "ocr_conf_mean": 0.9707,
+   "ocr_conf_min": 0.5837,
+   "n_lines": 27
+  },
+  {
+   "page": 5,
+   "embedded_text": "Highnoon Group  \nSubsidiary\nParent",
+   "ocr_text": "Highnoon Group\nCurexa\nHighnoon\nHealth\nSubsidiary\nParent",
+   "ocr_conf_mean": 0.9948,
+   "ocr_conf_min": 0.9903,
+   "n_lines": 6
+  }
+ ]
+}

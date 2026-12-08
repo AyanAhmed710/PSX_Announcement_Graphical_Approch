@@ -1,0 +1,16 @@
+{
+ "doc_id": "273538",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "https:\n//systemsltd.\nzoom.\nus/webinar/register/WN_Yn9oiMu0SV2QKMIUCOeXpQ",
+   "ocr_text": "Insight\nsystems\nSecurities\nINVITATION\nDear Sir/Madam,\nSystems Limited is holding a virtual Annual Investors Briefing Session and we cordially\ninvite you to join. The session will feature a business update followed by a Q&A with\nAsif Peer, Group CEO & MD at Systems Limited.\nSchedule\nDay & Date: Tuesday 7th April, 2026\nTime: 5:00 pm (Pakistan Time)\nPlease register for the meeting at the following link\nhttps://systemsltd.zoom.us/webinar/register/wN_Yn9oiMu0sV2QKMIUCOeXpQ\nFor questions/queries contact us at investor_relations@systemsltd.com\nWe look forward to seeing you there.\nsystems\nwww.systemsltd.com",
+   "ocr_conf_mean": 0.9902,
+   "ocr_conf_min": 0.9726,
+   "n_lines": 17
+  }
+ ]
+}

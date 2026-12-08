@@ -1,0 +1,32 @@
+{
+ "doc_id": "231631",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICAL\nLOTTEChemicalPakistanLtd.\nAl-TijarahCentre,14thFloor,32/1-A,MainShahrah-e-Faisal,\nBlock6,P.E.C.H.S,Karachi-75400,Pakistan\nUAN:+92(0)21111568782PABX:+92(0)2134169101-4\n13May2024\nTheGeneral Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nNoticeforCreditofInterimCashDividend(D-14)-PriortoPublication.\nDear Sir,\nInaccordancewith theclause5.6.9(b)of the RuleBook of theExchange,please\nfind enclosed a copy of the notice for“Credit of Interim Cash Dividend (D-14)\",prior\nto its publication in newspapers. The notice is scheduled to be published in the\nnewspapers on 14 May 2024.\nYours sincerely,\nFaisal Abid\nCompanySecretary\nEncls:as above",
+   "ocr_conf_mean": 0.9748,
+   "ocr_conf_min": 0.9397,
+   "n_lines": 21
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "LOTTECHEMICALPAKISTAN LTD\nCREDITOFINTERIM\nCASHDIVIDEND(D-14)\nThe shareholdersof LotteChemical Pakistan Limited are\nherebyinformedthatInterimcashdividendfortheyear\nended31December2024@Rs0.50persharei.e.5%\nhasbeencredited throughelectronicmodedirectlyinto\nthe designated bank account of the shareholders who\nhavesubmitted theirvalid ComputerizedNational ldentity\nCard (CNiC)and International Bank AccountNumber\n(IBAN).\nIncompliancewiththerequirementsofCompaniesAct,\n2017andCompanies(DistributionofDividend)\nRegulations,2017,theCompanyhaswithheld dividend\nofthoseshareholderswhohavestillnotprovided their\nvalid CNICs and complete bank details, including IBAN.\nAccordingly,shareholders are requested to fill inElectronic\nCreditBankMandateForm”availableonCompany's\nwebsitewww.lottechem.pk/standard-request-forms/and\nsend it dulysigned alongwith a copyofvalid CNiC/NTN\nto theirrespective CDCparticipant/ CDCInvestoraccount\nservicesorto theCompany'sShareRegistrarM/s.FAMCO\nShare Registration Services(Pvt) Ltd,8-F,NearHotel\nFaran,Nursery Block-6,PECHS, Shahrah-e-Faisal,\nKarachi.\nKarachi\nFaisal Abid\n14May2024\nCompany Secretary",
+   "ocr_conf_mean": 0.9704,
+   "ocr_conf_min": 0.9361,
+   "n_lines": 29
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "LOTTE CHEMICALJPAKISTAN LTD\nD14\nott\n202431\n.0\nCNCU\n(BAN\n2017201\nBAN\n,www.1ottechem.pk/standard-request-forms/\n68-F\n202414\nS",
+   "ocr_conf_mean": 0.7735,
+   "ocr_conf_min": 0.5642,
+   "n_lines": 13
+  }
+ ]
+}

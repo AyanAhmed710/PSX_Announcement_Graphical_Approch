@@ -1,0 +1,16 @@
+{
+ "doc_id": "281651",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "HBL\nASSETMANAGEMENT\nRef:HBLAML/FIN/1249\nAugust24,2026\nTheGeneralManager\nPakistanStockExchangeLimited,\nStockExchangeBuilding,\nStockExchangeRoad,\nKarachi-74000\nDearSir,\nSubject:CreditInterimCashDividend\nHBLGrowthFundClassA(HGFA)\nWearepleasedtoinformyouthattheinterimcashdividendfortheyearendedJune30,\n2026hasbeencreditedelectronicallyintothedesignatedbankaccountsoftheunitholders\nofthefundsonJuly20,2026.Thefundhashoweverwithheldthedividendsofthose\nunitholderswhohavenotyetprovidedIBANnumbersand/orvalidcopyofCNiCstothe\ncompany.\nYoumaypleaseinformtheTRECertificateHoldersoftheexchangeaccordingly.\nYoursSincerely,\nWomanQurban\nCFOand CompanySecretary\n0800-42526|021111452262|info@hblasset.com|www.hblasset.com|HBLAsset||\nHBLAssetManagementLimitedHeadffice7Floor,EmeraldTower,-19,lock-5,MainCliftonRoad,Clifton,Karachi",
+   "ocr_conf_mean": 0.9704,
+   "ocr_conf_min": 0.7813,
+   "n_lines": 23
+  }
+ ]
+}

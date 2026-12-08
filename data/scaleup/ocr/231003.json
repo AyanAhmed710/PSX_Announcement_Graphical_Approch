@@ -1,0 +1,51 @@
+{
+ "doc_id": "231003",
+ "ocr_version": 2,
+ "n_pages_total": 30,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "Third Quarter Report | 2024     1  \n \n \n \nCNERGYICO PK LIMITED \nThird Quarter Report \n31 March 2024 \nLEADING  \nTHE CHARGE \nPAKISTAN’S ONLY  \nSINGLE POINT MOORING FACILITY",
+   "ocr_text": "CNERGYICO PK LIMITED\nThird Quarter Report\n31 March 2024\nLEADING\nTHE CHARGE\nPAKISTAN'S ONLY\nSINGLE POINT MOORING FACILITY",
+   "ocr_conf_mean": 0.9774,
+   "ocr_conf_min": 0.9546,
+   "n_lines": 7
+  },
+  {
+   "page": 2,
+   "embedded_text": "Third Quarter Report | 2024     2",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  },
+  {
+   "page": 3,
+   "embedded_text": "Third Quarter Report | 2024     3  \n \nThird Quarter Report | 31 March 2024 \nCnergyico Pk Limited  \n \n \n \n \nCONTENT  \n \n \n04 \nCompany Information \n06 \nDirector’s Report  \n \n \n \nUnconsolidated Financial Statements \n10 \nStatement of Financial Position \n11 \nStatement of Profit or Loss \n12 \nStatement of Comprehensive Income \n13 \nStatement of Changes in Equity \n14 \nStatement of Cash Flows \n15 \nNotes to Financial Statements \n \n \n \nConsolidated Financial Statements \n20 \nStatement of Financial Position \n21 \nStatement of Profit or Loss \n22 \nStatement of Comprehensive Income \n23 \nStatement of Changes in Equity \n24 \nStatement of Cash Flows \n25 \nNotes to Financial Statements",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 4,
+   "embedded_text": "Third Quarter Report | 2024     4  \n \nCOMPANY INFORMATION  \nBOARD OF DIRECTORS \nUzma Abbasi \nChairperson \nAmir Abbassciy \nDirector & Chief Executive Officer \nUsama Qureshi \nVice Chairman \nMr. Mushtaq Malik \nIndependent Director \nLt. (R) Raja Muhammad Abbas \nIndependent Director \nMr. Sami ul Haq Khilji \nIndependent Director \nMr. Aumar Abbassciy \nDirector \n \nAUDIT COMMITTEE \nMushtaq Malik \nChairman \nUsama Qureshi \nMember \nLt. (R) Raja Muhammad Abbas \nMember \nAumar Abbassciy \nMember \n \nHUMAN RESOURCE AND REMUNERATION COMMITTEE \nLt. (R) Raja Muhammad Abbas \nChairman \nSami ul Haq Khilji \nMember \nUsama Qureshi \nMember \nMushtaq Malik \nMember \nAumar Abbassciy \nMember \n \nRISK MANAGEMENT COMMITTEE \nAmir Abbassciy \nChairman \nUsama Qureshi \nMember \nSami ul Haq Khilji \nMember \nAumar Abbassciy \nMember \n \nCHIEF FINANCIAL OFFICER \nZafar Shahab \n \n \n \nCOMPANY SECRETARY \nMajid Muqtadir \n \n \n \nAUDITORS \nYousuf Adil \n \nChartered Accountants",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 5,
+   "embedded_text": "Third Quarter Report | 2024     5  \n \nBANKERS \nAllied Bank Limited \nAl Baraka Bank (Pakistan) Limited \nAskari Bank Limited \nBank Alfalah Limited \nBank Islami Pakistan Limited \nBank of China Limited - Pakistan Operations \n \nFaysal Bank Limited \n \nFirst Women Bank Limited \n \nHabib Bank Limited \n \nHabib Metropolitan Bank Limited \n \nIndustrial and Commercial Bank of China Limited \nJS Bank Limited \n \nMCB Bank Limited \n \nMeezan Bank Limited \n \nNational Bank of Pakistan \n \nPak Oman Investment Company Limited \n \nSoneri Bank Limited \n \nSummit Bank Limited \n \nSilkbank Limited \n \nThe Bank of Khyber \n \nThe Bank of Punjab \n \nUnited Bank Limited \n \n \nSHARES REGISTRAR \nFAMCO Share Registration Services (Private) Limited \n8-F, Next to Hotel Faran Nursery, Block - 6, P.E.C.H.S, Shahrah-e-Faisal, Karachi \nTel: (92 21) 3438 0101-5, 3438 4621-3 \nFax: (92 21) 3438 0106 \n \nREGISTERED OFFICE \nThe Harbour Front, 9th Floor, Dolmen City, HC-3, Block-4, Marine Drive, Clifton, \nKarachi 75600, Pakistan \nTel: (92 21) 111 222 081 \nFax: (92 21) 111 888 081 \n \nWEBSITE \nwww.cnergyico.com",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

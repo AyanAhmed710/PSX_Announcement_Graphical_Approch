@@ -1,0 +1,24 @@
+{
+ "doc_id": "277967",
+ "ocr_version": 2,
+ "n_pages_total": 2,
+ "n_pages_read": 2,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": " pk.gsk.com\nGSK\nGlaxoSmithKline\nPakistanLimited\n35-Dockyard Road,\nWestWharf,\nKarachi-74000,\nJune 01,2026\nPakistan\nT+9221111475725\nTheGeneral Manager\nPakistanStockExchangeLimited,\nStockExchangeBuilding,\nStockExchangeRoad,\nKarachi.\nSubject:Resignation of Non-ExecutiveDirector.\nDear Sir/Madam,\nThisistoinformyou thatMs.AnaPaulaDeFreitasPassoshasresignedastheNon-ExecutiveDirectorfromthe\nBoardofDirectorsofGlaxoSmithKlinePakistanLimitedwitheffectfrom31,May2026.\nFurtherappointmentontheBoardinplaceofMs.AnaPaulaDeFreitasPassoswillbenotifiedtothePakistan\nStockExchangeindue course.\nYoumaypleaseinform theTRECertificateHoldersoftheExchangeaccordingly.\nThank you.\nForandonbehalfofGlaxoSmithKlinePakistanLimited\nMs.HinaMir\nCompany Secretary\nCC:ExecutiveDirector/HOD,\nOffsite-IIDepartment,SupervisionDivision,\nSecuritiesand Exchange CommissionofPakistan,\nNIC Building,\n63Jinnah Avenue,\nBlue Area,\nIslamabad.\nRegistered inPakistan,registrationno.K-304of1948-49",
+   "ocr_conf_mean": 0.9827,
+   "ocr_conf_min": 0.9621,
+   "n_lines": 34
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0
+  }
+ ]
+}

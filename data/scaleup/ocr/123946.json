@@ -1,0 +1,16 @@
+{
+ "doc_id": "123946",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "AGP\nJanuary 01,2019\nThe General Manager,\nPakistanStockExchangeLtd.,\nStockExchangeBuilding,\nStock Exchange Road,\nKarachi.\nCHANGEOFCOMPANYSECRETARY\nDear Sir,\nMr.Umair Mukhtar, Company Secretary, AGP Limited (\"Company\")has resigned\nfrom the Company with effect from 31 December 2018,and hencewill cease to be the\nCompany Secretary of the Company.Mr.Adnan Husseini hasbeen appointed as a\nCompanySecretarywitheffectfrom01January2019.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nYours Sincerely,\nB-23-C\nAdnanHusseini\nSITE\nCompany Secretary\nRA\nAGPLimited B-23-C,S.1.T.E.,Karachi-75700,Pakistan\nTel:+9221 111247247,Fax:+922132570678E-mail: info@agp.com.pk,URL:www.agp.com.pkN.T.N.4281954-7",
+   "ocr_conf_mean": 0.9776,
+   "ocr_conf_min": 0.9406,
+   "n_lines": 22
+  }
+ ]
+}

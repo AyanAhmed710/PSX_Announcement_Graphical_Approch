@@ -1,0 +1,33 @@
+{
+ "doc_id": "144479",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "UKAS\nUKAS\nSGS\nMANSTEMENT\nSGS\nMANSTEMENT\n0005\n0005\nNational Clearing Company\nISO27001Certified\nISO22301Certified\nNCCPL/OPS/MAR-20/04\nMarch 5,2020\nMr.FarrukhHussainKhan\nChiefExecutiveOfficer\nPakistan Stock Exchange Limited (\"PSX\")\nStockExchangeBuilding,\nStock Exchange Road,\nKarachi.\nNOTICEFORDECLARATIONOFUNPAIDRIGHTSECURITIES\nELIGIBLEFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nDear Sir,\nPlease find attached Notice on the above subject. We request you to circulate a copy of the Notice to all\nTREC Holders of the Pakistan Stock Exchange at your earliest.\nWith kind regards,\nMuhammad Asif\nHead of Operations\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8thFloor,StockExchangeBuilding,Stock ExchangeRoad,Karachi-74000Pakistan.\nTel:(92-21)32460811-19Fax:(92-21)32460827Website:www.nccpl.c0m.pk",
+   "ocr_conf_mean": 0.9759,
+   "ocr_conf_min": 0.8379,
+   "n_lines": 30
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "UKAS\nUKAS\nSGS\nMANSTEMENT\nSGS\nMANSTEMENT\n0005\n0005\nISO22301Certified\nISO 27001 Certified\nNational Clearing Company\nNCCPL/OPS/MAR-20/03\nMarch 6,2020\nToAll ClearingMembers\nNOTICEFORDECLARATIONOFUNPAIDRIGHTSECURITY\nELIGIBLEFORCLEARINGANDSETTLEMENTTHROUGHNCSS\nNotice is hereby given that National Clearing Company of Pakistan Limited declares Unpaid Right as\nspecified in the appended table (annexure attached), eligible for the clearing and settlement through National\nClearing & Settlement System (\"NCSS\"). Please ensure the provision of trade feed for the said security\neffectivefrom the date specified in the appended table:\nDateof\nLast date of\nLast date of\ncommencementof\nSettlement\nSecurityName\nTrading at\nTrading\nExchanges\n07-04-2020\n12-03-2020\n03-04-2020\nSAZGARENGINEERINGWORKS\nLIMITED\nMuhammad Asif\nHeadofOperations\nNATIONALCLEARINGCOMPANYOFPAKISTANLIMITED\n8th Floor,StockExchange Building,Stock Exchange Road,Karachi-74000 Pakistan.\nTel:(92-21)32460811-19Fax:(92-21)32460827Website:www.nccpl.com.pk",
+   "ocr_conf_mean": 0.9799,
+   "ocr_conf_min": 0.8716,
+   "n_lines": 39
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "ELIGIBILITY\n12-Mar-2020\nNCSS\nDATE\nAUTOMOBILEASSEMBLER\nSECTOR\nDeclaration ofNcsSEligibleSecurities\nAnnexure toNoticeDated:06-03-2020\nSAZGARENGINEERINGWORKSLIMITED-LOR\nBN\nCOMPANYNAME\nPK0075803012\nNISI\nSAZEWR\nSYMBOL\nCODE\nNCC\nS.NO.",
+   "ocr_conf_mean": 0.9876,
+   "ocr_conf_min": 0.9469,
+   "n_lines": 18,
+   "used_cls": true
+  }
+ ]
+}

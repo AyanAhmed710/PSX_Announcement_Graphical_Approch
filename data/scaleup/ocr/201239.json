@@ -1,0 +1,16 @@
+{
+ "doc_id": "201239",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "NBP\nNational BankofPakistan\nHO:SBoD:50\nJanuary30,2023\nThe General Manager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchange Road\nKarachi.\nDear Sir,\nAPPOINTMENTOFCHAIRMANANDDIRECTORSONTHEBOARDOFNBP\nWehavetoinformyouthatSBPhasconveyeditsclearanceofthefollowingpersons asChairman/\nDirectorson theBoardofNBPonJanuary27,2023,appointedby theFederal Government:\nS.No.\nName\nPosition\n01\nMr.AshrafMahmoodWathra\nChairman\n02\nMr. Ali Syed\nDirector\n03\nMr.Amjad Mahmood\nDirector\nYoumayplease inform theTRE CertificateHoldersof the Exchange accordingly.\nYours faithfully,\nEawli\n(S.M.Ali Zamin)\nSecretary(Board)\nSecretaryBoardofDirectors\nNBP,2ndFloor,HeadOffice,1.1.ChundrigarRoad,Karachi.Ph:99220224Fax:99220239\nWebsite:www.nbp.com.pk",
+   "ocr_conf_mean": 0.9729,
+   "ocr_conf_min": 0.639,
+   "n_lines": 33
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "116957",
+ "ocr_version": 2,
+ "n_pages_total": 1,
+ "n_pages_read": 1,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "BankAlfalah\nLDN/Corp-Affairs/\n17August 2018\nThe General Manager\nPakistan StockExchange Limited\nStock Exchange Building\nStock Exchange Road\nKarachi\nCOMPLIANCEWITHREGULATION5.6.1.(d)\nDear Sir,\nIn accordance with the above Regulation of the Pakistan StockExchange Limited,we would like to\ninform you the following transaction(s) in the shares of Bank Alfalah Limited (\"the Bank')as\nnotified to usby the Executive of theBank:\nDetailofTransaction(s)\nNature\nName\nRate\nNo.of\nForm of\nDate\n(Sale/\nRemarks\nshares\n(Rs.)\nshares\nPurchase)\nThrough stock\nMr. Javed Iqbal\n16/08/2018\nSale\n500\n57.70\nCDC\nbroker\nYours truly,\nWasim Akhter\nHead,CorporateAffairs\nB.A.Building.I.1.Chundrigar Road,Karachi-74000,Pakistan.\nT:+92 (21) 32414030-10 UAN:+92 (21) 111 777 786F: +92(21) 3246 1275 P.0. Box 6773bankalfalah.com",
+   "ocr_conf_mean": 0.9706,
+   "ocr_conf_min": 0.9002,
+   "n_lines": 39
+  }
+ ]
+}

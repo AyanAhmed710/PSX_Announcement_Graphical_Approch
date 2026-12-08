@@ -1,0 +1,32 @@
+{
+ "doc_id": "134615",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "50\nHABIBMETRO\nHANISMETROPOUITANBANN\nHO/CS/13487/2019\nBUILDINGTOGETHER\nSeptember18,2019\nHabibBankAG Zurich\nSINCE1967\nTheGeneralManager\nPakistanStockExchangeLimited\nStockExchangeBuilding\nStockExchangeRoad\nKarachi.\nDear Sir,\nCLIPPINGOFNEWSPAPERS\nFINALNOTICE-UNCLAIMEDORUNPAIDSHARESANDDIVIDENDS\nPleasefindenclosed herewithclippingofFinal Noticeinrespectof\"Unclaimed orUnpaid Sharesand\nDividends\"published inDailyBusinessRecorderandDailyJangtodayi.e.September18,2019.\nYoumayinformtheTRECertificateHoldersoftheExchange,ifrequired.\nYourstruly\nAtherAliKhan\nCompanySecretary\nEnclosure:\nHabibMetropolitanBank Ltd.\n(SubsidiaryofHabibBankAGZurich)\nHead Office:Spencer's Building I.I.ChundrigarRoad,Karachi,Pakistan.\nUAN9221111-141-414Fax922132630404-05\nwww.habibmetro.com",
+   "ocr_conf_mean": 0.9791,
+   "ocr_conf_min": 0.7961,
+   "n_lines": 28
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "025\n☆☆☆\n/20\n183\n254\n201918144118\nwww.habibmetro.com\nU5（\n151021010990465\n0800-23275:\n9",
+   "ocr_conf_mean": 0.7848,
+   "ocr_conf_min": 0.5565,
+   "n_lines": 11
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "BUSINESS\nRECORDER\nKarachi,Wednesday18September2019,18Muharram1441\nHABIBMETROPOLITANBANKLTD.\n[Subsidiary of Habib BankAGZurich]\nFINAL NOTICE\nUNCLAIMED OR UNPAID SHARES\nAND DIVIDENDS\nNotice isherebygiven to the Shareholdersof the\nHabib Metropolitan BankLimited (the Company)\nthattheshares/dividends declaredbythe Bank;\ndetailswhereof are appearingon theBank'swebsite\nwww.habibmetro.com have remained unclaimed\norunpaidforaperiodofthreeyearsfromthedate\nthesehavebecomedue andpayable.\nThatanoticewassentonJune14,2019byregistered\npost/courieron thelastknown addressesofthe\nshareholderstosubmit their claimswithinninety(90)\ndays to the Bank.In response,we have received\nrepliesfromfewshareholders,accordinglydividend/\nshareshavebeenreleased/arebeingreleased.\nThat the Bank through thisnotice again hereby\ninvitesclaims from theShareholderstobe lodged\nto theShareRegistrarof theBankatitsaddress\ngivenbelowwithin90days,and incase no claim\nisreceivedwithin thegivenperiod from thisnotice,\ntheBankshall proceed to deposit the unclaimed/\nunpaid amounts with the Federal Government\npursuant to theprovision of sub-section(2)of section\n244of theCompaniesAct,2017:\nShareRegistrar\nHabib Metropolitan Bank Limited\nCDCShare RegistrarServicesLimited\nCDCHouse,99-B,Block-B,S.M.C.H.S.\nMainShahrah-e-Faisal,Karachi-74000\nTel:0800-23275\nKarachi:\nATHERALIKHAN\nSeptember18,2019\nCompany Secretary",
+   "ocr_conf_mean": 0.9669,
+   "ocr_conf_min": 0.9016,
+   "n_lines": 40
+  }
+ ]
+}

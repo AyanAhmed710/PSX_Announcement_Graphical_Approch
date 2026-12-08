@@ -1,0 +1,49 @@
+{
+ "doc_id": "218710",
+ "ocr_version": 2,
+ "n_pages_total": 34,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "LaksonSquare,Building No.2,\nCOLGATE-PALMOLIVE(PAKISTAN)LTD\nSarwarShaheedRoad,Karachi-74200\nTelephone:38400000\nFax:92-21-35684712\nWebsite:www.colgate.com.pk\nOctober 24,2023\nThe General Manager\nPakistan StockExchange Limited\nStock Exchange Building,\nStock Exchange Road\nKarachi\nDear Sir,\nCORPORATEBRIEFINGSESSIONCOLGATE-PALMOLIVE\n(PAKISTAN)LIMITED\nThis is to advise you that the Corporate Briefing Session of Colgate-Palmolive (Pakistan)\nLimited will be held on Tuesday, October 31, 2023 at 03:00 p.m.at ICAP Auditorium\nKarachi,as well as through electronic means/Video link facility to brief the\nanalysts/shareholdersabouttheCompany'sperformance.ThePresentationofCorporate\nBriefingSessionisattachedherewith.\nInterested participants should e-mail their credentials to“mansoor@lakson.com.pk\"with the\nsubject \"Corporate Briefing Session\" before 10:00 a.m. on October 31, 2023.\nYou may please inform the TRE Certificate Holders of the Exchange accordingly.\nKindly acknowledge.\nThanking you,\nYours faithfully,\nForCOLGATE-PALMOLIVE(PAKISTAN)LIMITED\n(MANSOORAHMED)\nCompany Secretary\nEncls: As above.",
+   "ocr_conf_mean": 0.9815,
+   "ocr_conf_min": 0.9444,
+   "n_lines": 30
+  },
+  {
+   "page": 2,
+   "embedded_text": "Smiling Strong, All Year Long\nCorporate Briefing Session - 2023",
+   "ocr_text": "Smiling\nStrong, All Year Long\nColgate'\n?\nBriefing\nCorporate B\nSessi0n - 2023",
+   "ocr_conf_mean": 0.9609,
+   "ocr_conf_min": 0.8814,
+   "n_lines": 7
+  },
+  {
+   "page": 3,
+   "embedded_text": "2\nContents\nCompany Profile\n01\nFinancial Information\n03\n04\nStrategic and Operational Developments\n02\nQuestion and Answer Session\n05\nHealth, Safety and Environment",
+   "ocr_text": "Colgate\nContents\n01\nCompany Profile\n02\nFinancial Information\n03\nStrategic and Operational Developments\n04\nHealth, Safety and Environment\n05\nQuestion and Answer Session\n2",
+   "ocr_conf_mean": 0.9925,
+   "ocr_conf_min": 0.9609,
+   "n_lines": 13
+  },
+  {
+   "page": 4,
+   "embedded_text": "3\nContents\nCompany Profile\n01\nFinancial Information\n03\nHealth, Safety and Environment\n04\nStrategic and Operational Developments\n02\nQuestion and Answer Session\n05",
+   "ocr_text": "Colgate\nContents\n01\nCompany Profile\n02\nStrategic and Operational Developments\n03\nFinancial Information\n04\nHealth, Safety and Environment\n05\nQuestion and Answer Session\n3",
+   "ocr_conf_mean": 0.9899,
+   "ocr_conf_min": 0.9541,
+   "n_lines": 13
+  },
+  {
+   "page": 5,
+   "embedded_text": "4\nColgate-Palmolive Pakistan\nCompany and Its Operations:\nColgate-Palmolive Pakistan Limited is a joint venture between Lakson Group and Colgate-\nPalmolive Company USA.\nThe Company’s principal activity is to manufacture, market and distribute home care and \npersonal care products.\nThe Company has manufacturing facilities in Kotri Industrial Estate, Sindh and Sundar \nIndustrial Estate, Punjab.\nCompany’s distribution network is spread across Pakistan with sales offices in 11 major \ncities.",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

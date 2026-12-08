@@ -1,0 +1,51 @@
+{
+ "doc_id": "240604",
+ "ocr_version": 2,
+ "n_pages_total": 14,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "October 25, 2024 \nFY-24",
+   "ocr_text": "Corporate Briefing\nSession\nFY-24\n2024\n3171\n0030\n29176\n2023\nOctober 25, 2024",
+   "ocr_conf_mean": 0.9273,
+   "ocr_conf_min": 0.7884,
+   "n_lines": 9
+  },
+  {
+   "page": 2,
+   "embedded_text": "Murree Brewery Company Ltd \n(MBCL) was incorporated under \nthe repealed Indian Companies \nAct (now the Companies Act, \n2017) in 1860 as a public limited \nCompany in Pakistan. \n \nThe Company is principally \nengaged in the manufacturing of \nalcoholic beer, Pakistan Made \nForeign Liquor (PMFL), non-\nalcoholic beer, aerated water (non-\nalcoholic products), juices and \nfood products, mineral water, glass \nbottles and jars. The Company is \npresently operating three division \nnamely Liquor, Tops and Glass to \ncarry out principal activities. \nOVERVIEW",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "LIQUOR \nGLASS \nTOPS & MURREE SPARKLETTS \nBUSINESS SEGMENTS",
+   "ocr_text": "BUSINESSSEGMENTS\nEstd.\n1860\nMURREEBREWERY\nEstd.\n1860\nMURREEBREWERY\nBiGG fun with\nthe Bigg Family\n一\nMinree Brewenge\nBiGGLychee\nBiGG Apple\nBiGGAnaar\nBiGG\nPineapple\nNNNn\nLYCHEE LOOOOWWEE\n1518\nBIGG\nLYCHEE\nApple\nLIQUOR\nGLASS\nMurree\nTops\nSparkletis\nCarbonated\nTopsFood&Beverages\nWater\nSince1969\nAlso Available\nTHESECRETINGREDIENTIS\nin Glass Bottle\n1Litre.\n19Litre\nFRUI\n12Litre\n750ml\n6Litre\n1.5Litre\n330ml\nTOPS\n500ml\n500ml\nTOPS\n330ml\nANAAR\nPEACHTRURT\nCUAVATRUIT\nTOt\nDAINK\nDRINK\nMurree\nATLEnM\nLITRE\nDERE\nDRINK\nMurree\nLITRE\n1UTRG\nTOPS & MURREE SPARKLETTS",
+   "ocr_conf_mean": 0.8844,
+   "ocr_conf_min": 0.5137,
+   "n_lines": 62
+  },
+  {
+   "page": 4,
+   "embedded_text": "Silo for Barley/Malt Storage (630 M.Tons) \nSilo is equipped with temperature monitoring system \nwith aeration to provide controlled environment inside \nthe silo, shielding grains from extreme temperature \nchanges and safeguarding grain quality. Fully \nautomatic grain handling system also installed for \nsmooth transportation of grain to malt house. \n \nOn-Grid Solar System (120 KW)  \nIn addition to annual production of approx. 165,000 \nunits of electricity, the system will have following \nenvironmental benefits: \n• Reduction of 150 metric tons of CO2 emissions \nannually \n• Reduction of 75 metric tons of Coal consumption \nannually \n• Equivalent to 7,000 trees plantation every year \nKEY STRATEGIC AND OPERATIONAL DEVELOPEMENT",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 5,
+   "embedded_text": "Pipeline Projects \nNew PET Line \nHigh speed filling line for PET bottle with speed 30,000 BPH @300ml, 500ml \nExpected to be installed before coming season, new line will add 42,000 cases to \nour existing production capacity per day to meet ever growing sales demand of \nNAP \nAmmonia Compressor \nPrevious high speed PET line (Purchased in 2021) with flow rate of 18,000 L/H \nand having high temperature filling technology was designed to fit in existing \nrefrigeration capacity i.e. Ammonia Screw Compressor.  \nNew line having same high temperature filling technology, as compared to low \ntemperature filling with Carbo Coolers, needs another ammonia compressor with \nlow refrigeration capacity as compared to existing installed high capacity \nammonia compressor. \nNew Ammonia Screw Compressor will be installed in synchronization with \nexisting compressor to efficiently utilize refrigeration capacity thus reducing \nenergy cost.",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}

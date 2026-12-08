@@ -1,0 +1,33 @@
+{
+ "doc_id": "207265",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "Service Industries Limited\nServisHouse,2-Main Gulberg\nSewis\nLahore-54662(Pakistan)\nPhone:(42)5751990-96\nFax:(42)5710593\nSIL/PSX/CS/128\nBYT.C.S&PUCARS\nApril 28,2023\nTheGeneral Manager,\nPakistanStockExchange Limited,\nStockExchangeBuilding,\nStockExchange Road,\nKarachi.\nSUBJECT:\nNOTICETOSHAREHOLDERS\nDearSir,\nAsperregulation5.6.9(b)of thePSXRuleBook,please findenclosedherewithcopyofnoticefor\nwithholdingdividend of those shareholders,whostillhavenotprovided their validCNiC/\nInternational BankAccountNumber(IBAN)details,tobepublishednationwide indailynewspapers\nBusinessRecorderandNawa-i-WaqtonApril29,2023.\nTheaboveissubmittedforinformationoftheExchange.\nThanking You.\nYours truly,\nForSERVICEINDUSTRIESLIMITED\nlotecwag\nWaheedAshraf\nLAHORE\nCompanySecretary\nEnclosedasabove.",
+   "ocr_conf_mean": 0.9577,
+   "ocr_conf_min": 0.5817,
+   "n_lines": 30
+  },
+  {
+   "page": 2,
+   "embedded_text": "The Company has declared 50% ﬁnal cash dividend in the \nAnnual General Meeting held on April 28, 2023.\nIn compliance of sub-regulation 1 of Regulation 6 of \nCompanies (Distribution of Dividends) Regulations, 2017, \nthe Company will withhold dividend of those Shareholders \nwho still have not provided their valid CNIC and IBAN. \nShareholders are once again requested to provide CNIC \nand IBAN details to the CDC Participant / CDC Investor \nAccount Services (in the case where shares are held in CDC) \nor to our Shares Registrar (in the case where shares are held \nin physical from), so that their dividend amount can be \ntransferred / credited directly into their respective Bank \naccounts through electronic mode. \nCompany Secretary\nWAHEED ASHRAF\nApril 29, 2023\nLahore\nSERVICE INDUSTRIES LIMITED\nDIRECT CREDIT OF FINAL CASH DIVIDEND",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "29\n2023\n2023\n50%",
+   "ocr_text": "Serwis\n50%x202328\n22513652017（5\n-UUIBANCNIC\nsICNC()\nCDC)CDC/CDCBAN\n2023U129",
+   "ocr_conf_mean": 0.8099,
+   "ocr_conf_min": 0.6329,
+   "n_lines": 7
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "doc_id": "275015",
+ "ocr_version": 2,
+ "n_pages_total": 3,
+ "n_pages_read": 3,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "",
+   "ocr_text": "AGP\nwevaluelife\nAGP-Sec./394\nApril 23, 2026\nThe General Manager\nPakistanStockExchangeLimited\nStock Exchange Building,\nStock Exchange Road,\nKarachi.\nSUBJECT:CREDITOFFINALCASHDIVIDEND\nDear Sir,\nWe are pleased to inform you that the final cash dividend @ Rs. 6 per share, i.e.60% for the year ended\nDecember 31，2025 has been credited electronically into the designated bank accounts of the\nshareholders of theCompany onTuesday,April 21,2026.\nThe appended notice has been published in newspapers namely The Nation [English] and Nawa-i-Waqt\n[Urdu] today i.e.Thursday,April 23,2026.\nYours Sincerely,\nMuhammad Asad Khan\nCompany Secretary",
+   "ocr_conf_mean": 0.9831,
+   "ocr_conf_min": 0.9544,
+   "n_lines": 19
+  },
+  {
+   "page": 2,
+   "embedded_text": "",
+   "ocr_text": "AGP\nwevaluelife\nAGP\nAGP LIMITED\nwevaiuelife\nPAYMENT OFFINAL CASH\nDIVIDEND\nWe are pleased to inform our shareholders that the final cash dividend\nof PKR 6/-per share i.e.60% for the year ended December 31, 2025,\nhas been electronically credited on April 21, 2026, into the designated\nbank account of those entitled shareholderswhohaveprovided their\nComputerized National Identity Card (CNiC) and complete bank\naccount details, including the International Bank Account Number\n(IBAN).\nThe dividend of those entitled shareholders who have not yet provided\ntheir valid CNIC and complete bank account details, including IBAN,\nhasbeen withheld in accordancewith the requirements of Section 242\nof the Companies Act, 2017 and Regulation 6 of the Companies\n(Distribution of Dividends) Regulations, 2017.\nFor the release of withheld dividend, shareholders holding physical\nshares are advised to provide the requisite details to the Company's\nShare Registrar, CDC Share Registrar Services Limited, CDC House,\n99-B, Block-B, S.M.C.H.S., Main Shahra-e-Faisal, Karachi, along with\na legible andvalid copy of their CNlC and completebank account\ndetails, including IBAN, by submitting the E - Dividend Mandate Form\navailable at the Company's website i.e. http://www.agp.com.pk.\nIn case of shares held in the Central Depository Company of Pakistan\nLimited system, shareholders are requested to provide the requisite\ndetails to CDCInvestor Account Services / CDC Participants /\nBrokers.\nBy theOrderof theBoard\nKarachi: April 23, 2026\nMuhammadAsadKhan\nCompany Secretary",
+   "ocr_conf_mean": 0.9752,
+   "ocr_conf_min": 0.9128,
+   "n_lines": 34
+  },
+  {
+   "page": 3,
+   "embedded_text": "",
+   "ocr_text": "AGP\nwevaluelife\nAGP\nAGP LIMITED\n2025312\n202612160%Rs. 6/\nUUAUBANK\nNC\n1242201761BAN\n201（\nNC\n*-1 s3http://www.agp.com.pk V   IBAN\n(B99-B\ns9CDC\n-UsCDCyCDC\n##\n20260123",
+   "ocr_conf_mean": 0.7581,
+   "ocr_conf_min": 0.531,
+   "n_lines": 17
+  }
+ ]
+}

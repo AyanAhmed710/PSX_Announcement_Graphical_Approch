@@ -1,0 +1,50 @@
+{
+ "doc_id": "279560",
+ "ocr_version": 2,
+ "n_pages_total": 17,
+ "n_pages_read": 5,
+ "pages": [
+  {
+   "page": 1,
+   "embedded_text": "CORPORATE BRIEFING\nSESSION 2026\nWednesday, 8th July 2026 02:00 PM\nATLAS HONDA LIMITED\nFor The Financial Year Ended \nMarch 31, 2026\n01\nAtlas Honda Limited\n1\nRegistration Link: Zoom Webinar",
+   "ocr_text": "AtlasHonda\nATLASHONDALIMITED\nCORPORATEBRIEFING\nSESSION 2026\nFor The Financial Year Ended\nPowered by Passion\nMarch 31, 2026\nWednesday, 8th July 2026 02:00 PM\nRegistration Link: Zoom Webinar\nIntegratedAnnualReport2026\nAtlasHondaLimited",
+   "ocr_conf_mean": 0.9831,
+   "ocr_conf_min": 0.957,
+   "n_lines": 11
+  },
+  {
+   "page": 2,
+   "embedded_text": "GLIMPSE OF THE SESSION\n01. About the \nCompany and \nGroup Structure\n04. Sustainability \nHighlights\n06. Questions \nand Answers\n05. Future \nOutlook and \nChallenges\n03. Company \nPerformance\n02. Economy \nand Industry\nAtlas Honda Limited\n2",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  },
+  {
+   "page": 3,
+   "embedded_text": "ABOUT THE \nCOMPANY \n& GROUP STRUCTURE\nAtlas Honda Limited\n3",
+   "ocr_text": "ABOUTTHE\nCOMPANY\n&GROUP STRUCTURE\n3\nflas\nHondaLimited",
+   "ocr_conf_mean": 0.9826,
+   "ocr_conf_min": 0.9678,
+   "n_lines": 6
+  },
+  {
+   "page": 4,
+   "embedded_text": "SHAREHOLDING STRUCTURE\nAtlas Honda Limited\n4",
+   "ocr_text": "SHAREHOLDING STRUCTURE\nAtlas Group\nShiraziInvestments\nHONDA\n52.43%SHAREHOLDING\n35%SHAREHOLDING\nAtlasHonda\nAtlasInsurance\nHondaMotorCompanyLimited,\nAtlasHondaLimitedisa\n2.84%SHAREHOLDING\nisaJapanesepublicmultinational\njointventurebetweenAtlas\nconglomeratemanufacturerof\nGroupandHondaMotor\nShirazi Investments(GroupHolding Company)\nCompany Limited Japan.\nautomobiles,motorcycles,and\nstartedoperationsin1962andisengagedin\npowerequipment,headquartered\ncapitalmarket,fundmanagement,underwriting,\ninMinato,Tokyo,Japan.\nrealestateandventurecapitalinvestments.\nTheCompanyplaysakeyroleinsponsoring\ntheacquisition ofGroupprojects.\nAtlas Honda Limited",
+   "ocr_conf_mean": 0.9786,
+   "ocr_conf_min": 0.9304,
+   "n_lines": 26
+  },
+  {
+   "page": 5,
+   "embedded_text": "GEOGRAPHICAL PRESENCE\nHead Office : Karachi       \n        Registered Office : Lahore\n        Factories : Karachi and Sheikhupura\n        Branch Offices and Customer Care\n        Centers :\nLahore, Multan, Islamabad, Hyderabad, \nFaisalabad, Rahim Yar Khan\n        Showroom : Karachi\n    \n Dealers Network : Across Pakistan \nHO\nRO\nF\nBO\nS\nAtlas Honda Limited\n5",
+   "ocr_text": "",
+   "ocr_conf_mean": 0.0,
+   "ocr_conf_min": 0.0,
+   "n_lines": 0,
+   "ocr_skipped": true
+  }
+ ]
+}
